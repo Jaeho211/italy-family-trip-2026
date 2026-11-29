@@ -198,18 +198,18 @@
 <div class="day-card" id="day-1229">
   <h3>12월 29일 화요일 · 바티칸과 백조의 호수</h3>
   <p class="day-card__meta">7일차 · 로마 2/5박</p>
-  <span class="status tentative">일정 합의</span><span class="status verified">박물관·공연 확인</span><span class="status waiting">바티칸 티켓 판매 대기</span><span class="status verified">발레 2석 예매 완료</span>
+  <span class="status tentative">일정 합의</span><span class="status verified">박물관·공연 확인</span><span class="status confirmed">바티칸 09:00 단체투어 예약 완료</span><span class="status verified">발레 2석 예매 완료</span>
   <p class="route">Vatican Museums → Sistine Chapel → St. Peter's Basilica·Square → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>바티칸 09:00 일반투어는 예약 확정 대기예요. 확정 안내에서 집합 시각·입장권과 어린이 요금을 확인해요.</li>
+    <li>바티칸 09:00 단체 정규투어(14~20명)는 예약 확정됐어요. 집합 시각·장소, 투어 전용 입장권 및 어린이 요금을 확인해요.</li>
     <li>출발 1주 전 · 발레 공연 변경 여부를 재확인해요.</li>
     <li>오늘 · 대성당 보안검색 시간을 확보하고, 공연 관람 가족은 이른 저녁 후 19:15까지 Teatro Costanzi에 도착해요.</li>
     <li>현장에서 · 공연이 끝나면 060609 또는 Roma Capitale 공식 앱으로 면허 택시를 불러 숙소로 돌아와요.</li>
   </ul>
   <ul>
-    <li data-place-ids="10">투어 확정 안내에 맞춰 집합 · 바티칸 일반투어 09:00 시작 예약 확정 대기</li>
+    <li data-place-ids="10">예약 안내에 맞춰 집합 · 09:00 바티칸 단체 정규투어 시작(예약 완료)</li>
     <li data-place-ids="10">오전 바티칸 박물관과 시스티나 성당</li>
-    <li data-place-ids="20">정오 전후 성베드로 대성당과 광장 · 별도 보안검색 시간을 충분히 확보</li>
+    <li data-place-ids="20">투어 동선에 따라 성베드로 대성당 내부와 광장 관람 · 실제 종료 시각과 보안 통제에 맞춰 조정</li>
     <li data-place-ids="22,24,7">늦은 점심 후 Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리를 따라 Navona 숙소 방향으로 이동</li>
     <li data-place-ids="7">산탄젤로성 내부 관람은 넣지 않고 15:30 전후 숙소 복귀·휴식 목표</li>
     <li>17:30 전후 나보나 근처에서 가족 함께 이른 저녁</li>
@@ -224,9 +224,9 @@
     <summary>운영·예약 확인 더보기</summary>
     <ul>
       <li>2026년 공식 달력상 12월 29일은 바티칸 박물관 정규 개관일</li>
-      <li>일반투어 09:00 예약 확정 대기 · 투어 전용 입장권 조건과 어린이 요금 확인</li>
+      <li>09:00 단체 정규투어(14~20명) 예약 확정 · 2026-11-29 사용자 확인. 상품 안내상 박물관·성베드로 대성당 내부 입장, 패스트트랙, 입장권 할인 이벤트, 수신기 비용 없음. 입장권 결제·발권 및 어린이 요금은 별도 확인</li>
       <li>성베드로 대성당 일반 입장과 보안 통제는 2026년 공식 공지 후 재확인</li>
-      <li>박물관에서 성베드로 대성당으로 바로 빠지는 전용 동선을 일정 전제로 두지 않음</li>
+      <li>상품에 대성당 내부 입장이 포함되나 실제 전용 통로 이용 및 보안검색 방식은 투어 안내에 따름</li>
       <li>20:00 공연은 Fumi Kaneko와 Vadim Muntagirov 출연 회차</li>
       <li>아내와 딸의 티켓 2석 예매 완료 · 2026-10-10 확인, 출발 1주 전 공연 변경 재확인</li>
       <li>공연 종료 22:30 전후는 2024년 같은 프로덕션 러닝타임(휴식 포함 약 2시간 30분) 기준 추정 · 공연 1주 전 공식 러닝타임 재확인</li>
