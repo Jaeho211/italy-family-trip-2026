@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare a standalone React preview from the MkDocs authoritative build.
+"""Prepare React data directly from the authoritative Markdown and GeoJSON.
 
 Photos are copied locally from verified, freely licensed Wikimedia Commons files
 (CC0, CC BY or CC BY-SA; see web/PHOTO_CREDITS.md).
@@ -11,6 +11,7 @@ import json
 import markdown
 import re
 import shutil
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -21,6 +22,9 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 WEB = ROOT / "web"
+sys.path.insert(0, str(ROOT / "scripts"))
+from trip_app import build_data
+from render_documents import build_documents
 PHOTOS = {
     "rome": "Colosseum, Rome.jpg",
     "pantheon": "Façade of the Pantheon, Rome, Italy.jpg",
@@ -251,13 +255,20 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--photos", action="store_true", help="Download licensed images to web/public/photos")
     args = parser.parse_args()
-    source = ROOT / "site/assets/trip-data.json"
-    if not source.is_file():
-        raise SystemExit("First run: mkdocs build --strict (to generate site/assets/trip-data.json)")
+    data = build_data(ROOT)
     target = WEB / "public/data/trip-data.json"
     target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(source, target)
-    data = json.loads(target.read_text(encoding="utf-8"))
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (target.parent / "documents.json").write_text(
+        json.dumps(build_documents(ROOT), ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    assets = WEB / "public/assets"
+    (assets / "journey").mkdir(parents=True, exist_ok=True)
+    (assets / "map").mkdir(parents=True, exist_ok=True)
+    for name in ("icon-192.png", "icon-512.png"):
+        shutil.copy2(ROOT / "docs/assets/journey" / name, assets / "journey" / name)
+    for name in ("restaurants.html", "restaurants.js", "restaurants.css", "restaurants.json", "places.geojson"):
+        shutil.copy2(ROOT / "docs/assets/map" / name, assets / "map" / name)
     if len(data.get("days", [])) != 11:
         raise SystemExit("Unexpected day count in source data")
     print(f"Trip data: {len(data['days'])} days; {len(data.get('places', []))} locations")

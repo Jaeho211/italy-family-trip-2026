@@ -1,5 +1,4 @@
 """Build the traveller UI from the authoritative itinerary and place data."""
-import hashlib
 import json
 import re
 from html import escape
@@ -69,12 +68,12 @@ CONTEXT = {
 
 
 def build_data(root):
-    places = json.loads((root / 'docs/assets/map/places.geojson').read_text())['features']
-    guides = json.loads((root / 'docs/assets/journey/guides.json').read_text())
+    places = json.loads((root / 'docs/assets/map/places.geojson').read_text(encoding="utf-8"))['features']
+    guides = json.loads((root / 'docs/assets/journey/guides.json').read_text(encoding="utf-8"))
     for place in places:
         place['properties']['guide'] = guides.get(str(place['properties']['sort']))
     days = []
-    tree = Tree((root / 'docs/itinerary.md').read_text())
+    tree = Tree((root / 'docs/itinerary.md').read_text(encoding="utf-8"))
     for card in tree.root.find('div', 'day-card'):
         key = card.attrs['id'].removeprefix('day-')
         region, lodging, city, subtitle = CONTEXT[key]
@@ -116,7 +115,7 @@ def build_data(root):
                          route=' '.join(p.text() for p in card.find('p', 'route'))))
     # Optional evening/day walking-route candidates (public streets only).
     walks_path = root / 'docs/assets/map/walks.geojson'
-    walks = json.loads(walks_path.read_text())['features'] if walks_path.exists() else []
+    walks = json.loads(walks_path.read_text(encoding="utf-8"))['features'] if walks_path.exists() else []
     dates = {day['date'] for day in days}
     for walk in walks:
         if walk['properties']['date'] not in dates:
@@ -124,13 +123,3 @@ def build_data(root):
     return dict(days=days, places=places, walks=walks)
 
 
-def on_post_build(config, **kwargs):
-    root = Path(config.config_file_path).parent
-    output = Path(config.site_dir)
-    (output / 'assets/trip-data.json').write_text(json.dumps(build_data(root), ensure_ascii=False, indent=2))
-    extensions = {'.html', '.css', '.js', '.json', '.svg', '.png', '.ico', '.woff', '.woff2', '.webmanifest'}
-    files = sorted(p for p in output.rglob('*') if p.is_file() and p.suffix in extensions and p.name != 'sw.js')
-    version = hashlib.sha256(b''.join(p.relative_to(output).as_posix().encode() + p.read_bytes() for p in files)).hexdigest()[:16]
-    urls = ['./'] + ['./' + p.relative_to(output).as_posix() for p in files]
-    template = (root / 'scripts/sw-template.js').read_text()
-    (output / 'sw.js').write_text(template.replace('__VERSION__', version).replace('__PRECACHE__', json.dumps(urls)))

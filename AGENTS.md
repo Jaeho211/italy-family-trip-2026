@@ -9,7 +9,7 @@
 5. 여행지 운영시간, 휴관일, 교통편처럼 변경 가능한 정보는 확인일과 공식 출처 링크를 함께 기록한다.
 6. 확인하지 않은 정보는 확정 사실처럼 쓰지 않고 `검토 중` 또는 `검증 필요`로 표시한다.
 7. 확정 숙소의 공식 명칭과 공개 위치는 기록할 수 있지만 가족 개인정보, 예약번호, 객실정보·출입정보, 가격·결제정보는 저장하지 않는다.
-8. 콘텐츠 수정 후 `mkdocs build --strict`를 실행한다.
+8. 콘텐츠 수정 후 `python web/scripts/prepare_preview.py`로 데이터와 사진 참조를 검증하고 `python -m unittest discover -s scripts -p 'test_*.py'` 및 `npm --prefix web run build`를 실행한다. 배포 검증은 `python web/scripts/prepare_preview.py --photos` 후 빌드하고 `python web/scripts/publish_site.py`를 실행한다. React/Vite 단일 사이트만 배포한다.
 9. 사이트 구조와 모바일 가독성을 유지한다. 넓은 표보다는 짧은 목록이나 카드 구성을 우선한다.
 10. 외부 이미지를 무단 핫링크하지 않으며, 새 외부 링크는 새 탭에서 열리도록 한다.
 11. 외부 조사를 수행한 경우 Pages 문구만 수정하지 말고 관련 `research/*.md`에 근거를 남긴다.
@@ -33,8 +33,8 @@
 - 기존 결정을 `docs/decisions.md`에서 확인한다.
 - 날짜, 요일, 숙박 수가 전체 일정과 맞는지 확인한다.
 - 공개 저장소에 금지된 정보가 포함되지 않았는지 검색한다.
-- 새 문서는 `mkdocs.yml`의 `nav`에 연결하고 내부 링크를 확인한다.
-- `research/` 문서는 Pages에 공개할 문서가 아니므로 `mkdocs.yml`의 `nav`에 추가하지 않는다.
+- 새 공개 상세 문서는 `scripts/render_documents.py`의 명시적 허용 목록과 React 링크에 연결하고 내부 링크를 확인한다.
+- `research/` 문서는 Pages에 배포하지 않는다. 기존 URL은 React 호환 리다이렉트만 유지한다.
 - 조사 결과를 반영할 때 `research/`의 근거와 `docs/`의 실행 결론이 일치하는지 확인한다.
 - 공개 관광지나 확정 숙소 변경 시 `docs/assets/map/places.geojson`의 날짜·설명·상태가 일정 문서와 일치하는지 확인한다.
 - 지도에는 예약 식당·가족 개인정보·객실정보·출입정보가 포함되지 않았는지 확인한다.

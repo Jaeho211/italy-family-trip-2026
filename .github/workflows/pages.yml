@@ -1,4 +1,4 @@
-name: Deploy React travel guide and archived MkDocs to Pages
+name: Deploy React travel guide to Pages
 
 on:
   push:
@@ -23,32 +23,35 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - name: Install legacy dependencies
+      - name: Install Python data dependencies
         run: python -m pip install -r requirements.txt
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
-      - name: Build existing site and authoritative trip data
-        run: mkdocs build --strict
       - name: Set up Node for main React site
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Prepare photo assets locally from freely licensed Wikimedia Commons files
+      - name: Generate authoritative data and prepare licensed photos
         run: python web/scripts/prepare_preview.py --photos
       - name: Install React dependencies
         run: npm install --prefix web --no-audit --no-fund
       - name: Build main React site
         run: npm --prefix web run build
-      - name: Promote React to project root and preserve legacy documents
+      - name: Publish React site and compatibility redirects
         run: python web/scripts/publish_site.py
       - name: Verify public entry points
         run: |
           test -s site/index.html
+          test -s site/data/trip-data.json
+          test -s site/data/reservations.json
+          test -s site/data/documents.json
+          test -s site/assets/map/restaurants.html
           test -s site/legacy/index.html
-          test -s site/legacy/reservations/index.html
-          test -s site/legacy/assets/trip-data.json
+          test -s site/legacy/sw.js
+          test ! -e site/legacy/assets/trip-data.json
           test -s site/assets/map/map.html
+          python -m unittest discover -s scripts -p 'test_*.py'
           test -s site/preview/index.html
           test -s site/sw.js
           test -s site/manifest.webmanifest

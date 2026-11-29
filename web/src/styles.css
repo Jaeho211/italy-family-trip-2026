@@ -573,3 +573,27 @@ p, li { line-height: 1.7; }
 .walks-note { margin-top: 10px; font-size: 13px; color: var(--faint); }
 @media (max-width: 980px) { .walks-list { grid-template-columns: 1fr; } }
 @media (max-width: 720px) { .walks-card { padding: 20px 18px; } }
+
+/* Authoritative travel documents inside the React shell. */
+.document-page { padding-block: 28px 64px; }
+.document-nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 24px; }
+.document-nav a, .document-content .md-button, .document-content .day-jump a { border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; color: var(--ink); background: var(--surface); text-decoration: none; }
+.document-nav a[aria-current="page"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.document-content { max-width: 100%; overflow-wrap: anywhere; line-height: 1.75; font-size: 16px; }
+.document-content h1 { font-size: clamp(28px, 5vw, 42px); margin: 20px 0; }
+.document-content h2 { margin: 32px 0 12px; font-size: 24px; }
+.document-content h3 { font-size: 20px; margin: 12px 0; }
+.document-content p, .document-content ul, .document-content ol { margin: 12px 0; }
+.document-content ul, .document-content ol { padding-left: 24px; }
+.document-content li { margin: 6px 0; }
+.document-content a { color: var(--accent); }
+.document-content .day-card, .document-content .admonition { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin: 18px 0; scroll-margin-top: 100px; }
+.document-content .day-jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0; }
+.document-content .status { display: inline-block; font-size: 13px; padding: 3px 8px; margin: 2px 4px 2px 0; border: 1px solid var(--border); border-radius: 6px; }
+.document-content .status.confirmed, .document-content .status.verified { color: #285b37; background: #e7f0e5; }
+.document-content .status.recheck, .document-content .status.booking, .document-content .status.weather { color: #87501a; background: #fff0d4; }
+.document-content table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.document-content th, .document-content td { border: 1px solid var(--border); padding: 8px; text-align: left; }
+.document-content details { margin: 12px 0; }
+.document-content summary { cursor: pointer; font-weight: 650; }
+.restaurant-widget { display: block; width: 100%; height: 85vh; min-height: 560px; border: 1px solid var(--border); border-radius: 12px; margin-top: 18px; }

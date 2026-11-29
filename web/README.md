@@ -1,6 +1,6 @@
 # ITALIA — 이탈리아 가족여행 메인 사이트
 
-Vite + React + TypeScript 앱을 GitHub Pages **기본 주소** `/italy-family-trip-2026/`에 배포합니다. 이전 MkDocs 여행 수첩과 상세 자료·지도는 **`/italy-family-trip-2026/legacy/`** 아래에 원형 보존합니다. 기존 `/preview/`는 새 기본 주소로 리다이렉트합니다.
+Vite + React + TypeScript 앱을 GitHub Pages **기본 주소** `/italy-family-trip-2026/`에 단일 사이트로 배포합니다. 이전 주소는 React 화면으로 리다이렉트하며 별도 사이트를 빌드하지 않습니다.
 
 ## 로컬 개발
 
@@ -8,7 +8,6 @@ Vite + React + TypeScript 앱을 GitHub Pages **기본 주소** `/italy-family-t
 
 ```bash
 python -m pip install -r requirements.txt
-mkdocs build --strict
 python web/scripts/prepare_preview.py --photos
 cd web
 npm install
@@ -17,7 +16,7 @@ npm run dev
 
 `--photos`는 Wikimedia Commons의 **자유 라이선스 사진(CC0·CC BY·CC BY-SA)**을 빌드 시 내려받아 로컬 파일로 저장합니다. 웹사이트 방문자 브라우저에서 외부 사진을 핫링크하지 않습니다. 이미 준비된 사진은 재다운로드하지 않습니다. 내려받은 사진은 가로 최대 1600px로 줄여 저장하고, 일정 사진 줄·지도·홈 카드용 640px 썸네일을 `public/photos/sm/`에 만듭니다(Pillow 사용).
 
-`prepare_preview.py`는 기존 MkDocs 빌드 결과의 `site/assets/trip-data.json`을 복사하고 `docs/reservations.md`에서 `web/public/data/reservations.json`을 생성하므로 날짜별 일정과 예약 현황을 새 앱에 중복 하드코딩하지 않습니다. Vite 빌드 전에 반드시 실행합니다.
+`prepare_preview.py`는 `docs/` 원본에서 일정·예약·공개 상세 문서 JSON을 직접 생성하고 정적 식당 위젯 및 아이콘을 준비합니다. Vite 빌드 전에 실행합니다.
 
 ```bash
 npm run build
@@ -35,8 +34,8 @@ npm run preview
 - 12월 25일 아말피 해안은 포지타노·아말피·라벨로(선택) 사진을 일정 항목에 배치하고, 중복된 하단 사진 카드 대신 기존 지도 링크를 활용
 - `/#/reservations`는 React 기본 디자인과 통합된 예약 현황이며 `docs/reservations.md`의 완료·예매 예정·제외·재확인 항목을 빌드 시 변환합니다. 예약 상태는 원문을 그대로 유지하며 별도 복제하지 않습니다.
 - `/#/map`은 React 메인 디자인과 통합된 여행 지도이며 기존 `trip-data.json`의 장소 좌표를 사용합니다. 지역별 필터와 `/#/map/YYYY-MM-DD` 날짜별 필터(지역 간 이동·숙소 포함), 장소 목록, Google Maps 연결을 제공합니다. MapLibre GL JS 5.24.0과 OpenFreeMap Positron 스타일을 사용합니다. 배경 타일은 온라인 연결이 필요합니다.
-- 이전 MkDocs 페이지·지도·예약·가이드·오프라인 워커는 `/legacy/`로 이동하되 원본 소스는 유지
-- 기존 `/itinerary/`, `/map/` 등 링크는 `/legacy/`로 리다이렉트하고, 이전 직접 지도 링크 `/assets/map/`도 유지
+- 체크리스트·상세 일정·도시별 자료는 React `/#/docs/...` 화면에서 읽습니다. 식당 찾기는 `/#/restaurants`에서 독립 지도 위젯을 사용합니다.
+- 이전 문서·지도·미리보기 URL은 React 화면으로 리다이렉트합니다.
 - React 메인 페이지는 별도 PWA manifest/서비스 워커를 등록해 **설치·기본 화면·11일 일정·사진 오프라인 재열기**를 지원합니다. 이전 MkDocs 서비스 워커는 `/legacy/` 범위에서 독립 동작합니다
 
 ## PWA 설치와 업데이트
@@ -47,10 +46,10 @@ npm run preview
 - 배포된 React 앱은 `/sw.js` 서비스 워커로 페이지 셸, 빌드 시 해시된 JS/CSS, `data/trip-data.json`, `data/reservations.json`, 로컬 사진, 앱 아이콘을 첫 설치 시 캐시에 저장합니다.
 - 네트워크 연결이 되면 HTML과 여행 일정 데이터를 우선 갱신하고, 연결이 끊기면 캐시된 데이터로 표시합니다. 외부 Google Maps·지도 타일·예약처 링크까지 오프라인 지원하는 것은 아닙니다.
 - 새 버전의 워커가 대기 중이면 헤더에 **업데이트**를 표시합니다. 누르면 새 버전을 활성화하고 페이지를 다시 읽습니다.
-- 기존 `/legacy/`의 앱·캐시는 새 React 앱과 별도로 관리합니다. 예전 루트 워커 캐시(`italy-journey-*`)는 임의로 삭제하지 않습니다.
+- 이전 서비스 워커는 호환 경로의 정리용 워커에서 다음 업데이트 시 등록 해제합니다.
 - 사용자에게 오프라인 사용 가능 여부를 안내할 때는 **설치 완료 후 온라인에서 한 번 열고 캐시가 저장된 다음**이라는 전제를 명시합니다.
 
-`web/public/sw.js`는 템플릿입니다. `web/scripts/publish_site.py`가 실제 Vite 빌드 파일 목록과 해시를 넣어 `site/sw.js`를 생성하며, 설치 조건에 필요한 192/512px PNG 아이콘은 기존 MkDocs 정적 자산을 재사용합니다.
+`web/public/sw.js`는 템플릿입니다. `web/scripts/publish_site.py`가 실제 Vite 빌드 파일 목록과 해시를 넣어 `site/sw.js`를 생성하며, 설치 조건에 필요한 192/512px PNG 아이콘은 `docs/assets/journey/`의 아이콘을 재사용합니다.
 
 ## 콘텐츠·타이포그래피 원칙
 
@@ -99,7 +98,7 @@ npm run preview
 
 ## 배포 동작과 확인 절차
 
-GitHub Actions는 `mkdocs build --strict`로 원본 여행 데이터와 기존 사이트를 만들고, `web/scripts/prepare_preview.py --photos`로 사진과 `trip-data.json`을 준비한 후 React를 빌드합니다. 마지막에 `web/scripts/publish_site.py`가 기존 MkDocs 사이트를 `site/legacy/`로 옮기고 React 빌드 결과를 `site/` 루트에 배치합니다.
+GitHub Actions는 `python web/scripts/prepare_preview.py --photos`로 원본 데이터와 사진을 준비하고 React를 빌드한 뒤 `python web/scripts/publish_site.py`로 단일 사이트와 PWA를 생성합니다.
 
 배포 시 아래 경로를 확인해야 합니다.
 
@@ -108,9 +107,9 @@ GitHub Actions는 `mkdocs build --strict`로 원본 여행 데이터와 기존 �
 - `/#/reservations`: React 예약 현황(완료·예매·제외·재확인)
 - `/#/map`: React 여행 지도(전체 지역·전체 날짜)
 - `/#/map/2026-12-24`: React 여행 지도(12/24 나폴리 이동일)
-- `/legacy/`: 이전 MkDocs 홈
-- `/legacy/?view=map&date=2026-12-25`: 기존 지도 앱
-- `/legacy/reservations/`: 원본 예약 현황
-- `/map/`, `/itinerary/`, `/preview/`: 과거 주소 호환 리다이렉트
+- `/#/docs/checklist`: 출발 전 체크리스트
+- `/#/docs/itinerary/day-1225`: 상세 일정 앵커
+- `/#/restaurants`: 식당 찾기
+- `/legacy/`, `/map/`, `/itinerary/`, `/preview/`: React 호환 리다이렉트
 
-기존 여행 일정·예약·운영 정보의 정본은 계속 `docs/`입니다. React 메인 페이지에는 같은 지도 데이터를 이용한 새로운 지도 화면이 있으며, 이전 지도는 `/legacy/`에 보존합니다. React의 설치·오프라인 일정 및 장소 목록 열람은 지원하지만, 외부 배경지도·예약 링크까지 오프라인 지원하지는 않습니다.
+기존 여행 일정·예약·운영 정보의 정본은 계속 `docs/`입니다. React 메인 페이지에는 같은 지도 데이터를 이용한 새로운 지도 화면이 있으며, 이전 지도 주소는 React 지도로 이동합니다. React의 설치·오프라인 일정 및 장소 목록 열람은 지원하지만, 외부 배경지도·예약 링크까지 오프라인 지원하지는 않습니다.

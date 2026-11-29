@@ -106,7 +106,10 @@ export default function MapPage({data, date, goDay}: {
   date: string;
   goDay: (date: string) => void;
 }) {
-  const [region, setRegion] = useState('all');
+  const [region, setRegion] = useState(() => {
+    const requested = new URLSearchParams(window.location.search).get('region');
+    return requested && regions.some(item => item.id === requested) ? requested : 'all';
+  });
   const [ready, setReady] = useState(false);
   const [error, setError] = useState('');
   const mapElement = useRef<HTMLDivElement | null>(null);

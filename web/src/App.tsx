@@ -4,6 +4,7 @@ import dayPhotos from './day-photos.json';
 import PwaControls from './PwaControls';
 import MapPage from './MapPage';
 import ReservationsPage from './ReservationsPage';
+import DocumentsPage from './DocumentsPage';
 import Icon from './Icon';
 import type { Walk } from './MapPage';
 import './styles.css';
@@ -28,8 +29,6 @@ const base = import.meta.env.BASE_URL;
 const image = (filename: string, small = false) => base + 'photos/' + (small ? 'sm/' : '') + filename + '.jpg';
 const photosByPlaceId = placePhotos as Record<string, {file: string; alt: string; heading?: string}>;
 const photosByDate = dayPhotos as Record<string, {file: string; alt: string; caption: string}>;
-// Archived MkDocs pages remain accessible from the new home page.
-const original = base + 'legacy/';
 const weekdays = ['일', '월', '화', '수', '목', '금', '토'];
 const TRIP_START = '2026-12-23';
 
@@ -295,9 +294,11 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
       <SectionHeading titleId="prep-title" overline="PREPARE" title="여행 준비" />
       <div className="resource-links">
         <a href="#/reservations"><Icon name="ticket" size={26} /><strong>예약 현황</strong><span>완료·예매 예정·재확인 항목</span></a>
-        <a href={original + 'checklist/'}><Icon name="list" size={26} /><strong>출발 전 체크리스트</strong><span>준비물과 출발 전 점검</span></a>
+        <a href="#/docs/checklist"><Icon name="list" size={26} /><strong>출발 전 체크리스트</strong><span>준비물과 출발 전 점검</span></a>
         <a href={mapUrl()}><Icon name="map" size={26} /><strong>여행 지도</strong><span>권역·날짜별 장소</span></a>
-        <a href={original + 'itinerary/'}><Icon name="doc" size={26} /><strong>상세 일정 문서</strong><span>전체 계획과 공식 출처</span></a>
+        <a href="#/docs/itinerary"><Icon name="doc" size={26} /><strong>상세 일정 문서</strong><span>전체 계획과 공식 출처</span></a>
+        <a href="#/restaurants"><Icon name="pin" size={26} /><strong>식당 찾기</strong><span>로마·나폴리 후보 검색</span></a>
+        <a href="#/docs/accommodation"><Icon name="bed" size={26} /><strong>숙소·도시별 안내</strong><span>상세 여행 자료</span></a>
       </div>
     </section>
   </main>;
@@ -501,7 +502,7 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
         </button> : <span />}
       </nav>
       <div className="day-footer-links">
-        <a href={original + 'itinerary/#day-' + day.id}>기존 상세 일정 원문 <Icon name="external" size={14} /></a>
+        <a href={'#/docs/itinerary/day-' + day.id}>상세 일정 원문 <Icon name="external" size={14} /></a>
         <a href="#/reservations">예약 현황 <Icon name="arrow" size={14} /></a>
       </div>
     </div>
@@ -523,6 +524,8 @@ export default function App() {
   const [mapDate, setMapDate] = useState<string | null>(routeMapDate);
   const [error, setError] = useState<string | null>(null);
   const reservationsView = hash === '#/reservations';
+  const documentRoute = hash.match(/^#\/docs\/([a-z-]+)(?:\/([^/]+))?$/);
+  const restaurantView = hash === '#/restaurants' || hash.startsWith('#/restaurants?');
 
   useEffect(() => {
     const syncRoute = () => {
@@ -560,10 +563,13 @@ export default function App() {
     : current || hash === '#/schedule' ? 'schedule' : 'home';
   return <div className="app-shell">
     <Header tab={tab} />
-    {error && <main className="loading wrap"><h1>데이터를 불러오지 못했어요.</h1><p>{error}</p><a href={original}>기존 여행 수첩 열기 ↗</a></main>}
+    {error && <main className="loading wrap"><h1>데이터를 불러오지 못했어요.</h1><p>{error}</p><button type="button" onClick={() => window.location.reload()}>다시 불러오기</button></main>}
     {!error && !data && <main className="loading wrap" aria-busy="true"><div className="skeleton hero-skeleton" /><div className="skeleton line" /><div className="skeleton line short" /></main>}
-    {data && <div className="view" key={tab + (route ?? '') + (mapDate ?? '')}>
-      {reservationsView
+    {data && <div className="view" key={hash}>
+      {documentRoute
+        ? <DocumentsPage slug={documentRoute[1]} anchor={documentRoute[2]} />
+        : restaurantView ? <main className="wrap document-page"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1><iframe className="restaurant-widget" title="로마·나폴리 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
+        : reservationsView
         ? <ReservationsPage />
         : mapDate !== null ? <MapPage data={data} date={mapDate} goDay={goDay} />
         : current ? <DayView day={current} data={data} goDay={goDay} />

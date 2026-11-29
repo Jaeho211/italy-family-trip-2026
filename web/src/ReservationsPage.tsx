@@ -40,7 +40,7 @@ export default function ReservationsPage() {
     </header>
     {error && <div className="reservation-fallback" role="alert">
       <p>{error}</p>
-      <a href={base + 'legacy/reservations/'}>기존 예약 문서 열기 ↗</a>
+      <a href="#/docs/reservations">예약 원문 열기 ↗</a>
     </div>}
     {!error && !data && <p className="reservation-fallback" role="status">예약 정보 불러오는 중…</p>}
     {data && <>

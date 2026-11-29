@@ -1,15 +1,15 @@
-/* React PWA at the project root. Generated at publish time from built Vite files.
-   The separate /legacy/ MkDocs service worker maintains its own scope/cache. */
+/* Single React PWA; generated from the exact Vite build output. */
 const VERSION = '__VERSION__';
 const CACHE_NAME = 'italy-react-' + VERSION;
 const PRECACHE = __PRECACHE__;
 const ROOT = new URL('./', self.registration.scope).href;
 const SCOPE_PATH = new URL(ROOT).pathname;
 
-function isLegacyPath(path) {
-  return path.startsWith(SCOPE_PATH + 'legacy/')
-    || path.startsWith(SCOPE_PATH + 'preview/')
-    || path.startsWith(SCOPE_PATH + 'assets/map/');
+function isRedirectPath(path) {
+  const relative = path.slice(SCOPE_PATH.length);
+  return relative.startsWith('legacy/') || relative.startsWith('preview/')
+    || relative === 'assets/map/map.html'
+    || /^(itinerary|checklist|accommodation|rome|naples|day-trips|decisions|reservations|map|restaurants)(\/|$)/.test(relative);
 }
 
 self.addEventListener('install', (event) => {
@@ -40,11 +40,11 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(SCOPE_PATH)
-      || isLegacyPath(url.pathname)) return;
+      || isRedirectPath(url.pathname)) return;
 
   const path = url.pathname.slice(SCOPE_PATH.length);
-  const isDocument = request.mode === 'navigate';
-  const isTripData = path === 'data/trip-data.json';
+  const isDocument = request.mode === 'navigate' && (path === '' || path === 'index.html');
+  const isTripData = /^data\/(trip-data|reservations|documents)\.json$/.test(path);
   const normalized = new URL(request.url);
   normalized.search = '';
   normalized.hash = '';

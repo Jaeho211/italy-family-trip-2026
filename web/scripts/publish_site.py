@@ -1,76 +1,77 @@
 #!/usr/bin/env python3
-"""Promote the React travel guide to Pages root, keeping MkDocs under /legacy/.
-
-Run only after a successful MkDocs build, photo preparation, and Vite build.
-The source docs/ tree and build outputs used for content generation are unchanged.
-"""
+"""Publish the single React site and compatibility redirects (no second site)."""
 from __future__ import annotations
-
 import hashlib
 import html
 import json
 import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-MKDOCS = ROOT / "site"
 REACT = ROOT / "web/dist"
+SITE = ROOT / "site"
 STAGE = ROOT / ".pages-stage"
+BASE = "/italy-family-trip-2026/"
+sys.path.insert(0, str(ROOT / "scripts"))
+from trip_app import build_data
+from render_documents import build_documents
 
+def redirect_html(destination: str, mode: str = "") -> str:
+    # Map old anchors and query parameters into the React route.
+    script = """
+const base = %s, route = %s, mode = %s;
+const params = new URLSearchParams(location.search);
+let target = base + route;
+if (mode === 'map') {
+  const date = params.get('date');
+  const region = params.get('region');
+  target = base + (region ? '?region=' + encodeURIComponent(region) : '') + '#/map'
+    + (date && /^\\d{4}-\\d{2}-\\d{2}$/.test(date) ? '/' + date : '');
+} else if (mode === 'restaurants') {
+  target += location.search;
+} else if (mode === 'home') {
+  const date = params.get('date');
+  const view = params.get('view');
+  if (view === 'map') target = base + '#/map' + (date && /^\\d{4}-\\d{2}-\\d{2}$/.test(date) ? '/' + date : '');
+  else if (date && /^\\d{4}-\\d{2}-\\d{2}$/.test(date)) target = base + '#/day/' + date;
+} else if (route.startsWith('#/docs/') && location.hash.length > 1) {
+  target += '/' + location.hash.slice(1);
+}
+location.replace(target);
+""" % (json.dumps(BASE), json.dumps(destination), json.dumps(mode))
+    fallback = html.escape(BASE + destination, quote=True)
+    return ('<!doctype html><html lang="ko"><head><meta charset="utf-8">'
+            '<meta name="robots" content="noindex"><title>여행수첩 이동</title>'
+            f'<script>{script}</script></head><body><a href="{fallback}">새 여행수첩 열기</a></body></html>')
 
-def redirect_html(destination: str) -> str:
-    """Use both a JS redirect preserving query/hash and a no-JS fallback."""
-    safe_target = html.escape(destination, quote=True)
-    literal = json.dumps(destination)
-    return (
-        "<!doctype html>\n"
-        '<html lang="ko"><head><meta charset="utf-8">\n'
-        f'<meta http-equiv="refresh" content="0; url={safe_target}">\n'
-        '<meta name="robots" content="noindex">\n'
-        f"<script>location.replace({literal} + location.search + location.hash)</script>\n"
-        '</head><body><p>이 페이지는 기존 여행 수첩으로 이동했습니다. '
-        f'<a href="{safe_target}">기존 페이지 열기</a>.</p></body></html>\n'
-    )
-
-
-def check_before_publish() -> None:
-    for required in (
-        MKDOCS / "index.html",
-        MKDOCS / "assets/trip-data.json",
-        MKDOCS / "assets/map/map.html",
-        MKDOCS / "sw.js",
-        REACT / "index.html",
-        REACT / "data/trip-data.json",
-        REACT / "data/reservations.json",
-        REACT / "photos/positano.jpg",
-        REACT / "sw.js",
-        REACT / "manifest.webmanifest",
-        MKDOCS / "assets/journey/icon-192.png",
-        MKDOCS / "assets/journey/icon-512.png",
-    ):
-        if not required.is_file() or required.stat().st_size == 0:
-            raise SystemExit(f"Pages promotion blocked: missing build output {required}")
-
-    source = json.loads((MKDOCS / "assets/trip-data.json").read_text(encoding="utf-8"))
-    published = json.loads((REACT / "data/trip-data.json").read_text(encoding="utf-8"))
-    if source != published or len(source.get("days", [])) != 11:
-        raise SystemExit("Pages promotion blocked: React and MkDocs itinerary data differ")
-
-    reservation_data = json.loads((REACT / "data/reservations.json").read_text(encoding="utf-8"))
-    if not reservation_data.get("intro") or not reservation_data.get("sections"):
-        raise SystemExit("Pages promotion blocked: reservation data missing")
-
-    html_text = (REACT / "index.html").read_text(encoding="utf-8")
-    if '/italy-family-trip-2026/assets/' not in html_text:
-        raise SystemExit("Pages promotion blocked: Vite bundle base does not target the project root")
-
+def check_before_publish():
+    required = ("index.html", "data/trip-data.json", "data/reservations.json",
+                "data/documents.json", "photos/positano.jpg", "sw.js", "manifest.webmanifest",
+                "assets/journey/icon-192.png", "assets/journey/icon-512.png",
+                "assets/map/restaurants.html", "assets/map/restaurants.js",
+                "assets/map/restaurants.css", "assets/map/restaurants.json", "assets/map/places.geojson")
+    for name in required:
+        path = REACT / name
+        if not path.is_file() or not path.stat().st_size:
+            raise SystemExit(f"Missing build output: {name}")
+    trip = json.loads((REACT / "data/trip-data.json").read_text(encoding="utf-8"))
+    if trip != build_data(ROOT) or len(trip["days"]) != 11:
+        raise SystemExit("Trip data is stale or incomplete")
+    docs = json.loads((REACT / "data/documents.json").read_text(encoding="utf-8"))
+    if docs != build_documents(ROOT):
+        raise SystemExit("Document data is stale")
+    reservations = json.loads((REACT / "data/reservations.json").read_text(encoding="utf-8"))
+    if not reservations.get("intro") or not reservations.get("sections"):
+        raise SystemExit("Reservation data missing")
+    if BASE + "assets/" not in (REACT / "index.html").read_text(encoding="utf-8"):
+        raise SystemExit("Vite base does not target project root")
 
 def render_pwa_worker() -> None:
     """Generate an offline shell cache from the exact Vite build output.
 
     Hashed JS/CSS must be precached on the first installation, because the app
-    loads them before service worker registration. The old MkDocs worker is
-    retained separately under /legacy/, with a different cache namespace.
+    loads them before service worker registration.
     """
     files = sorted(
         p for p in REACT.rglob("*")
@@ -78,20 +79,10 @@ def render_pwa_worker() -> None:
         # page needs), instead of precaching every Korean unicode-range file.
         if p.is_file() and p.name != "sw.js" and p.suffix != ".woff2"
     )
-    required_icons = [
-        STAGE / "assets/journey/icon-192.png",
-        STAGE / "assets/journey/icon-512.png",
-    ]
-    for path in required_icons:
-        if not path.is_file() or path.stat().st_size == 0:
-            raise SystemExit(f"Pages promotion blocked: missing PWA icon {path}")
-
     paths = ["./"] + [p.relative_to(REACT).as_posix() for p in files]
-    paths += ["assets/journey/icon-192.png", "assets/journey/icon-512.png"]
     digest = hashlib.sha256()
-    for path in [*files, *required_icons]:
-        relative = path.relative_to(REACT) if path.is_relative_to(REACT) else path.relative_to(STAGE)
-        digest.update(relative.as_posix().encode("utf-8"))
+    for path in files:
+        digest.update(path.relative_to(REACT).as_posix().encode("utf-8"))
         digest.update(path.read_bytes())
     version = digest.hexdigest()[:16]
 
@@ -105,74 +96,45 @@ def render_pwa_worker() -> None:
     print(f"PWA shell: {len(paths)} URLs cached; build version {version}")
 
 
-def publish() -> None:
+def publish():
     check_before_publish()
     if STAGE.exists():
         shutil.rmtree(STAGE)
-    STAGE.mkdir(parents=True)
-
-    # Archive ALL former pages, PWA assets, and maps with their original relative paths.
-    shutil.copytree(MKDOCS, STAGE / "legacy")
-    # Vite's index.html and hashed assets are now the canonical site.
-    shutil.copytree(REACT, STAGE, dirs_exist_ok=True)
-
-    # Old deep links to /assets/map/map.html remain valid.
-    legacy_assets = MKDOCS / "assets"
-    for source in legacy_assets.rglob("*"):
-        if not source.is_file():
-            continue
-        relative = source.relative_to(legacy_assets)
-        target = STAGE / "assets" / relative
-        target.parent.mkdir(parents=True, exist_ok=True)
-        if target.exists():
-            if source.read_bytes() != target.read_bytes():
-                raise SystemExit(f"Pages promotion blocked: asset collision {relative}")
-        else:
-            shutil.copy2(source, target)
-
-    # Compile the offline worker only after all root icons and assets exist.
+    shutil.copytree(REACT, STAGE)
     render_pwa_worker()
-
-    # Redirect old bookmarks for MkDocs content pages to their archived location.
-    redirect_count = 0
-    for child in MKDOCS.iterdir():
-        if not child.is_dir() or not (child / "index.html").exists():
-            continue
-        if child.name in {"assets", "legacy", "preview"}:
-            continue
-        target = STAGE / child.name / "index.html"
-        if target.exists():
-            raise SystemExit(f"Pages promotion blocked: redirect collision {target}")
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(redirect_html(f"../legacy/{child.name}/"), encoding="utf-8")
-        redirect_count += 1
-
-    preview = STAGE / "preview"
-    preview.mkdir(exist_ok=True)
-    (preview / "index.html").write_text(redirect_html("../"), encoding="utf-8")
-
-    for required in (
-        STAGE / "index.html",
-        STAGE / "data/trip-data.json",
-        STAGE / "data/reservations.json",
-        STAGE / "photos/positano.jpg",
-        STAGE / "assets/map/map.html",
-        STAGE / "legacy/index.html",
-        STAGE / "legacy/reservations/index.html",
-        STAGE / "legacy/assets/trip-data.json",
-        STAGE / "sw.js",
-        STAGE / "manifest.webmanifest",
-        STAGE / "assets/journey/icon-192.png",
-        STAGE / "assets/journey/icon-512.png",
-        STAGE / "preview/index.html",
-    ):
-        if not required.is_file():
-            raise SystemExit(f"Pages promotion blocked: output missing {required}")
-
-    shutil.rmtree(MKDOCS)
-    STAGE.rename(MKDOCS)
-    print(f"Pages root: React; MkDocs: /legacy/; redirects: {redirect_count}; old /preview/ redirects to root")
-
+    routes = {
+        "itinerary": ("#/docs/itinerary", ""), "checklist": ("#/docs/checklist", ""),
+        "accommodation": ("#/docs/accommodation", ""), "rome": ("#/docs/rome", ""),
+        "naples": ("#/docs/naples", ""), "day-trips": ("#/docs/day-trips", ""),
+        "decisions": ("#/docs/decisions", ""), "reservations": ("#/reservations", ""),
+        "map": ("#/map", "map"), "restaurants": ("#/restaurants", "restaurants"),
+    }
+    redirects = {"preview/index.html": ("#/", "home"), "legacy/index.html": ("#/", "home"),
+                 "assets/map/map.html": ("#/map", "map"),
+                 "legacy/assets/map/map.html": ("#/map", "map"),
+                 "legacy/assets/map/restaurants.html": ("#/restaurants", "restaurants")}
+    for name, target in routes.items():
+        redirects[name + "/index.html"] = target
+        redirects["legacy/" + name + "/index.html"] = target
+    for name, (route, mode) in redirects.items():
+        path = STAGE / name
+        if path.exists():
+            raise SystemExit(f"Redirect collision: {name}")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(redirect_html(route, mode), encoding="utf-8")
+    # Retire the previous /legacy/ registration on its next update. Never delete
+    # caches belonging to other apps; the root React worker owns its own cache.
+    (STAGE / "legacy/sw.js").write_text(
+        "self.addEventListener('install',()=>self.skipWaiting());"
+        "self.addEventListener('activate',e=>e.waitUntil((async()=>{"
+        "await self.registration.unregister();"
+        "for(const client of await self.clients.matchAll({type:'window'})){"
+        "if(client.url.startsWith(self.registration.scope)) await client.navigate(client.url);"
+        "}})()));", encoding="utf-8")
+    if SITE.exists():
+        shutil.rmtree(SITE)
+    STAGE.rename(SITE)
+    print(f"React Pages published; {len(redirects)} compatibility redirects")
 
 if __name__ == "__main__":
     publish()
