@@ -192,7 +192,8 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
   const featured = useMemo(() => {
     const wanted = ['positano', 'rome', 'pompeii', 'vatican', 'civita', 'trevi', 'plebiscito', 'pantheon'];
     const found = new Map<string, {file: string; name: string; date: string; region: string}>();
-    data.days.forEach(day => day.steps.forEach(step => {
+    // Walk the itinerary chronologically; Map preserves first-visit order within each day.
+    [...data.days].sort((a, b) => a.date.localeCompare(b.date)).forEach(day => day.steps.forEach(step => {
       if (step.places.length !== 1) return;
       const photo = photosByPlaceId[String(step.places[0])];
       const place = data.places.find(p => p.properties.sort === step.places[0]);
@@ -200,7 +201,7 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
         found.set(photo.file, { file: photo.file, name: photo.heading ?? place?.properties.name ?? '', date: day.date, region: day.region });
       }
     }));
-    return wanted.map(key => found.get(key)).filter(Boolean) as {file: string; name: string; date: string; region: string}[];
+    return [...found.values()];
   }, [data]);
 
   return <main className="home">
