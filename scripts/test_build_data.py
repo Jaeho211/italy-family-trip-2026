@@ -20,6 +20,13 @@ class BuildDataTest(unittest.TestCase):
             for step in day["steps"]:
                 self.assertTrue(set(step["places"]) <= ids)
 
+    def test_arrival_day_map(self):
+        data = build_data(ROOT)
+        day = next(d for d in data["days"] if d["date"] == "2026-12-23")
+        self.assertEqual(day["places"], [3, 4])
+        self.assertEqual([pid for step in day["steps"] for pid in step["places"]], [3, 4, 5])
+        self.assertEqual(day["lodging"], 5)
+
     def test_documents(self):
         docs = build_documents(ROOT)
         self.assertIn('id="day-1225"', docs["itinerary"]["html"])

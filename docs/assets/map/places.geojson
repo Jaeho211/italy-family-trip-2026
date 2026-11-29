@@ -4,6 +4,54 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "로마 피우미치노 공항 (FCO)",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/23 19:35 도착"
+        ],
+        "note": "입국·수하물 수령 후 Leonardo Express로 이동 · 핀은 국제선 도착 구역 표시용",
+        "googleQuery": "Fiumicino Airport Terminal 3 Arrivals",
+        "sort": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.251588,
+          41.795476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "로마 테르미니역 (Roma Termini)",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/23 Leonardo Express 도착"
+        ],
+        "note": "공항에서 열차로 도착 후 The RomeHello 숙소로 이동",
+        "googleQuery": "Roma Termini railway station",
+        "sort": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50194,
+          41.90083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "The RomeHello(더 로마헬로)",
         "group": "lodging",
         "region": "rome",
