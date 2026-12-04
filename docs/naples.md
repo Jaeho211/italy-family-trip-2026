@@ -69,20 +69,20 @@
 
 ## 12월 27일 · 폼페이
 
-<span class="status tentative">잠정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status review">사전구매 권장</span><span class="status recheck">일요일 열차 확인</span>
+<span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status booking">성인표 직접 예매</span><span class="status recheck">일요일 열차 확인</span>
 
 1. 07:10 전후 키아이아 숙소에서 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토
 2. 08:00 전후 EAV로 Pompei Scavi–Villa dei Misteri 이동 목표 · **12/27 일요일 열차편은 미확정**
-3. 투어 확정 안내의 집합·입장 시각에 맞춰 Porta Marina에서 [폼페이 유적](https://www.google.com/maps/search/?api=1&query=Pompeii+Archaeological+Park+Porta+Marina){ target="_blank" rel="noopener" } 입장
-4. 부오나투어 한국어 해설 약 2시간 계획 · 예약 확정 대기, 이후 자유 관람
+3. 어린이 무료표를 먼저 받은 뒤 09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → [폼페이 유적](https://www.google.com/maps/search/?api=1&query=Pompeii+Archaeological+Park+Porta+Marina){ target="_blank" rel="noopener" } 입장
+4. 부오나투어 한국어 해설 약 2시간 · 투어 확정, 이후 자유 관람
 5. 14:30~15:30 전후 EAV로 나폴리 복귀 목표 · 실제 편은 출발 전에 확정
 6. 16:00 전후 숙소에서 휴식하며 다음 날 로마 이동 준비
 
 - 폼페이의 정기 휴관일은 12월 25일과 1월 1일이며 27일은 일반 개관 대상입니다. **2026년 연말 특별 운영은 재확인**합니다.
-- Pompeii Express 기본표를 검토하고 어린이 무료표와 변경·환불 규정을 구매 시 확인합니다.
+- 성인 Pompeii Express 2장은 [공식 예매처](https://pompeii.vivaticket.it/){ target="_blank" rel="noopener" }에서 직접 예매합니다. 아이들 무료표 2장은 여권을 챙겨 현장 매표소에서 받습니다.
 - 기존 26일 토요일 기준 08:05·14:53 등 EAV 열차 시각을 27일 일요일에 그대로 적용하지 않습니다. 일요일·연말 편을 12월 중순 재확인합니다.
 - 렌터카를 사용하지 않으며 에르콜라노는 제외합니다.
-- 영어 해설 투어는 예약하지 않습니다. 부오나투어 한국어 가이드는 예약 확정 대기입니다(2026-11-28 사용자 확인). 집합 시각·장소·조인/단독 여부·입장권 대행과 어린이 무료표 수령 절차를 확정 안내에서 확인하며 입장권 중복 구매를 피합니다. 미확정 시 자유 관람합니다.
+- 영어 해설 투어는 예약하지 않습니다. 미성년 동반을 가이드에게 미리 알리고, 무료표 수령에 필요한 도착 시각과 최종 집합 안내를 확인합니다.
 
 [폼페이 공식 안내](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/){ target="_blank" rel="noopener" } · [변경·재확인 기록](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-family-walk-2026-11-22.md){ target="_blank" rel="noopener" }
 
