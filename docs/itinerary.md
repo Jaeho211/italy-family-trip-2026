@@ -302,17 +302,18 @@
 <div class="day-card" id="day-0102">
   <h3>1월 2일 토요일 · 콜로세움과 귀국</h3>
   <p class="day-card__meta">11일차 · 기내</p>
-  <span class="status tentative">잠정</span><span class="status verified">겨울 운영 확인</span><span class="status waiting">30일 전 판매 대기</span><span class="status booking">시간대 예약 필요</span><span class="status recheck">짐보관·택시요금 재확인</span>
+  <span class="status tentative">잠정</span><span class="status verified">겨울 운영 확인</span><span class="status confirmed">14:15 예약 완료</span><span class="status recheck">짐보관·택시요금 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 콜로세움 시간대 입장권과 어린이 무료표·연령 증빙 절차를 확인해요. 판매창은 12월 3일경부터 확인해요.</li>
+    <li>방문 전 · 발권된 가족 4인 티켓과 여권을 준비하고 영문 이름을 대조해요.</li>
     <li>방문 전 · Navona 인근 외부 짐보관소 영업시간과 공항 택시 최신 요금을 확인해요.</li>
     <li>오늘 · 16:30 전후 짐을 찾고 17:00~17:30경 FCO로 출발해요. 일정이 밀리면 포로·팔라티노 관람을 줄여요.</li>
   </ul>
   <ul>
     <li data-place-ids="7">아침은 숙소에서 여유 있게 보내고 10:00 iFlat Luxury Navona Apartment 체크아웃</li>
-    <li data-place-ids="210">Piazza Navona 인근 외부 짐보관소에 짐을 맡긴 뒤 택시로 콜로세움 이동</li>
-    <li data-place-ids="210"><strong>11:00 콜로세움 입장 목표</strong> · 24h 기본 통합권</li>
-    <li data-place-ids="220,230">12:20~14:30 포로 로마노와 팔라티노 언덕 · 이후 늦은 점심</li>
+    <li data-place-ids="220">Piazza Navona 인근 외부 짐보관소에 짐을 맡긴 뒤 택시로 포로 로마노 이동</li>
+    <li data-place-ids="220,230">10:45~12:30 포로 로마노와 팔라티노 언덕 · 핵심 구역 중심</li>
+    <li>12:30~13:30 점심 · 13:45까지 콜로세움 입구 도착</li>
+    <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
     <li>16:30 전후 Navona 복귀 → 짐 수령</li>
     <li>17:00~17:30경 Roma Capitale 공식 택시로 FCO 직행 · Termini와 Leonardo Express는 기본 동선에서 제외</li>
     <li>현재 공식 정액은 아우렐리아누스 성벽 내부 ↔ FCO 직행 €55 · 2027년 1월 2일 출발 전 최신 요금 재확인</li>
@@ -323,8 +324,8 @@
     <ul>
       <li>겨울 운영: 콜로세움 08:30 개장, 포로·팔라티노 09:00 개장, 16:30 폐장</li>
       <li>콜로세움 입장 시간대 예약은 의무이며 방문 30일 전 판매 시작</li>
-      <li>2027년 1월 2일 표는 2026년 12월 3일경부터 공식 판매창 확인</li>
-      <li>어린이 무료표와 연령 증빙 절차를 판매 시 재확인</li>
+      <li>2026년 12월 4일 예약 확인: 2027년 1월 2일 14:15 가족 4인 발권 완료</li>
+      <li>어린이 무료표 발권 완료 · 전원 여권 지참</li>
       <li>숙소의 체크아웃 후 짐 보관은 기본 전제로 두지 않고 Navona 인근 외부 보관소의 실제 영업시간을 출발 전에 확인</li>
       <li>Roma Capitale 공식 공항 정액은 중간 경유·정차 없는 직접 이동 기준이며 현재 Fiumicino Airport ↔ Aurelian Walls €55</li>
     </ul>
