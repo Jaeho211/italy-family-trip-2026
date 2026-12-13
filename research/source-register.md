@@ -32,9 +32,9 @@
 | TRN-001 | FrecciaFAMILY 운임 | FrecciaFAMILY | Trenitalia | 운영사 공식 운임 안내 | 대상·할인·구매기한·좌석 제한 확인 | 2026-09-13 | 2026-09-30 | [원문](https://www.trenitalia.com/it/offerte/frecciafamily.html) |
 | TRN-002 | Frecce 상업 운임 | Offerte commerciali | Trenitalia | 운영사 공식 운임 안내 | FrecciaFAMILY 조건 교차 확인 | 2026-09-13 | 2026-09-30 | [원문](https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html) |
 | AMA-001 | 아말피 성탄절 운영 사례 | Events December 2025 | Visit Amalfi | 공식 관광 일정 | 과거 사례 | 2026-07-30 | 2026-12-01 | [원문](https://www.visitamalfi.info/en/eventi/month/2025-12/) |
-| POM-001 | 폼페이 운영·티켓 | Timetables and tickets | Pompeii Archaeological Park | 공식 안내 | 공식 확인 | 2026-07-30 | 2026-12-01 | [원문](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/) |
+| POM-001 | 폼페이 운영·티켓 | Timetables and tickets | Pompeii Archaeological Park | 공식 안내 | 공식 확인 | 2026-12-13 | 방문 전날 | [원문](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/) |
 | POM-002 | 폼페이 철도·입구 | How to get there | Pompeii Archaeological Park | 공식 교통 안내 | 공식 확인 | 2026-08-15 | 2026-12-15 | [원문](https://pompeiisites.org/en/visiting-info/how-to-get-there/) |
-| POM-003 | 폼페이 반입·기명표 규정 | Regulations for visitors | Pompeii Archaeological Park | 공식 방문 규정 | 공식 확인 | 2026-08-15 | 2026-12-15 | [원문](https://pompeiisites.org/en/visiting-info/regulations-for-visitors/) |
+| POM-003 | 폼페이 반입·기명표 규정 | Regulations for visitors | Pompeii Archaeological Park | 공식 방문 규정 | 공식 확인 | 2026-12-13 | 방문 전날 | [원문](https://pompeiisites.org/en/visiting-info/regulations-for-visitors/) |
 | POM-004 | 폼페이 식당·화장실·물품보관 | Visitor services | Pompeii Archaeological Park | 공식 편의시설 안내 | 공식 확인 | 2026-08-15 | 2026-12-15 | [원문](https://pompeiisites.org/en/visiting-info/visitor-services/) |
 | EAV-001 | Napoli–Pompei–Sorrento 열차 | Linea Napoli–Pompei–Sorrento dal 28 marzo 2026 | EAV | 공식 시간표 | 현행 시각 확인 | 2026-08-15 | 2026년 성탄 특별공지 시 | [원문](https://www.eavsrl.it/orari-linee-ferroviarie/) |
 | EAV-002 | 성 스테파노 철도 운영 사례 | Festività Natale 2025 | EAV | 과거 공식 특별운행 | 과거 사례 | 2026-08-15 | 2026년 성탄 특별공지 시 | [원문](https://www.eavsrl.it/festivita-natale-2025/) |

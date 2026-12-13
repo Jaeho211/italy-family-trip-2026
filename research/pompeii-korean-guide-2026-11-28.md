@@ -44,3 +44,10 @@
 - [부오나투어 상품 안내](https://experiences.myrealtrip.com/products/6000660){ target="_blank" rel="noopener" }: 09:30 Porta Marina Superiore 매표소 집합 안내. 투어와 유적지 입장권은 별도이며, 미성년 동반 가족은 티켓 구매대행 대상이 아니다. 아이 동반을 가이드에게 미리 알리고 아이들 무료표는 매표소에서 직접 받는다.
 - [폼페이 고고학공원 공식 안내](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/){ target="_blank" rel="noopener" }: 도시 유적 기본권은 Pompeii Express이며 공식 페이지가 Vivaticket으로 연결한다. 성인 2장 직접 예매는 가족 확인 사항이며 발권 완료로 보지 않는다. 어린이 여권 지참.
 - 재확인: 예매 시 날짜와 표 유형, 방문 전날 최종 집합과 무료표 수령 시각, 출발 전 일요일·연말 EAV와 유적지 특별 운영.
+
+## 입장권 발권 · 2026-12-13
+
+- 가족 확인: 공식 Vivaticket에서 12/27 Pompeii Express 가족 4인(성인 2 · 18세 미만 무료 2), 09:00 시간대를 발권했다. 어린이 무료표도 온라인으로 받았으므로 위의 현장 수령 단계는 더 이상 필요 없다. 예약번호·티켓 코드·가격·결제정보는 기록하지 않는다.
+- [폼페이 공식 운영·티켓 안내](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/){ target="_blank" rel="noopener" } (2026-12-13 확인): 사전 구매자는 PDF 티켓을 받으며 인쇄하거나 스마트폰으로 보여줄 수 있다. 같은 표로 나갔다 다시 들어올 수 없다. 2026년 12월 특별 운영 공지는 아직 없다.
+- [폼페이 방문 규정](https://pompeiisites.org/en/visiting-info/regulations-for-visitors/){ target="_blank" rel="noopener" } (2026-12-13 확인): 표에 소지자 이름과 입장일·시간대가 적히며, 직원이 신분증을 요구할 수 있고 이름이 다르면 입장이 거부된다. 전원 여권 지참.
+- 미확인: 09:00 시간대 표와 09:30 투어 집합의 실제 입장 순서. 방문 전날 가이드 최종 안내로 확인한다.

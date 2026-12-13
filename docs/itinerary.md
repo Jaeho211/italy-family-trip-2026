@@ -141,11 +141,11 @@
 <div class="day-card" id="day-1227">
   <h3>12월 27일 일요일 · 폼페이 기차 당일치기</h3>
   <p class="day-card__meta">5일차 · 나폴리 4/4박</p>
-  <span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status booking">성인표 직접 예매</span><span class="status recheck">일요일 열차 재확인</span>
+  <span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status recheck">일요일 열차 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · <a href="https://pompeii.vivaticket.it/" target="_blank" rel="noopener">공식 예매처</a>에서 12/27 성인 Pompeii Express 2장을 직접 예매하고, EAV 일요일·연말 운행과 유적지 특별 운영을 재확인해요.</li>
+    <li>방문 전 · EAV 일요일·연말 운행과 유적지 특별 운영을 재확인해요.</li>
     <li>오늘 · 작은 가방·운동화·물과 간식을 챙겨요. 30×30×15cm 초과 가방은 반입할 수 없어요.</li>
-    <li>오늘 · 아이들 여권을 챙겨 매표소에서 무료표 2장을 받고, 09:30 집합에 늦지 않게 도착해요.</li>
+    <li>오늘 · 가족 4명 PDF 입장권(휴대폰 제시 가능)과 전원 여권을 챙기고, 09:30 집합에 늦지 않게 도착해요.</li>
   </ul>
   <ul>
     <li>07:10 전후 숙소 출발 → 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토</li>
@@ -160,9 +160,9 @@
     <ul>
       <li>폼페이 겨울 일반 운영 09:00~17:00, 마지막 입장 15:30 · 12/27 특별 운영 여부는 재확인</li>
       <li>정기 휴관일은 12월 25일과 1월 1일이므로 12월 27일은 일반 개관 대상이나 특별 공지는 별개</li>
-      <li>성인표는 Pompeii Express 기본권으로 직접 예매 · Villa dei Misteri 관람 때만 Pompeii+ 검토 · 변경·환불 규정은 구매 화면에서 확인</li>
+      <li>Pompeii Express 가족 4인(성인 2 · 어린이 무료 2) 09:00 시간대 발권 완료(2026-12-13) · 기명표라 이름 대조·신분증 확인 가능 · 같은 표로 재입장 불가</li>
       <li>기존 12/26 토요일용 08:05·14:53 등의 열차 시각을 12/27 일요일에 그대로 적용하지 않음 · EAV 실제 시간표는 12월 중순 확인</li>
-      <li>한국어 투어는 확정, 유적지 입장권은 별도 · 미성년 동반을 가이드에게 미리 알리고 무료표 수령 소요 시간과 최종 집합 안내를 확인</li>
+      <li>한국어 투어는 확정, 유적지 입장권은 가족이 별도 발권 완료 · 미성년 동반을 가이드에게 미리 알리고 최종 집합 안내를 확인</li>
     </ul>
     <p><a href="https://pompeiisites.org/en/visiting-info/timetables-and-tickets/" target="_blank" rel="noopener">폼페이 공식 운영·티켓 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-family-walk-2026-11-22.md" target="_blank" rel="noopener">일정 변경·재확인 기록</a></p>
   </details>
