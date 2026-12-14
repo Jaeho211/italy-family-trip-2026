@@ -10,17 +10,17 @@
 
 ## 12월 28일 · 판테온과 구시가지
 
-<span class="status tentative">잠정</span><span class="status verified">일반 운영 확인</span><span class="status review">사전구매 권장</span>
+<span class="status confirmed">판테온 예매 완료</span><span class="status verified">일반 운영 확인</span><span class="status recheck">조기 체크인·특별 운영 확인</span>
 
-나폴리 출발 → 로마 도착·짐 보관/체크인 → 점심 → [Pantheon](https://www.google.com/maps/search/?api=1&query=Pantheon+Rome){ target="_blank" rel="noopener" } → Piazza Navona → Campo de' Fiori → 숙소
+나폴리 출발 → 로마 도착·택시 이동 → 짐 보관/점심 → 체크인 → [Pantheon](https://www.google.com/maps/search/?api=1&query=Pantheon+Rome){ target="_blank" rel="noopener" } → Piazza Navona → Campo de' Fiori → 숙소
 
 - 예약한 Frecciarossa 9532로 Napoli Centrale 10:40 출발, Roma Termini 11:55 도착 예정입니다.
-- 나폴리에서 이동하는 날이므로 판테온을 너무 이르게 고정하지 않고 **16:00 전후 내부 관람**을 목표로 합니다.
+- 판테온 **16:00~17:00 입장 시간대 예약 완료**(2026-12-14 사용자 확인)입니다. 16:00 전후 도착을 목표로 합니다.
 - 일반 운영은 09:00~19:00, 개인 마지막 입장은 18:30입니다.
 - 12월 25일과 1월 1일은 휴관이므로 28일은 현재 규정상 운영일입니다.
-- 어린이 무료 입장권도 함께 발급하고 연령 증빙을 준비합니다.
-- 숙소 공개 체크인은 15:00 이후입니다. 체크인 전 도착하면 호스트 짐 보관 가능 여부를 확인하고, 불가하면 나보나 인근 외부 짐보관을 사용합니다.
-- 판테온 관람 후 나보나 광장과 캄포 데 피오리를 연결하는 짧은 도보 루프로 마무리해 첫날 체력을 아낍니다.
+- 어린이 무료 입장권을 포함한 전원 입장권을 오프라인으로 저장하고 여권을 준비합니다.
+- Roma Termini 공식 택시 승강장에서 큰 차량을 이용해 12:30~13:00 전후 숙소 도착을 예상합니다. 13:00 전후 조기 체크인 또는 짐 보관 가능 여부는 미확정입니다. 정규 체크인은 15:00 이후이며 둘 다 불가하면 나보나 인근 외부 짐보관을 사용합니다. 점심 후 체크인·짐 정리를 마치고 판테온으로 도보 이동합니다.
+- 17:00 이후 나보나 광장과 크리스마스 마켓(운영 시)을 둘러보고, 여유가 있으면 캄포 데 피오리까지 짧게 산책한 뒤 저녁·휴식으로 마무리합니다.
 
 [판테온 공식 안내](https://direzionemuseiroma.cultura.gov.it/en/pantheon/){ target="_blank" rel="noopener" } · [상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md){ target="_blank" rel="noopener" }
 

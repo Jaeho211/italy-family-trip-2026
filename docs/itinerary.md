@@ -171,26 +171,28 @@
 <div class="day-card" id="day-1228">
   <h3>12월 28일 월요일 · 로마 이동과 판테온</h3>
   <p class="day-card__meta">6일차 · 로마 1/5박</p>
-  <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status booking">판테온 예매 필요</span><span class="status recheck">짐 보관·종교행사 재확인</span>
+  <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status confirmed">판테온 예매 완료</span><span class="status recheck">조기 체크인·짐 보관·종교행사 재확인</span>
   <p class="route">Napoli Centrale → Roma Termini → Navona 숙소 → Pantheon → Piazza Navona → Campo de' Fiori → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 판테온 가족 4명의 같은 시간대 입장권과 어린이 무료표를 함께 준비해요. 종교행사에 따른 시간 변경도 확인해요.</li>
-    <li>방문 전 · 숙소 체크인 전 짐 보관을 확인하고, 불가하면 Navona 인근 외부 보관소를 이용해요.</li>
+    <li>방문 전 · 판테온 전자 입장권을 오프라인으로 저장하고 전원 여권을 챙겨요. 종교행사에 따른 시간 변경도 확인해요.</li>
+    <li>방문 전 · 13:00 전후 조기 체크인 또는 짐 보관 가능 여부를 호스트에게 확인하고, 모두 불가하면 Navona 인근 외부 보관소를 이용해요.</li>
   </ul>
   <ul>
     <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
-    <li data-place-ids="7">택시로 iFlat Luxury Navona Apartment 이동 → 체크인 전이면 짐 보관 후 점심</li>
-    <li data-place-ids="30"><strong>16:00 전후 판테온 내부 관람</strong>을 목표로 열차 지연과 체크인 변수를 흡수</li>
-    <li data-place-ids="30,40,42,7">판테온 → 나보나 광장 → 캄포 데 피오리를 짧은 도보 루프로 연결하고 숙소 복귀</li>
+    <li data-place-ids="7">12:30~13:00 전후 숙소 도착 예상 · Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량 이용(교통·대기 상황에 따라 변동)</li>
+    <li>13:00~15:00 점심·휴식 · 조기 체크인 또는 짐 보관은 호스트 확인 후 진행</li>
+    <li data-place-ids="7">15:00 이후 정규 체크인 및 짐 정리(조기 체크인 가능 시 앞당김) → 판테온으로 도보 이동</li>
+    <li data-place-ids="30"><strong>16:00~17:00 판테온 입장 시간대 · 예약 완료</strong> · 가능하면 16:00 전후 도착</li>
+    <li data-place-ids="40,42,7">17:00 이후 나보나 광장·크리스마스 마켓(운영 시), 여유가 있으면 캄포 데 피오리 산책 → 저녁·숙소 복귀</li>
   </ul>
   <details class="day-details">
     <summary>운영·티켓 확인 더보기</summary>
     <ul>
       <li>판테온 일반 운영 09:00~19:00, 개인 마지막 입장 18:30</li>
       <li>12월 25일과 1월 1일 휴관이며 12월 28일은 현재 일반 규정상 운영일</li>
-      <li>공식 Musei Italiani에서 가족 4명의 같은 시간대와 어린이 무료표를 함께 확보</li>
+      <li>공식 Musei Italiani 입장권 예약 완료(2026-12-14 사용자 확인) · 어린이 무료표 포함 전원 티켓과 여권 준비</li>
       <li>종교행사에 따른 시간 변경은 2026년 12월 공지에서 재확인</li>
-      <li>숙소 체크인은 공개 리스팅 기준 15:00 이후이며, 체크인 전 짐 보관이 불가하면 Navona 인근 외부 짐보관소 사용</li>
+      <li>숙소 정규 체크인은 15:00 이후 · 13:00 전후 조기 체크인 또는 짐 보관은 미확정 · 둘 다 불가하면 Navona 인근 외부 짐보관소 사용</li>
     </ul>
     <p><a href="https://direzionemuseiroma.cultura.gov.it/en/pantheon/" target="_blank" rel="noopener">판테온 공식 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
   </details>
