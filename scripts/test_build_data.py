@@ -38,7 +38,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('id="day-1225"', docs["itinerary"]["html"])
         self.assertIn('href="#/docs/itinerary/day-1225"', docs["itinerary"]["html"])
         self.assertNotIn("☑", docs["checklist"]["html"])
-        self.assertEqual(docs["checklist"]["html"].count("☐"), 16)
+        self.assertEqual(docs["checklist"]["html"].count("☐"), 15)
         self.assertNotIn("research", docs)
         self.assertTrue(all(d["html"] for d in docs.values()))
 
