@@ -20,6 +20,12 @@ class BuildDataTest(unittest.TestCase):
             for step in day["steps"]:
                 self.assertTrue(set(step["places"]) <= ids)
 
+    def test_day_reminders(self):
+        days = build_data(ROOT)["days"]
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 16)
+        self.assertEqual(next(day for day in days if day["date"] == "2026-12-26")["reminders"], [])
+        self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
+
     def test_arrival_day_map(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-23")
@@ -31,8 +37,8 @@ class BuildDataTest(unittest.TestCase):
         docs = build_documents(ROOT)
         self.assertIn('id="day-1225"', docs["itinerary"]["html"])
         self.assertIn('href="#/docs/itinerary/day-1225"', docs["itinerary"]["html"])
-        self.assertIn("☑", docs["checklist"]["html"])
-        self.assertIn("☐", docs["checklist"]["html"])
+        self.assertNotIn("☑", docs["checklist"]["html"])
+        self.assertEqual(docs["checklist"]["html"].count("☐"), 16)
         self.assertNotIn("research", docs)
         self.assertTrue(all(d["html"] for d in docs.values()))
 

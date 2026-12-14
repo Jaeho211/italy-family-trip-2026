@@ -14,7 +14,7 @@
   <p class="route">로마 FCO 공항 → Leonardo Express → Roma Termini → The RomeHello</p>
   <span class="status confirmed">항공·숙소 확정</span><span class="status recheck">늦은 체크인 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>출발 전 · 숙소에 늦은 체크인을 재확인하고 Leonardo Express 겨울 시간표·막차를 확인해요.</li>
+    <li>출발 전 · 숙소 늦은 체크인 방법과 Leonardo Express 막차를 확인해요.</li>
   </ul>
   <ul>
     <li data-place-ids="3">인천 14:05 출발 → 로마 FCO 19:35 도착</li>
@@ -30,11 +30,8 @@
   <span class="status confirmed">열차·나폴리 숙소 예약 완료</span><span class="status tentative">저녁 자유 산책·식사 유동적</span><span class="status recheck">이브 영업·교통 재확인</span>
   <p class="route">Roma Termini → Napoli Centrale → 키아이아 숙소 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I(선택) → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · The RomeHello 체크아웃 후 짐 보관과 Frecciarossa 열차 운행 변경을 확인해요.</li>
-    <li>오늘 · 13:10 전후 짐을 찾고 13:30까지 Roma Termini에 도착해요. 내일 아말피 여행에서 먹을 간식·물은 가능하면 로마에서 열차 탑승 전에 준비해요.</li>
-    <li>오늘 · 성탄절에는 슈퍼마켓 대부분이 닫을 수 있어요. 체크인 후 숙소 근처에서 내일 저녁거리까지 미리 사 둬요.</li>
-    <li>현장에서 · 12/24 크리스마스이브 상점·식당 조기 종료에 대비해 저녁을 산책 전에 먼저 해결해요. 외식·포장·숙소 식사 중 편한 방법으로 정하고, 예약 식사는 필수가 아니에요.</li>
-    <li>현장에서 · 키아이아는 이브 낮~저녁에 거리 인파가 많아 2024·2025년에 시 조례로 통제된 사례가 있어요. 택시가 숙소 근처로 못 들어가면 Linea 2 Piazza Amedeo역에서 걸어가요. 2026년 조례는 12월 중순에 확인해요.</li>
+    <li>방문 전 · The RomeHello 체크아웃 후 짐 보관을 확인해요.</li>
+    <li>오늘 · 내일 아말피에서 먹을 점심·간식·물과 숙소 저녁거리를 미리 사 둬요.</li>
   </ul>
   <ul>
     <li data-place-ids="5">11:00 The RomeHello 체크아웃 → 가능하면 짐 보관 후 테르미니 근처에서 점심</li>
@@ -69,10 +66,9 @@
   <span class="status weather">날씨 조건부</span><span class="status confirmed">Noleggiare 차량 예약 완료</span><span class="status confirmed">간편식 지참</span><span class="status recheck">성탄절 수령 재확인</span>
   <p class="route">나폴리 → 포지타노 → 아말피 → 라벨로 선택 → 살레르노 방향 → 나폴리 중앙역 조기 반납 → 숙소 저녁·휴식</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>출발 전 · 성탄절 08:00 차량 수령과 Linea 2 시간표를 재확인해요. 차량 수령은 48시간 전에 확인해요.</li>
-    <li>전날 저녁 · 날씨와 도로 통제를 보고 출발 여부를 최종 결정해요.</li>
-    <li>오늘 · 준비한 간편식과 물을 챙겨요. 15:30~16:00에는 해안을 출발해 어두워지기 전에 해안도로를 빠져나와요.</li>
-    <li>반납할 때 · 차량 상태·연료·주차면·열쇠 투입을 사진과 영상으로 기록해요.</li>
+    <li>출발 전 · 성탄절 08:00 렌터카 수령과 Key-box 조기 반납 가능 여부를 확인해요.</li>
+    <li>전날 저녁 · 날씨·SS163 도로 통제를 확인하고 출발 여부를 결정해요.</li>
+    <li>반납할 때 · 무인 반납 시 차량·연료·주차면·열쇠 투입을 사진과 영상으로 남겨요.</li>
   </ul>
   <ul>
     <li>08:00 Noleggiare 나폴리 중앙역점에서 자동변속 하이브리드 또는 동급 차량 수령 · 예약 반납은 22:00이지만 돌아오는 즉시 조기 반납 목표</li>
@@ -107,11 +103,6 @@
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
   <span class="status tentative">가족 자유관광</span><span class="status review">톨레도역 기본 · 산텔모 성 선택</span><span class="status recheck">공휴일 운영·교통 재확인</span>
   <p class="route">Piazza Cavour → 나폴리 대성당(선택) → 산 그레고리오 아르메노 거리 → Spaccanapoli → Via Toledo → 톨레도 지하철역(기본) → [선택: Linea 1 Vanvitelli → 산텔모 성 → Funicolare Centrale] → Galleria Umberto I → Piazza del Plebiscito → 숙소</p>
-  <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 12/26 Santo Stefano 공휴일의 공방·피자 가게 영업, Linea 2·Linea 1·중앙 푸니쿨라 운행과 산텔모 성 특별 개방을 확인해요.</li>
-    <li>오늘 · 톨레도 지하철역의 푸른 내부를 기본으로 구경해요. 산텔모 성은 날씨가 좋고 개방한 경우에만 추가하며, 아이들이 피곤하면 바로 평지 코스로 전환해요.</li>
-    <li>현장에서 · 영어 가이드 투어는 제외하고 성당 내부는 선택해요. 산텔모 성이 닫거나 비가 오면 Galleria Umberto I·Piazza del Plebiscito에서 여유 있게 쉬어요.</li>
-  </ul>
   <ul>
     <li>09:30~10:00 키아이아 숙소 출발 → Piazza Amedeo역에서 Linea 2로 Piazza Cavour 이동 · 공휴일 운행이 맞지 않으면 택시</li>
     <li data-place-ids="122" data-priority="optional">10:30 전후 나폴리 대성당 외관 · 공휴일 전례와 내부 개방에 따라 생략 가능</li>
@@ -143,9 +134,8 @@
   <p class="day-card__meta">5일차 · 나폴리 4/4박</p>
   <span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status recheck">일요일 열차 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · EAV 일요일·연말 운행과 유적지 특별 운영을 재확인해요.</li>
-    <li>오늘 · 작은 가방·운동화·물과 간식을 챙겨요. 30×30×15cm 초과 가방은 반입할 수 없어요.</li>
-    <li>오늘 · 가족 4명 PDF 입장권(휴대폰 제시 가능)과 전원 여권을 챙기고, 09:30 집합에 늦지 않게 도착해요.</li>
+    <li>방문 전 · 폼페이행 EAV 일요일 출발·복귀편과 가이드 최종 집합 안내를 확인해요.</li>
+    <li>오늘 · 입장권 4장·여권·30×30×15cm 이하 작은 가방을 챙겨요.</li>
   </ul>
   <ul>
     <li>07:10 전후 숙소 출발 → 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토</li>
@@ -174,8 +164,7 @@
   <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status confirmed">판테온 예매 완료</span><span class="status recheck">조기 체크인·짐 보관·종교행사 재확인</span>
   <p class="route">Napoli Centrale → Roma Termini → Navona 숙소 → Pantheon → Piazza Navona → Campo de' Fiori → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 판테온 전자 입장권을 오프라인으로 저장하고 전원 여권을 챙겨요. 종교행사에 따른 시간 변경도 확인해요.</li>
-    <li>방문 전 · 13:00 전후 조기 체크인 또는 짐 보관 가능 여부를 호스트에게 확인하고, 모두 불가하면 Navona 인근 외부 보관소를 이용해요.</li>
+    <li>방문 전 · 13:00 전후 조기 체크인 또는 짐 보관을 호스트에게 확인해요. 모두 불가하면 외부 보관소를 이용해요.</li>
   </ul>
   <ul>
     <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
@@ -204,10 +193,7 @@
   <span class="status tentative">일정 합의</span><span class="status verified">박물관·공연 확인</span><span class="status confirmed">바티칸 09:00 단체투어 예약 완료</span><span class="status verified">발레 2석 예매 완료</span>
   <p class="route">Vatican Museums → Sistine Chapel → St. Peter's Basilica·Square → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>바티칸 09:00 단체 정규투어(14~20명)는 예약 확정됐어요. 집합 시각·장소, 투어 전용 입장권 및 어린이 요금을 확인해요.</li>
-    <li>출발 1주 전 · 발레 공연 변경 여부를 재확인해요.</li>
-    <li>오늘 · 대성당 보안검색 시간을 확보하고, 공연 관람 가족은 이른 저녁 후 19:15까지 Teatro Costanzi에 도착해요.</li>
-    <li>현장에서 · 공연이 끝나면 FREENOW 또는 Uber Taxi로 면허 택시를 불러 숙소로 돌아와요.</li>
+    <li>방문 전 · 바티칸 09:00 투어의 최종 집합 시각·장소와 입장권 안내를 확인해요.</li>
   </ul>
   <ul>
     <li data-place-ids="10">예약 안내에 맞춰 집합 · 09:00 바티칸 단체 정규투어 시작(예약 완료)</li>
@@ -246,10 +232,8 @@
   <span class="status tentative">일정 합의</span><span class="status confirmed">렌터카 예약 완료</span><span class="status recheck">겨울 특별 운영 재확인</span>
   <p class="route">로마 → 치비타 디 바뇨레조 → 오르비에토 → 로마</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 치비타 입장권(1인 €5, 6세 미만 무료)을 공식 사이트나 앱에서 미리 사 두면 평일 매표소를 찾지 않아도 돼요.</li>
-    <li>방문 전 · 오르비에토 두오모 연말 운영, 차량 등급·보장·보증금과 점심 식당 영업을 확인해요.</li>
-    <li>출발 전 · 비·안개·결빙 우려가 크면 렌터카 일정을 다시 판단해요.</li>
-    <li>반납 전 · 연료를 보충하고 20:00까지 Roma Termini에 차량을 반납해요.</li>
+    <li>전날 저녁 · 날씨를 보고 치비타 입장권 4장을 온라인 구매하거나 현장에서 구매해요.</li>
+    <li>출발 전 · 비·안개·결빙 우려가 크면 운전 일정을 조정해요.</li>
   </ul>
   <ul>
     <li>07:30 숙소에서 택시 출발 → 08:00 Noleggiare Roma Termini에서 차량 수령</li>
@@ -269,9 +253,7 @@
   <span class="status tentative">잠정</span><span class="status booking">저녁 예약 필요</span><span class="status recheck">공식 행사 발표 대기</span>
   <p class="route">Navona 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 새해 전야 저녁을 사전 예약해요.</li>
-    <li>방문 전 · 공식 행사·교통 통제 발표를 확인하고 자정 관람 위치와 어린이 동반 귀가 동선을 정해요.</li>
-    <li>오늘 · 15:30~16:00 전후 숙소로 돌아와 자정 행사 전에 쉬어요.</li>
+    <li>방문 전 · 새해 전야 저녁 예약과 공식 행사·귀가 동선을 정해요.</li>
   </ul>
   <ul>
     <li data-place-ids="50">10:30 전후 숙소 출발 → 트레비 분수</li>
@@ -288,8 +270,7 @@
   <p class="day-card__meta">10일차 · 로마 5/5박</p>
   <span class="status tentative">잠정</span><span class="status recheck">공식 프로그램 발표 대기</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · Rome Parade·Roma Capodarte 공식 프로그램을 확인하고 가족형 행사를 골라요.</li>
-    <li>오늘 · 전날 귀가 시간에 맞춰 늦게 시작해요. 행사가 맞지 않으면 대신 트라스테베레 산책을 해요.</li>
+    <li>방문 전 · Rome Parade·Roma Capodarte 공식 프로그램에서 가족형 행사를 골라요.</li>
   </ul>
   <ul>
     <li>전날 귀가 시간에 맞춰 늦게 시작</li>
@@ -306,9 +287,8 @@
   <p class="day-card__meta">11일차 · 기내</p>
   <span class="status tentative">잠정</span><span class="status verified">겨울 운영 확인</span><span class="status confirmed">14:15 예약 완료</span><span class="status recheck">짐보관·택시요금 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 발권된 가족 4인 티켓과 여권을 준비하고 영문 이름을 대조해요.</li>
-    <li>방문 전 · Navona 인근 외부 짐보관소 영업시간과 공항 택시 최신 요금을 확인해요.</li>
-    <li>오늘 · 16:30 전후 짐을 찾고 17:00~17:30경 FCO로 출발해요. 일정이 밀리면 포로·팔라티노 관람을 줄여요.</li>
+    <li>방문 전 · 나보나 인근 짐보관소를 확보해요.</li>
+    <li>오늘 · 콜로세움 가족 4인 입장권과 여권을 챙겨요.</li>
   </ul>
   <ul>
     <li data-place-ids="7">아침은 숙소에서 여유 있게 보내고 10:00 iFlat Luxury Navona Apartment 체크아웃</li>

@@ -295,7 +295,7 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
       <SectionHeading titleId="prep-title" overline="PREPARE" title="여행 준비" />
       <div className="resource-links">
         <a href="#/reservations"><Icon name="ticket" size={26} /><strong>예약 현황</strong><span>완료·예매 예정·재확인 항목</span></a>
-        <a href="#/docs/checklist"><Icon name="list" size={26} /><strong>출발 전 체크리스트</strong><span>준비물과 출발 전 점검</span></a>
+        <a href="#/docs/checklist"><Icon name="list" size={26} /><strong>여행 준비 체크리스트</strong><span>준비물과 꼭 해결할 일</span></a>
         <a href={mapUrl()}><Icon name="map" size={26} /><strong>여행 지도</strong><span>권역·날짜별 장소</span></a>
         <a href="#/docs/itinerary"><Icon name="doc" size={26} /><strong>상세 일정 문서</strong><span>전체 계획과 공식 출처</span></a>
         <a href="#/restaurants"><Icon name="pin" size={26} /><strong>식당 찾기</strong><span>로마·나폴리·오르비에토 후보 검색</span></a>
@@ -327,11 +327,12 @@ function DayNav({ days, current, goDay }: {
   </div>;
 }
 function Checks({ reminders }: {reminders: string[]}) {
+  if (!reminders.length) return null;
   return <section className="checks-card" aria-labelledby="checks-title">
     <div id="checks" className="anchor" />
     <h2 id="checks-title"><Icon name="check" size={20} />출발 전·당일 확인</h2>
     <ul className="checks-list">
-      {(reminders.length > 0 ? reminders : ['추가 준비사항은 기존 상세 일정에서 확인하세요.']).map((note, index) => {
+      {reminders.map((note, index) => {
         const [lead, ...rest] = note.split(' · ');
         return <li key={index}>
           {rest.length > 0 ? <><b>{lead}</b><span>{rest.join(' · ')}</span></> : <span>{note}</span>}
@@ -481,7 +482,7 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
         <nav className="summary-actions" aria-label="이날 바로가기">
           <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />이날 지도</a>
           <a href="#steps" onClick={event => { event.preventDefault(); scrollToSection('steps'); }}><Icon name="down" size={18} />이동 순서</a>
-          <a href="#checks" onClick={event => { event.preventDefault(); scrollToSection('checks'); }}><Icon name="check" size={18} />확인사항</a>
+          {day.reminders.length > 0 && <a href="#checks" onClick={event => { event.preventDefault(); scrollToSection('checks'); }}><Icon name="check" size={18} />확인사항</a>}
         </nav>
       </section>
 
