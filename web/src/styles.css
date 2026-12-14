@@ -597,3 +597,18 @@ p, li { line-height: 1.7; }
 .document-content details { margin: 12px 0; }
 .document-content summary { cursor: pointer; font-weight: 650; }
 .restaurant-widget { display: block; width: 100%; height: 85vh; min-height: 560px; border: 1px solid var(--border); border-radius: 12px; margin-top: 18px; }
+.restaurant-head { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+@media (max-width: 720px) {
+  /* Phone: header, a slim title row and the full-height map, with nothing to scroll. */
+  html.restaurant-route, html.restaurant-route body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+  .restaurant-mode { min-height: 0; }
+  .restaurant-mode .footer { display: none; }
+  .restaurant-page { width: 100%; padding: 0; }
+  .restaurant-head { flex-direction: row; align-items: center; gap: 14px; height: 44px; padding: 0 16px; }
+  .restaurant-head h1 { font-size: 18px; letter-spacing: -.02em; }
+  .restaurant-widget {
+    height: calc(100vh - 57px - 44px - var(--tabbar-h) - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    height: calc(100dvh - 57px - 44px - var(--tabbar-h) - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    min-height: 320px; margin: 0; border: 0; border-top: 1px solid var(--border); border-radius: 0;
+  }
+}

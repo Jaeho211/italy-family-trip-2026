@@ -543,6 +543,10 @@ export default function App() {
     return () => window.removeEventListener('hashchange', syncRoute);
   }, []);
   useEffect(() => {
+    // On a phone the restaurant map fills the screen, so the outer page must not scroll.
+    document.documentElement.classList.toggle('restaurant-route', restaurantView);
+  }, [restaurantView]);
+  useEffect(() => {
     const controller = new AbortController();
     fetch(base + 'data/trip-data.json', {signal:controller.signal})
       .then(response => {
@@ -562,14 +566,14 @@ export default function App() {
   const goDay = (date: string) => { window.location.hash = '#/day/' + date; };
   const tab: Tab = reservationsView ? 'reservations' : mapDate !== null ? 'map'
     : current || hash === '#/schedule' ? 'schedule' : 'home';
-  return <div className="app-shell">
+  return <div className={restaurantView ? 'app-shell restaurant-mode' : 'app-shell'}>
     <Header tab={tab} />
     {error && <main className="loading wrap"><h1>데이터를 불러오지 못했어요.</h1><p>{error}</p><button type="button" onClick={() => window.location.reload()}>다시 불러오기</button></main>}
     {!error && !data && <main className="loading wrap" aria-busy="true"><div className="skeleton hero-skeleton" /><div className="skeleton line" /><div className="skeleton line short" /></main>}
     {data && <div className="view" key={hash}>
       {documentRoute
         ? <DocumentsPage slug={documentRoute[1]} anchor={documentRoute[2]} />
-        : restaurantView ? <main className="wrap document-page"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1><iframe className="restaurant-widget" title="로마·나폴리·오르비에토 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
+        : restaurantView ? <main className="wrap document-page restaurant-page"><div className="restaurant-head"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1></div><iframe className="restaurant-widget" title="로마·나폴리·오르비에토 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
         : reservationsView
         ? <ReservationsPage />
         : mapDate !== null ? <MapPage data={data} date={mapDate} goDay={goDay} />
