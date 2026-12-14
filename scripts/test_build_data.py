@@ -39,6 +39,17 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(next(day for day in days if day["date"] == "2026-12-26")["reminders"], [])
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
+    def test_arrival_guide(self):
+        day = build_data(ROOT)["days"][0]
+        html = day["details"]
+        for fragment in ('arrival-guide', 'arrival-metrics', 'arrival-sign',
+                         'arrival-phrase', 'arrival-form', 'arrival-board',
+                         'arrival-times', 'arrival-fallback', '€28', 'Roma Termini'):
+            self.assertIn(fragment, html)
+        self.assertEqual(html.count('class="arrival-step"'), 5)
+        self.assertIn('open=', html)
+        self.assertIn('arrival-guide', build_documents(ROOT)["itinerary"]["html"])
+
     def test_arrival_day_map(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-23")
