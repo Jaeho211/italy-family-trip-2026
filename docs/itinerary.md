@@ -134,16 +134,16 @@
 <div class="day-card" id="day-1227">
   <h3>12월 27일 일요일 · 폼페이 기차 당일치기</h3>
   <p class="day-card__meta">5일차 · 나폴리 4/4박</p>
-  <span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status recheck">일요일 열차 재확인</span>
+  <span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status verified">일요일 열차 확인</span><span class="status recheck">연말 특별 운행 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 폼페이행 EAV 일요일 출발·복귀편과 가이드 최종 집합 안내를 확인해요.</li>
+    <li>방문 전 · 가이드 최종 집합 안내와 EAV 연말 특별 운행 공지를 확인해요.</li>
     <li>오늘 · 입장권 4장·여권·30×30×15cm 이하 작은 가방을 챙겨요.</li>
   </ul>
   <ul>
     <li>07:10 전후 숙소 출발 → 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토</li>
-    <li>08:00 전후 EAV로 Pompei Scavi–Villa dei Misteri 이동 목표 · 12/27 일요일 실제 열차편은 미확정</li>
+    <li>08:00 Napoli Porta Nolana 출발 EAV(Napoli Garibaldi 경유) → 08:39 Pompei Scavi–Villa dei Misteri 도착 · 놓치면 08:30 출발 → 09:09 도착</li>
     <li data-place-ids="110">09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → 부오나투어 한국어 해설 약 2시간 → 자유 관람</li>
-    <li>점심·휴식 후 14:30~15:30 전후 EAV로 나폴리 복귀 목표 · 실제 열차는 출발 전 확정</li>
+    <li>점심·휴식 후 Pompei Scavi 14:35·15:05·15:35 출발 EAV로 나폴리 복귀(Napoli Garibaldi 15:13·15:43·16:13 도착)</li>
     <li data-place-ids="6">16:00 전후 숙소 복귀, 다음 날 로마 이동을 위해 휴식</li>
     <li>렌터카 미사용, 에르콜라노 제외</li>
   </ul>
@@ -153,7 +153,7 @@
       <li>폼페이 겨울 일반 운영 09:00~17:00, 마지막 입장 15:30 · 12/27 특별 운영 여부는 재확인</li>
       <li>정기 휴관일은 12월 25일과 1월 1일이므로 12월 27일은 일반 개관 대상이나 특별 공지는 별개</li>
       <li>Pompeii Express 가족 4인(성인 2 · 어린이 무료 2) 09:00 시간대 발권 완료(2026-12-13) · 기명표라 이름 대조·신분증 확인 가능 · 같은 표로 재입장 불가</li>
-      <li>기존 12/26 토요일용 08:05·14:53 등의 열차 시각을 12/27 일요일에 그대로 적용하지 않음 · EAV 실제 시간표는 12월 중순 확인</li>
+      <li>EAV 나폴리–소렌토선 2026-10-17 시행 시간표 기준 · 소렌토선은 일요일에도 평일과 같은 30분 간격 운행 · 연말 특별 운행·파업 공지는 출발 전 재확인</li>
       <li>한국어 투어는 확정, 유적지 입장권은 가족이 별도 발권 완료 · 미성년 동반을 가이드에게 미리 알리고 최종 집합 안내를 확인</li>
     </ul>
     <p><a href="https://pompeiisites.org/en/visiting-info/timetables-and-tickets/" target="_blank" rel="noopener">폼페이 공식 운영·티켓 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-family-walk-2026-11-22.md" target="_blank" rel="noopener">일정 변경·재확인 기록</a></p>
@@ -163,16 +163,16 @@
 <div class="day-card" id="day-1228">
   <h3>12월 28일 월요일 · 로마 이동과 판테온</h3>
   <p class="day-card__meta">6일차 · 로마 1/5박</p>
-  <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status confirmed">판테온 예매 완료</span><span class="status recheck">조기 체크인·짐 보관·종교행사 재확인</span>
+  <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status confirmed">판테온 예매 완료</span><span class="status confirmed">13:00 짐 맡기기 가능</span><span class="status recheck">종교행사 재확인</span>
   <p class="route">Napoli Centrale → Roma Termini → Navona 숙소 → Pantheon → Piazza Navona → Campo de' Fiori → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 13:00 전후 조기 체크인 또는 짐 보관을 호스트에게 확인해요. 모두 불가하면 외부 보관소를 이용해요.</li>
+    <li>방문 전 · 도착 시각이 바뀌면 에어비앤비 메시지로 호스트에게 알려요.</li>
   </ul>
   <ul>
     <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
     <li data-place-ids="7">12:30~13:00 전후 숙소 도착 예상 · Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량 이용(교통·대기 상황에 따라 변동)</li>
-    <li>13:00~15:00 점심·휴식 · 조기 체크인 또는 짐 보관은 호스트 확인 후 진행</li>
-    <li data-place-ids="7">15:00 이후 정규 체크인 및 짐 정리(조기 체크인 가능 시 앞당김) → 판테온으로 도보 이동</li>
+    <li>13:00 이후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인) · 청소 중이면 짐만 두고 점심</li>
+    <li data-place-ids="7">청소가 끝나면 숙소에서 짐 정리·휴식 → 판테온으로 도보 이동</li>
     <li data-place-ids="30"><strong>16:00~17:00 판테온 입장 시간대 · 예약 완료</strong> · 가능하면 16:00 전후 도착</li>
     <li data-place-ids="40,42,7">17:00 이후 나보나 광장·크리스마스 마켓(운영 시), 여유가 있으면 캄포 데 피오리 산책 → 저녁·숙소 복귀</li>
   </ul>
@@ -183,7 +183,7 @@
       <li>12월 25일과 1월 1일 휴관이며 12월 28일은 현재 일반 규정상 운영일</li>
       <li>공식 Musei Italiani 입장권 예약 완료(2026-12-14 사용자 확인) · 어린이 무료표 포함 전원 티켓과 여권 준비</li>
       <li>종교행사에 따른 시간 변경은 2026년 12월 공지에서 재확인</li>
-      <li>숙소 정규 체크인은 15:00 이후 · 13:00 전후 조기 체크인 또는 짐 보관은 미확정 · 둘 다 불가하면 Navona 인근 외부 짐보관소 사용</li>
+      <li>숙소 정규 체크인은 15:00 이후 · 13:00 이후 짐 맡기기와 열쇠 수령 가능(2026-12-14 호스트 답변) · 그 시각엔 청소 중일 수 있음</li>
     </ul>
     <p><a href="https://direzionemuseiroma.cultura.gov.it/en/pantheon/" target="_blank" rel="noopener">판테온 공식 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
   </details>

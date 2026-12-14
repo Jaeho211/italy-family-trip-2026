@@ -2,7 +2,7 @@
 
 로마를 12월 28일부터 1월 2일까지 5박 한 구간으로 묶습니다. 관광일 사이에 근교 운전과 연말 휴식을 번갈아 배치합니다.
 
-<span class="status confirmed">나보나 숙소 예약 완료</span><span class="status recheck">짐 보관 확인</span>
+<span class="status confirmed">나보나 숙소 예약 완료</span><span class="status confirmed">12/28 13:00 짐 맡기기 가능</span><span class="status recheck">체크아웃 후 짐 보관 확인</span>
 
 5박 거점은 [iFlat Luxury Navona Apartment](https://www.airbnb.co.kr/rooms/1574501038020607251){ target="_blank" rel="noopener" }입니다. 나보나 광장 바로 뒤의 [Via di Tor Millina 25](https://www.google.com/maps/search/?api=1&query=Via+di+Tor+Millina+25+Roma){ target="_blank" rel="noopener" }에서 판테온·캄포 데 피오리와 연말 구시가지 동선을 도보로 연결합니다. 도착일 체크인 전 짐 보관은 호스트에게 별도로 확인하고, 귀국일은 숙소 보관을 전제로 하지 않고 나보나 인근 외부 짐보관소를 기본안으로 사용합니다.
 
@@ -10,7 +10,7 @@
 
 ## 12월 28일 · 판테온과 구시가지
 
-<span class="status confirmed">판테온 예매 완료</span><span class="status verified">일반 운영 확인</span><span class="status recheck">조기 체크인·특별 운영 확인</span>
+<span class="status confirmed">판테온 예매 완료</span><span class="status verified">일반 운영 확인</span><span class="status recheck">특별 운영 확인</span>
 
 나폴리 출발 → 로마 도착·택시 이동 → 짐 보관/점심 → 체크인 → [Pantheon](https://www.google.com/maps/search/?api=1&query=Pantheon+Rome){ target="_blank" rel="noopener" } → Piazza Navona → Campo de' Fiori → 숙소
 
@@ -19,7 +19,7 @@
 - 일반 운영은 09:00~19:00, 개인 마지막 입장은 18:30입니다.
 - 12월 25일과 1월 1일은 휴관이므로 28일은 현재 규정상 운영일입니다.
 - 어린이 무료 입장권을 포함한 전원 입장권을 오프라인으로 저장하고 여권을 준비합니다.
-- Roma Termini 공식 택시 승강장에서 큰 차량을 이용해 12:30~13:00 전후 숙소 도착을 예상합니다. 13:00 전후 조기 체크인 또는 짐 보관 가능 여부는 미확정입니다. 정규 체크인은 15:00 이후이며 둘 다 불가하면 나보나 인근 외부 짐보관을 사용합니다. 점심 후 체크인·짐 정리를 마치고 판테온으로 도보 이동합니다.
+- Roma Termini 공식 택시 승강장에서 큰 차량을 이용해 12:30~13:00 전후 숙소 도착을 예상합니다. 13:00 이후 숙소에 짐을 맡기고 열쇠를 받을 수 있습니다(2026-12-14 호스트 답변). 그 시각엔 청소 중일 수 있어 짐만 두고 점심을 먹은 뒤, 청소가 끝나면 짐 정리 후 판테온으로 도보 이동합니다.
 - 17:00 이후 나보나 광장과 크리스마스 마켓(운영 시)을 둘러보고, 여유가 있으면 캄포 데 피오리까지 짧게 산책한 뒤 저녁·휴식으로 마무리합니다.
 
 [판테온 공식 안내](https://direzionemuseiroma.cultura.gov.it/en/pantheon/){ target="_blank" rel="noopener" } · [상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md){ target="_blank" rel="noopener" }

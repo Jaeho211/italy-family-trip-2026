@@ -70,18 +70,18 @@
 
 ## 12월 27일 · 폼페이
 
-<span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status recheck">일요일 열차 확인</span>
+<span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status verified">일요일 열차 확인</span><span class="status recheck">연말 특별 운행 재확인</span>
 
 1. 07:10 전후 키아이아 숙소에서 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토
-2. 08:00 전후 EAV로 Pompei Scavi–Villa dei Misteri 이동 목표 · **12/27 일요일 열차편은 미확정**
+2. 08:00 Napoli Porta Nolana 출발 EAV → 08:39 Pompei Scavi–Villa dei Misteri 도착 · 놓치면 08:30 출발 → 09:09 도착
 3. 09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → [폼페이 유적](https://www.google.com/maps/search/?api=1&query=Pompeii+Archaeological+Park+Porta+Marina){ target="_blank" rel="noopener" } 입장
 4. 부오나투어 한국어 해설 약 2시간 · 투어 확정, 이후 자유 관람
-5. 14:30~15:30 전후 EAV로 나폴리 복귀 목표 · 실제 편은 출발 전에 확정
+5. Pompei Scavi 14:35·15:05·15:35 출발 EAV로 나폴리 복귀(Napoli Garibaldi 15:13·15:43·16:13 도착)
 6. 16:00 전후 숙소에서 휴식하며 다음 날 로마 이동 준비
 
 - 폼페이의 정기 휴관일은 12월 25일과 1월 1일이며 27일은 일반 개관 대상입니다. **2026년 연말 특별 운영은 재확인**합니다.
 - Pompeii Express 가족 4인(성인 2 · 어린이 무료 2) 09:00 시간대를 [공식 예매처](https://pompeii.vivaticket.it/){ target="_blank" rel="noopener" }에서 발권했습니다(2026-12-13). 어린이 무료표도 받았으므로 현장 수령이 필요 없습니다. 기명 PDF 티켓은 휴대폰으로 제시할 수 있고, 전원 여권을 챙깁니다. 같은 표로 재입장할 수 없습니다.
-- 기존 26일 토요일 기준 08:05·14:53 등 EAV 열차 시각을 27일 일요일에 그대로 적용하지 않습니다. 일요일·연말 편을 12월 중순 재확인합니다.
+- EAV 나폴리–소렌토선 2026년 10월 17일 시행 시간표 기준입니다. 소렌토선은 일요일에도 평일과 같은 30분 간격으로 운행합니다. 연말 특별 운행·파업 공지는 출발 전에 다시 확인합니다.
 - 렌터카를 사용하지 않으며 에르콜라노는 제외합니다.
 - 영어 해설 투어는 예약하지 않습니다. 미성년 동반을 가이드에게 미리 알리고 최종 집합 안내를 확인합니다.
 
