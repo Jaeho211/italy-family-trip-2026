@@ -22,6 +22,40 @@
     <li data-place-ids="5">The RomeHello(더 로마헬로)에 체크인하고 수면과 회복을 우선</li>
     <li>2026년 12월 13일 이후 겨울 시간표가 발표되면 12월 23일 막차 재확인</li>
   </ul>
+  <details class="day-details">
+    <summary>Leonardo Express 공항철도 이용 방법</summary>
+    <p>Fiumicino Aeroporto → Roma Termini 직통 · 약 32분 · 15~30분 간격. 일반 편도 요금 성인 €14, 유료 성인 1명당 만 4~11세 어린이 1명 무료이므로 해당 조건의 성인 2명·어린이 2명은 총 €28(2026-12-14 공식 안내 기준). 큰 캐리어도 추가 요금이 없어요.</p>
+    <h4>1. 공항 기차역 찾기</h4>
+    <ol>
+      <li>입국심사와 수하물 수령을 마친 후 입국장 밖으로 나와 <strong>Train / Treni</strong> 및 기차 그림 안내판을 찾아요.</li>
+      <li>터미널 3과 공항 철도역을 연결하는 전용 통로를 따라 이동해요. 필요하면 엘리베이터나 에스컬레이터를 이용해요. 공항 밖 셔틀버스는 필요 없어요.</li>
+      <li>철도역 이름은 <strong>Fiumicino Aeroporto</strong>예요. 입국장부터 약 10~15분을 예상하되 실제 도착 터미널과 짐에 따라 달라져요.</li>
+    </ol>
+    <h4>2. 가족 승차권 구매</h4>
+    <ul>
+      <li><strong>현장 Trenitalia 매표소 우선:</strong> 일반 영업시간 06:45~22:12(매일, 공식 안내 기준). 직원에게 성인과 어린이 인원 및 연령을 알려 무료 어린이표를 함께 발권해요. 요청 시 여권으로 나이를 증명해요.</li>
+      <li>영어 요청 문장: Two adults and two children under twelve, to Roma Termini on the Leonardo Express, please. The children travel free, right?</li>
+      <li>매표소가 닫혔거나 대기가 길면 자동발매기 또는 <a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener">Trenitalia 앱·웹</a>에서 From: Fiumicino Aeroporto / To: Roma Termini / 날짜: 2026-12-23 / 성인 2명·어린이 2명으로 검색하고 실제 나이를 입력해요. Leonardo Express 직통과 어린이 무료 적용을 확인한 뒤 구매해요.</li>
+      <li>개찰구 신용카드 직접 태그(Tap)는 성인 일반 운임만 적용돼 어린이 무료표를 발권할 수 없어요. 4인 €40 Minigruppi도 어린이 무료 조건을 적용하는 가족에게는 불필요해요.</li>
+      <li>항공기 연착·입국 대기 가능성이 있으므로 사전 구매하지 않고 공항 도착 후 실제 탑승할 열차에 맞춰 구매해요.</li>
+    </ul>
+    <h4>3. 승차권 인증과 탑승</h4>
+    <ol>
+      <li>종이 승차권은 표의 인증 조건을 확인하고 필요한 경우 탑승 전에 역의 인증기에서 인증해요. QR 개찰구에는 승차권을 스캔해요. 디지털 지역열차 승차권(DRT)은 선택 열차의 예정 출발 시각에 자동 인증돼요. DRT 시간을 바꿀 경우 기존 예정 출발 시각 전에 앱에서 변경해요.</li>
+      <li>출발 전광판(Partenze)에서 <strong>Roma Termini</strong>행 Leonardo Express를 찾아요. Binario는 승강장 번호예요. FL1의 Orte·Fara Sabina 방면 열차와 혼동하지 않아요.</li>
+      <li>지정 좌석 없이 빈자리에 앉고 짐은 수하물 공간에 둬요. 귀중품·여권은 직접 소지해요. 약 32분 뒤 종점 Roma Termini에서 내려요.</li>
+    </ol>
+    <h4>4. Roma Termini에서 The RomeHello까지</h4>
+    <p>Piazza dei Cinquecento 방향 출구로 나와 Via Torino 45의 숙소까지 도보 약 10~15분(추정). 캐리어가 많거나 늦게 도착하면 공식 택시를 이용해도 돼요. <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Roma+Termini&amp;destination=The+RomeHello+Via+Torino+45+Roma&amp;travelmode=walking" target="_blank" rel="noopener">숙소까지 도보 길찾기</a></p>
+    <h4>5. 도착일 예상 시각</h4>
+    <ul>
+      <li>19:35 FCO 착륙 → 19:50~20:40 입국심사·수하물 수령(예상)</li>
+      <li>20:40~20:55 철도역 이동 → 20:55~21:20 승차권 구매·탑승(예상)</li>
+      <li>21:30~22:00 테르미니 도착 → 21:45~22:15 숙소 도착(예상)</li>
+    </ul>
+    <p>일반 서비스 안내의 공항발 막차는 23:27이나 12/23 실제 겨울 시간표는 별도 확인이 필요해요. 늦어져 막차를 놓치면 터미널 공식 택시 승강장에서 숙소로 직행해요. 호객 차량은 피하고 짐을 실을 수 있는 차량을 요청해요.</p>
+    <p>공식 출처(2026-12-14 확인): <a href="https://www.trenitalia.com/en/connections/leonardo-express.html" target="_blank" rel="noopener">Leonardo Express 운임·어린이 무료 조건·운행 안내</a> · <a href="https://www.trenitalia.com/en/services/connections-to-and-from-rome-fiumicino-airport.html" target="_blank" rel="noopener">공항 매표소 안내</a> · <a href="https://www.trenitalia.com/en/information/digital-regional-ticket.html" target="_blank" rel="noopener">디지털 승차권 규정</a> · <a href="https://www.trenitalia.com/en/information/travelling-on-regional-trains.html" target="_blank" rel="noopener">종이 승차권 규정</a> · <a href="https://www.theromehello.com/hostel-rome-center-esquilino" target="_blank" rel="noopener">숙소 공식 위치</a></p>
+  </details>
 </div>
 
 <div class="day-card" id="day-1224">
