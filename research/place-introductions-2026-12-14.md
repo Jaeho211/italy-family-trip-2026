@@ -1,0 +1,10 @@
+# 장소별 한 문장 소개 · 2026-12-14
+
+여행 지도 정본의 각 장소에 종류와 대표 볼거리를 설명하는 간결한 한국어 문장(`description`)을 추가한다. 일정·예약·운영 상태와 별도로 관리하며, 새로운 방문 장소나 운영시간·가격을 추가하지 않는다.
+
+## 참고 자료 (2026-12-14)
+
+- 로마: [Turismo Roma · Rome in 72 hours](https://www.turismoroma.it/en/itineraries/rome-72-hours), [Rome in four days](https://www.turismoroma.it/en/itineraries/rome-four-days-four-faces-eternal-city), [Pincio](https://www.turismoroma.it/en/places/pincio-terrace-and-promenade), [Fontanone](https://turismoroma.it/en/places/fontanone-del-gianicolo-mostra-dellacqua-paola), [Castel Sant'Angelo](https://www.turismoroma.it/en/places/terrace-castel-santangelo), [Roman Forum and Palatine](https://www.turismoroma.it/en/places/roman-forum-and-palatine), [Colosseum](https://turismoroma.it/en/places/colosseum-archaeological-park).
+- 나폴리: [Italia.it · Historic centre](https://www.italia.it/en/campania/naples/historic-centre), [Galleria Umberto I](https://www.italia.it/it/campania/napoli/galleria-umberto-i), [Naples guide](https://www.italia.it/en/campania/naples/guide-history-facts), [Santa Chiara](https://www.italia.it/en/campania/napoli/cultural-places/santa-chiara-monumental-complex). 지역 관광 매체: [Visit Naples · 3 days](https://www.visitnaples.eu/en/neapolitanity/things-to-do/naples-a-3-days-itinerary-to-fall-in-love-with-the-city), [Naples south](https://www.visitnaples.eu/en/neapolitanity/walk-naples/naples-geography-from-the-historic-centre-to-the-waterfront-naples-south).
+- 근교: [Italia.it · Amalfi Coast](https://www.italia.it/en/campania/costiera-amalfitana), [Villa Rufolo](https://www.italia.it/en/campania/salerno/ravello/villa-rufolo-gardens), [Pompeii](https://www.italia.it/en/campania/pompeii-archaeological-site), [Civita bridge](https://www.italia.it/en/lazio/bagnoregio/bridge-of-civita-di-bagnoregio), [Orvieto](https://www.italia.it/en/umbria/orvieto), [Lazio Culturale · Civita](https://www.lazioculturale.it/en/places-in-lazio/civita-di-bagnoregio/).
+- 기존 도시별 안내 및 연구 자료도 참고했다. 위 자료는 대표 지역·명소에 대한 참고 출처이며 모든 문장에 대해 개별 공식 출처를 독립 검증한 것은 아니다. 변동 정보는 기존 상세 자료에서 관리한다.

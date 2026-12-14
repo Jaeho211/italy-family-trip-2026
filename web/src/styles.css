@@ -360,6 +360,10 @@ p, li { line-height: 1.7; }
 .time-chip { font-family: "Pretendard Variable", Pretendard, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 750; color: var(--ink); background: var(--bg-deep); padding: 2px 9px; border-radius: 6px; letter-spacing: 0; }
 .optional-chip { font-family: "Pretendard Variable", Pretendard, sans-serif; font-size: 12px; font-weight: 700; color: var(--info); background: var(--info-bg); padding: 2px 9px; border-radius: 999px; letter-spacing: 0; }
 .step-text { font-size: 16px; line-height: 1.7; }
+.step-place-intros { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.step-place-intros li { display: grid; gap: 2px; min-width: 0; }
+.step-place-intros strong { font-size: 14px; font-weight: 650; color: var(--ink); }
+.step-place-intros span { font-size: 14px; line-height: 1.6; color: var(--muted); }
 .step-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .step-links a {
   display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 650; text-decoration: none;
@@ -392,6 +396,7 @@ p, li { line-height: 1.7; }
 .feature-body { padding: 26px 28px; display: flex; flex-direction: column; justify-content: center; }
 .feature-body h3 { font-size: clamp(24px, 2.4vw, 30px); letter-spacing: -.035em; line-height: 1.25; margin: 2px 0 10px; }
 .feature-body > p:not(.step-index) { font-size: 16px; line-height: 1.75; color: var(--text); }
+.feature-body > p.feature-place-intro { font-size: 14px; line-height: 1.65; color: var(--muted); margin-bottom: 10px; }
 
 .day-reference { margin-top: 72px; }
 .source-details { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 4px 24px; font-size: 16px; }

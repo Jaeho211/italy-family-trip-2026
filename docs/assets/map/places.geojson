@@ -5,6 +5,7 @@
       "type": "Feature",
       "properties": {
         "name": "로마 피우미치노 공항 (FCO)",
+        "description": "로마의 주요 국제공항으로, 도심까지 공항철도나 택시로 이동할 수 있어요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -29,6 +30,7 @@
       "type": "Feature",
       "properties": {
         "name": "로마 테르미니역 (Roma Termini)",
+        "description": "로마의 중심 철도역으로, 공항철도와 나폴리행 고속열차가 연결돼요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -53,6 +55,7 @@
       "type": "Feature",
       "properties": {
         "name": "The RomeHello(더 로마헬로)",
+        "description": "로마 도착 첫날 쉬어 가는 테르미니역 인근 숙소예요.",
         "group": "lodging",
         "region": "rome",
         "groups": [
@@ -78,6 +81,7 @@
       "type": "Feature",
       "properties": {
         "name": "Una terrazza a Chiaia",
+        "description": "나폴리 키아이아 지구에서 해안과 도심을 둘러보기 위한 숙소예요.",
         "group": "lodging",
         "region": "naples",
         "groups": [
@@ -103,6 +107,7 @@
       "type": "Feature",
       "properties": {
         "name": "iFlat Luxury Navona Apartment",
+        "description": "나보나 광장 인근에 있는 로마 구시가지 도보 여행의 거점이에요.",
         "group": "lodging",
         "region": "rome",
         "groups": [
@@ -128,6 +133,7 @@
       "type": "Feature",
       "properties": {
         "name": "바티칸 박물관",
+        "description": "고대 조각과 르네상스 미술을 소장한 박물관으로, 미켈란젤로의 시스티나 성당 천장화가 유명해요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -152,6 +158,7 @@
       "type": "Feature",
       "properties": {
         "name": "성베드로 대성당·광장",
+        "description": "바티칸의 대표 대성당과 광장으로, 거대한 돔과 베르니니의 원기둥 회랑이 인상적이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -176,6 +183,7 @@
       "type": "Feature",
       "properties": {
         "name": "비아 델라 콘칠리아치오네",
+        "description": "성베드로 대성당의 돔을 정면으로 바라보며 걸을 수 있는 넓은 대로예요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -200,6 +208,7 @@
       "type": "Feature",
       "properties": {
         "name": "산탄젤로성·성천사의 다리",
+        "description": "황제 하드리아누스의 무덤에서 요새로 바뀐 원형 성과 천사 조각으로 장식된 다리예요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -224,6 +233,7 @@
       "type": "Feature",
       "properties": {
         "name": "Teatro Costanzi · 로마 오페라극장",
+        "description": "로마의 대표 오페라·발레 공연장으로, 화려한 객석과 무대가 특징이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -248,6 +258,7 @@
       "type": "Feature",
       "properties": {
         "name": "판테온",
+        "description": "고대 로마 신전에서 유래한 건축물로, 거대한 원형 돔과 천장 중앙의 둥근 구멍이 유명해요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -273,6 +284,7 @@
       "type": "Feature",
       "properties": {
         "name": "나보나 광장",
+        "description": "고대 경기장 터에 조성된 바로크 광장으로, 베르니니의 분수와 연말 마켓이 어우러져요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -299,6 +311,7 @@
       "type": "Feature",
       "properties": {
         "name": "캄포 데 피오리",
+        "description": "낮에는 농산물 시장이 열리고 저녁에는 식당과 카페가 중심이 되는 구시가지 광장이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -323,6 +336,7 @@
       "type": "Feature",
       "properties": {
         "name": "트레비 분수",
+        "description": "거대한 조각과 물줄기가 어우러진 바로크 분수로, 동전을 던지는 전통으로 유명해요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -347,6 +361,7 @@
       "type": "Feature",
       "properties": {
         "name": "스페인 계단",
+        "description": "스페인 광장에서 언덕 위 성당으로 이어지는 로마의 대표적인 계단이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -371,6 +386,7 @@
       "type": "Feature",
       "properties": {
         "name": "핀초 언덕 전망대",
+        "description": "포폴로 광장과 로마 시내 지붕, 성베드로 대성당 돔을 내려다볼 수 있는 전망 테라스예요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -395,6 +411,7 @@
       "type": "Feature",
       "properties": {
         "name": "포폴로 광장",
+        "description": "오벨리스크와 쌍둥이 성당이 있는 넓은 광장으로, 핀초 언덕 바로 아래에 있어요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -419,6 +436,7 @@
       "type": "Feature",
       "properties": {
         "name": "치비타 디 바뇨레조",
+        "description": "침식된 절벽 위에 자리한 중세 마을로, 긴 보행자 다리를 건너 돌담 골목을 둘러보는 곳이에요.",
         "group": "day-trip",
         "region": "civita",
         "groups": [
@@ -443,6 +461,7 @@
       "type": "Feature",
       "properties": {
         "name": "오르비에토 두오모",
+        "description": "화려한 금빛 모자이크와 줄무늬 석재 외벽, 르네상스 프레스코화로 유명한 대성당이에요.",
         "group": "day-trip",
         "region": "civita",
         "groups": [
@@ -467,6 +486,7 @@
       "type": "Feature",
       "properties": {
         "name": "나폴리 국립고고학박물관",
+        "description": "폼페이와 에르콜라노에서 출토된 조각·벽화·모자이크 등을 볼 수 있는 고고학박물관이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -491,6 +511,7 @@
       "type": "Feature",
       "properties": {
         "name": "폼페이 고고학공원",
+        "description": "서기 79년 베수비오 화산 분화로 묻힌 고대 로마 도시로, 당시의 거리와 집·공공시설이 남아 있어요.",
         "group": "naples",
         "region": "pompeii",
         "groups": [
@@ -515,6 +536,7 @@
       "type": "Feature",
       "properties": {
         "name": "Napoli Sotterranea",
+        "description": "나폴리 구시가지 아래의 옛 채석장과 수로 등 지하 공간을 가이드와 둘러보는 관광지예요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -539,6 +561,7 @@
       "type": "Feature",
       "properties": {
         "name": "나폴리 대성당",
+        "description": "나폴리의 수호성인 산 젠나로와 관련된 대표 성당으로, 고딕 건축과 화려한 내부가 특징이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -563,6 +586,7 @@
       "type": "Feature",
       "properties": {
         "name": "산 그레고리오 아르메노 크리스마스 거리",
+        "description": "예수 탄생 장면을 만드는 미니어처와 인형 공방이 모인 나폴리의 유명한 크리스마스 거리예요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -587,6 +611,7 @@
       "type": "Feature",
       "properties": {
         "name": "스파카나폴리·구시가지",
+        "description": "나폴리 구시가지를 가로지르는 좁고 활기찬 골목으로, 오래된 건물과 상점·길거리 음식이 어우러져요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -611,6 +636,7 @@
       "type": "Feature",
       "properties": {
         "name": "산타 키아라 성당",
+        "description": "고딕 양식 성당과 수도원 단지로, 특히 색색의 타일로 꾸민 회랑 정원이 유명해요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -635,6 +661,7 @@
       "type": "Feature",
       "properties": {
         "name": "제수 누오보 교회",
+        "description": "독특한 뾰족한 돌 외벽과 대조적으로 화려한 바로크 내부를 갖춘 교회예요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -659,6 +686,7 @@
       "type": "Feature",
       "properties": {
         "name": "비아 톨레도",
+        "description": "상점과 카페가 이어지는 나폴리의 대표적인 쇼핑 거리이자 구시가지 도보 동선이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -683,6 +711,7 @@
       "type": "Feature",
       "properties": {
         "name": "톨레도 지하철역 (Linea 1)",
+        "description": "푸른 모자이크와 빛을 활용한 예술적인 지하철역으로, 에스컬레이터 주변 공간이 유명해요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -707,6 +736,7 @@
       "type": "Feature",
       "properties": {
         "name": "카스텔 누오보",
+        "description": "중세 왕궁이자 요새였던 항구 근처의 성으로, 거대한 탑과 개선문이 특징이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -731,6 +761,7 @@
       "type": "Feature",
       "properties": {
         "name": "움베르토 1세 갤러리",
+        "description": "19세기에 지어진 실내 쇼핑 아케이드로, 높은 유리 돔과 철제 지붕, 모자이크 바닥이 인상적이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -756,6 +787,7 @@
       "type": "Feature",
       "properties": {
         "name": "산카를로 극장",
+        "description": "나폴리의 역사적인 오페라극장으로, 고전적인 건물 외관과 화려한 공연장으로 유명해요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -780,6 +812,7 @@
       "type": "Feature",
       "properties": {
         "name": "무니치피오 광장",
+        "description": "시청과 카스텔 누오보 사이의 넓은 광장으로, 연말에는 대형 크리스마스트리도 볼 수 있는 곳이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -804,6 +837,7 @@
       "type": "Feature",
       "properties": {
         "name": "비아 키아이아",
+        "description": "키아이아와 플레비시토 광장을 잇는 쇼핑 거리로, 상점과 거리 풍경을 즐기기 좋아요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -829,6 +863,7 @@
       "type": "Feature",
       "properties": {
         "name": "플레비시토 광장",
+        "description": "나폴리 왕궁과 반원형 회랑을 마주하는 넓은 광장으로, 도시를 대표하는 야외 명소예요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -854,6 +889,7 @@
       "type": "Feature",
       "properties": {
         "name": "나폴리 왕궁",
+        "description": "나폴리 왕국의 왕들이 사용했던 궁전으로, 플레비시토 광장에서 웅장한 외관을 볼 수 있어요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -878,6 +914,7 @@
       "type": "Feature",
       "properties": {
         "name": "나폴리 해안·카스텔 델로보",
+        "description": "나폴리만과 베수비오산을 바라보는 해안 산책로와 바다 쪽으로 돌출된 오래된 성이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -902,6 +939,7 @@
       "type": "Feature",
       "properties": {
         "name": "산텔모 성 (Castel Sant'Elmo)",
+        "description": "보메로 언덕 꼭대기의 요새로, 나폴리 시내와 항구·베수비오산을 한눈에 볼 수 있어요.",
         "group": "naples",
         "region": "naples",
         "groups": [
@@ -926,6 +964,7 @@
       "type": "Feature",
       "properties": {
         "name": "포지타노",
+        "description": "가파른 해안 절벽을 따라 알록달록한 집들이 층층이 늘어선 아말피 해안의 대표 마을이에요.",
         "group": "amalfi",
         "region": "amalfi",
         "groups": [
@@ -950,6 +989,7 @@
       "type": "Feature",
       "properties": {
         "name": "아말피 두오모",
+        "description": "옛 해상 공화국 아말피의 중심에 있는 성당으로, 높은 계단과 화려한 정면 장식이 특징이에요.",
         "group": "amalfi",
         "region": "amalfi",
         "groups": [
@@ -974,6 +1014,7 @@
       "type": "Feature",
       "properties": {
         "name": "라벨로·빌라 루폴로",
+        "description": "해안 위쪽 언덕 마을과 역사적인 별장 정원으로, 지중해 전망을 감상할 수 있어요.",
         "group": "amalfi",
         "region": "amalfi",
         "groups": [
@@ -998,6 +1039,7 @@
       "type": "Feature",
       "properties": {
         "name": "콜로세움",
+        "description": "검투 경기 등이 열렸던 고대 로마의 거대한 원형 경기장으로, 로마를 상징하는 유적이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -1022,6 +1064,7 @@
       "type": "Feature",
       "properties": {
         "name": "포로 로마노",
+        "description": "고대 로마의 정치·종교·상업 중심지였던 곳으로, 신전과 광장·개선문 유적이 모여 있어요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -1046,6 +1089,7 @@
       "type": "Feature",
       "properties": {
         "name": "팔라티노 언덕",
+        "description": "로마 건국 전설과 관련된 언덕으로, 황제들이 살던 궁전 유적과 전망을 볼 수 있어요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -1070,6 +1114,7 @@
       "type": "Feature",
       "properties": {
         "name": "자니콜로 언덕 전망대",
+        "description": "테베레강 서쪽 언덕에서 로마 시내를 넓게 내려다볼 수 있는 전망 명소예요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -1094,6 +1139,7 @@
       "type": "Feature",
       "properties": {
         "name": "아쿠아 파올라 분수",
+        "description": "자니콜로 언덕에 있는 웅장한 흰색 분수로, 물을 공급하던 옛 수도교의 종착점을 기념해요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -1118,6 +1164,7 @@
       "type": "Feature",
       "properties": {
         "name": "산타 마리아 인 트라스테베레",
+        "description": "트라스테베레 중심 광장의 오래된 성당으로, 금빛 모자이크와 중세 건축이 유명해요.",
         "group": "rome",
         "region": "rome",
         "groups": [
@@ -1142,6 +1189,7 @@
       "type": "Feature",
       "properties": {
         "name": "시스토 다리",
+        "description": "트라스테베레와 로마 구시가지를 잇는 테베레강의 역사적인 보행자 다리예요.",
         "group": "rome",
         "region": "rome",
         "groups": [

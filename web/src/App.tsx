@@ -19,7 +19,7 @@ type TripDay = {
 };
 type Place = {
   properties: { sort: number; name: string; region: string; group: string;
-    note?: string; dates?: string[]; googleQuery?: string };
+    note?: string; description?: string; dates?: string[]; googleQuery?: string };
   geometry: { type: 'Point'; coordinates: [number, number] };
 };
 type TripData = { days: TripDay[]; places: Place[]; walks?: Walk[] };
@@ -386,6 +386,22 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
     if (ids.length) stripPhotos.set(index, ids);
   });
 
+  // Introduce each sight once per day, at its photo card when possible.
+  const introStep = new Map<number, number>(lastPhotoStep);
+  day.steps.forEach((step, index) => step.places.forEach(id => {
+    if (!introStep.has(id)) introStep.set(id, index);
+  }));
+  const introIds = (ids: number[], index: number) => [...new Set(ids)].filter(id => {
+    const place = lookup.get(id);
+    return place?.group !== 'lodging' && !!place?.description && introStep.get(id) === index;
+  });
+  const placeIntros = (ids: number[]) => ids.length ? <ul className="step-place-intros">
+    {ids.map(id => {
+      const place = lookup.get(id)!;
+      return <li key={id}><strong>{place.name}</strong><span>{place.description}</span></li>;
+    })}
+  </ul> : null;
+
   const placeLinks = (ids: number[]) => ids.length ? <div className="step-links">
     {ids.map(id => {
       const place = lookup.get(id);
@@ -428,6 +444,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
               <div className="feature-body">
                 <p className="step-index">{String(index + 1).padStart(2, '0')}{time && <span className="time-chip">{time}</span>}{optional && <span className="optional-chip">선택 방문</span>}</p>
                 <h3>{preview.heading ?? place?.name ?? '관광지'}</h3>
+                {placeId !== null && introIds(step.places, index).includes(placeId) && <p className="feature-place-intro">{place?.description}</p>}
                 <p>{rest}</p>
                 {placeLinks(step.places)}
               </div>
@@ -441,6 +458,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
             <p className="step-index">{String(index + 1).padStart(2, '0')}{time && <span className="time-chip">{time}</span>}{optional && <span className="optional-chip">선택·대안</span>}</p>
             <p className="step-text">{rest}</p>
             {stripPhotos.has(index) && photoStrip(stripPhotos.get(index)!)}
+            {placeIntros(introIds(step.places, index))}
             {placeLinks(step.places.filter(id => !stripPhotos.get(index)?.includes(id)))}
           </div>
         </li>;

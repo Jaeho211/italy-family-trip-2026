@@ -20,6 +20,19 @@ class BuildDataTest(unittest.TestCase):
             for step in day["steps"]:
                 self.assertTrue(set(step["places"]) <= ids)
 
+    def test_place_introductions(self):
+        data = build_data(ROOT)
+        places = {p['properties']['sort']: p['properties'] for p in data['places']}
+        for place in places.values():
+            intro = place.get('description', '').strip()
+            self.assertTrue(intro, place['name'])
+            self.assertLessEqual(len(intro), 120, place['name'])
+        for day in data['days']:
+            for step in day['steps']:
+                for pid in step['places']:
+                    self.assertTrue(places[pid]['description'])
+        self.assertIn('쇼핑 아케이드', places[150]['description'])
+
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
         self.assertEqual(sum(len(day["reminders"]) for day in days), 16)

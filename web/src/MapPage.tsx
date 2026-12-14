@@ -11,6 +11,7 @@ type Place = {
     region: string;
     group: string;
     note?: string;
+    description?: string;
     dates?: string[];
     googleQuery?: string;
   };
@@ -89,6 +90,11 @@ function makePopup(place: Place) {
   const title = document.createElement('strong');
   title.textContent = place.properties.name;
   content.append(title);
+  if (place.properties.description) {
+    const description = document.createElement('p');
+    description.textContent = place.properties.description;
+    content.append(description);
+  }
   const note = document.createElement('p');
   note.textContent = place.properties.note || (place.properties.dates || []).join(' · ');
   content.append(note);
@@ -387,7 +393,8 @@ export default function MapPage({data, date, goDay}: {
             <h3>{place.properties.name}</h3>
           </div>
           {!!place.properties.dates?.length && <p className="travel-map-place-date">{place.properties.dates.join(' · ')}</p>}
-          {place.properties.note && <p>{place.properties.note}</p>}
+          {place.properties.description && <p>{place.properties.description}</p>}
+            {place.properties.note && <p>{place.properties.note}</p>}
           <div className="travel-map-place-actions">
             {ready && <button type="button" onClick={() => focusPlace(place)}>지도에서 보기</button>}
             <a href={mapsSearch(place)} target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
