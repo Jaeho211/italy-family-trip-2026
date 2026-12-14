@@ -38,3 +38,10 @@
 ## 재확인
 - **2026년 12월 중순:** 나폴리시 12/24 조례(대상 구역·시간·진입 통제), Linea 2 이브 운행.
 - **12/24 당일:** 조명·인파 상황, 식당·포장 매장 영업, 해안 순환 진행 여부(날씨·체력).
+
+## 2026-12-14 · 크리스마스이브 체험 보강
+
+- [ANSA 2026-12-06](https://www.ansa.it/campania/notizie/2026/12/06/napoli-si-illumina-per-natale-acceso-lalbero-in-piazza-municipio_cf4daf2d-6b6e-495e-8858-8a6bf3f4943c.html): 무니치피오 광장 대형 트리 점등 보도. [나폴리 지역 문화 안내](https://www.napolianewcity.it/it/articolo/la-nativita-di-piazza-municipio/): 예수 탄생 장식 전시 12/6~1/15 안내.
+- [Turismo Campano](https://www.turismocampano.it/eventi/mercatini-di-natale-a-chiaia-napoli-2026): 키아이아 Piazza San Pasquale·Via Cesario Console의 마켓 12/4~1/10 안내. [Fanpage](https://www.fanpage.it/napoli/mercatini-e-villaggi-di-natale-a-napoli-e-in-campania-date-e-programma-degli-eventi-natalizi-piu-belli/): 스트루폴리 등 나폴리 전통 성탄 음식 소개. 공식 시 공지와 구분한다.
+- [광장 위치 참고](https://es.wikipedia.org/wiki/Piazza_del_Municipio): 표시용 좌표 40.839981, 14.251686. 기존 기본 산책 코스는 유지하고 지도에 선택 방문 핀만 추가한다. 별도 보행 경로는 계산하지 않았다.
+- 현장 선택: 17:30 이른 가족 저녁에 해산물·스트루폴리 등을 맛보고 19시 조명 산책, 체력이 충분할 때만 20시 전후 무니치피오 광장 추가. 20:30~21:00 숙소 복귀. 12/24 저녁 개별 운영은 미확인으로 현장 판단한다.

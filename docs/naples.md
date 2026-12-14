@@ -6,18 +6,19 @@
 
 <span class="status confirmed">열차·숙소 예약 완료</span><span class="status tentative">자유 산책 · 저녁식사 유동적</span><span class="status recheck">이브 운영 재확인</span>
 
-기존 나폴리 국립고고학박물관(MANN) 오후 관람은 **제외**합니다. 15:13 Napoli Centrale 도착 후 키아이아 숙소에서 체크인·휴식을 하고, 아이들과 크리스마스이브 조명이 있는 거리를 가볍게 걷는 날이에요. 저녁은 특별한 식사나 레스토랑 예약을 전제로 하지 않습니다.
+기존 나폴리 국립고고학박물관(MANN) 오후 관람은 **제외**합니다. 15:13 Napoli Centrale 도착 후 키아이아 숙소에서 체크인·휴식을 하고, 아이들과 크리스마스이브 조명이 있는 거리를 가볍게 걷는 날이에요. 저녁은 예약 없이 현지 크리스마스 음식과 디저트를 즐기는 가족 식사로 계획합니다.
 
-<p class="route">Napoli Centrale → Una terrazza a Chiaia 체크인 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I(선택) → 숙소</p>
+<p class="route">Napoli Centrale → Una terrazza a Chiaia 체크인 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I·Piazza Municipio(선택) → 숙소</p>
 
 1. **11:00** The RomeHello 체크아웃 → 짐 보관이 가능하면 테르미니 근처에서 점심
 2. **13:10~13:30** 짐 수령 후 Roma Termini 도착
 3. **14:00~15:13** Frecciarossa 9527로 Roma Termini → Napoli Centrale 이동 (**예약 완료**)
 4. **16:00~16:45 전후** 중앙역에서 택시로 [Una terrazza a Chiaia](https://www.google.com/maps/search/?api=1&query=Via+Santa+Teresa+a+Chiaia+39+Napoli){ target="_blank" rel="noopener" } 숙소 이동, 체크인·잠깐 휴식 (도착 시각은 예상)
-5. **17:30~18:30 전후** 저녁 먼저 해결. **예약 미정**이며 영업 중인 식당에서 외식, 피자·간편식 포장, 또는 숙소에서 식사 중 편한 방법 선택
-6. **19:00~20:00 전후** [Via Chiaia](https://www.google.com/maps/search/?api=1&query=Via+Chiaia+Napoli){ target="_blank" rel="noopener" } 거리와 [Piazza del Plebiscito](https://www.google.com/maps/search/?api=1&query=Piazza+del+Plebiscito+Napoli){ target="_blank" rel="noopener" }를 가볍게 산책, 크리스마스이브 조명 구경
+5. **17:30~18:30 전후** 저녁 먼저 해결. 예약 없이 외식·포장·숙소 식사 중 선택. 가능하면 봉골레 파스타·해산물 요리와 나폴리 전통 크리스마스 디저트 스트루폴리(Struffoli) 맛보기
+6. **19:00~20:00 전후** [Via Chiaia](https://www.google.com/maps/search/?api=1&query=Via+Chiaia+Napoli){ target="_blank" rel="noopener" } 거리와 [Piazza del Plebiscito](https://www.google.com/maps/search/?api=1&query=Piazza+del+Plebiscito+Napoli){ target="_blank" rel="noopener" }를 가볍게 산책, 크리스마스이브 조명 구경 · 열린 키아이아 마켓이 있으면 작은 기념품 구경
 7. **19:30 전후 선택** 시간이 남고 접근 가능하면 [Galleria Umberto I](https://www.google.com/maps/search/?api=1&query=Galleria+Umberto+I+Napoli){ target="_blank" rel="noopener" }까지 둘러본 뒤 숙소로
-8. **20:30 전후** 숙소 복귀, 다음 날 07:05 출발하는 아말피 해안 렌터카 일정 준비
+8. **20:00 전후 선택** 체력이 충분하면 [Piazza Municipio](https://www.google.com/maps/search/?api=1&query=Piazza+Municipio+Napoli){ target="_blank" rel="noopener" }의 대형 트리와 예수 탄생 장식 구경
+9. **20:30~21:00 전후** 숙소 복귀, 다음 날 07:05 아말피 출발 준비
 
 ### 저녁 산책 코스 후보
 
@@ -29,7 +30,7 @@
 
 - 크리스마스이브에는 식당·슈퍼마켓·상점 영업이 일찍 끝날 수 있으므로, **12/25 아말피용 물·간식은 가능하면 로마에서 열차 탑승 전에 구입**합니다.
 - 성탄절에는 슈퍼마켓 대부분이 쉴 수 있으므로(2025년 보도 사례) **17:00 전후 숙소 근처에서 12/25 저녁거리까지 미리 구입**합니다. 문을 닫았으면 저녁 식사 때 포장으로 대체합니다.
-- Via Chiaia·광장 실제 조명·행사, Galleria 내부 접근 및 식당 운영은 **2026년 12월 24일 당일 기준 미확정**으로 둡니다.
+- 12/6 무니치피오 광장 대형 트리 점등은 [ANSA 보도](https://www.ansa.it/campania/notizie/2026/12/06/napoli-si-illumina-per-natale-acceso-lalbero-in-piazza-municipio_cf4daf2d-6b6e-495e-8858-8a6bf3f4943c.html){ target="_blank" rel="noopener" }로 확인했습니다. [키아이아 마켓 안내](https://www.turismocampano.it/eventi/mercatini-di-natale-a-chiaia-napoli-2026){ target="_blank" rel="noopener" }는 12/4~1/10 Piazza San Pasquale·Via Cesario Console 운영을 안내합니다(지역 관광 매체, 2026-12-14 확인). 12/24 저녁 조명·개별 매장 영업·갤러리 접근은 현장에서 판단합니다.
 - 키아이아는 이브 낮~저녁 거리 인파로 2024·2025년 시 조례 통제 사례가 보도됐습니다(공식 원문 미확인). 택시가 숙소 근처로 못 들어가면 Linea 2 Piazza Amedeo역에서 걸어갑니다. 2026년 조례는 12월 중순에 재확인합니다.
 - 이날 관광은 숙소 도착 후 컨디션에 따라 줄이거나 생략할 수 있습니다. 다음 날 피로가 남지 않도록 무리하지 않습니다.
 - 26일에 다시 지나는 Galleria Umberto I와 Piazza del Plebiscito는 중복 관광을 강제하지 않습니다.

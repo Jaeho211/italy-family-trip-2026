@@ -28,7 +28,7 @@
   <h3>12월 24일 목요일 · 나폴리 이동과 크리스마스이브 산책</h3>
   <p class="day-card__meta">2일차 · 나폴리 1/4박</p>
   <span class="status confirmed">열차·나폴리 숙소 예약 완료</span><span class="status tentative">저녁 자유 산책·식사 유동적</span><span class="status recheck">이브 영업·교통 재확인</span>
-  <p class="route">Roma Termini → Napoli Centrale → 키아이아 숙소 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I(선택) → 숙소</p>
+  <p class="route">Roma Termini → Napoli Centrale → 키아이아 숙소 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I·Piazza Municipio(선택) → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · The RomeHello 체크아웃 후 짐 보관을 확인해요.</li>
     <li>오늘 · 내일 아말피에서 먹을 점심·간식·물과 숙소 저녁거리를 미리 사 둬요.</li>
@@ -39,10 +39,11 @@
     <li>14:00 Frecciarossa 9527 출발 → <strong>15:13 Napoli Centrale 도착</strong> · 예약 완료</li>
     <li data-place-ids="6">15:15 이후 택시로 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 이동 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
     <li>17:00 전후 숙소 근처 슈퍼마켓에서 12/25 저녁거리(빵·치즈·과일·간편식 등) 구매 · 이브 조기 종료 대비 · 문을 닫았으면 저녁 식사 때 포장으로 대체</li>
-    <li>17:30~18:30 전후 저녁 먼저 해결 · 예약 없이 문 연 식당에서 외식하거나 피자·간단한 음식 포장, 필요하면 숙소에서 식사</li>
-    <li data-place-ids="160">19:00~20:00 전후 Via Chiaia 거리·Piazza del Plebiscito에서 크리스마스이브 조명 산책 · 기본 왕복·해안 순환·짧은 코스 후보는 여행 지도에서 확인 · 피곤하면 짧게</li>
+    <li>17:30~18:30 전후 가족 크리스마스이브 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 가능하면 봉골레 파스타나 해산물 요리, 스트루폴리(Struffoli) 전통 디저트 맛보기</li>
+    <li data-place-ids="160">19:00~20:00 전후 Via Chiaia 거리·Piazza del Plebiscito에서 크리스마스이브 조명 산책 · 열려 있는 키아이아 마켓을 만나면 아이들과 작은 기념품 구경 · 피곤하면 짧게</li>
     <li data-place-ids="150" data-priority="optional">여유가 있으면 19:30 전후 Galleria Umberto I 외관·통로 구경 · 실내 영업·출입 가능 여부는 미확인</li>
-    <li data-place-ids="6">20:30 전후 숙소 복귀 · 12/25 아말피 렌터카 여행 준비(다음 날 07:05 출발)</li>
+    <li data-place-ids="155" data-priority="optional">20:00 전후 체력이 충분하면 Piazza Municipio 대형 크리스마스트리와 예수 탄생 장식 구경 · 조명·접근은 현장 상황에 따라</li>
+    <li data-place-ids="6">20:30~21:00 전후 숙소 복귀 · 무니치피오 광장을 생략하면 일찍 복귀 · 다음 날 07:05 아말피 출발 준비</li>
   </ul>
   <details class="day-details">
     <summary>이동·크리스마스이브 안내 더보기</summary>
@@ -50,13 +51,14 @@
       <li>기예약 Frecciarossa 9527은 14:00 Roma Termini 출발, 15:13 Napoli Centrale 도착 · 출발 전 열차 운행 변경 재확인</li>
       <li>나폴리 숙소는 15:00 이후 체크인 가능 · 택시 이동·실제 체크인 완료 시각은 현장 상황에 따라 변동</li>
       <li>고고학박물관(MANN)은 가족의 12/24 관람 일정과 예매 검토 대상에서 제외</li>
-      <li>12/24 크리스마스이브에 Via Chiaia·Piazza del Plebiscito의 장식·조명을 산책하는 계획 · 실제 점등·행사·상점 운영은 미확정</li>
+      <li>12/6 Piazza Municipio 대형 트리 점등 확인(ANSA 2026-12-06) · 키아이아 마켓은 12/4~1/10 운영 안내(지역 관광 매체) · 12/24 저녁 개별 영업·조명 상태는 현장 확인</li>
       <li>Galleria Umberto I는 시간이 남을 때만 방문하며 영업이나 내부 통로 개방을 보장하지 않음</li>
       <li>식당 예약은 하지 않아도 되며 외식·포장·숙소 식사 중 선택 · 내일 간식·물은 로마에서 미리 구매하면 편리</li>
       <li>저녁 산책 코스 후보 · 기본: 숙소 ↔ 플레비시토 광장 왕복 약 3.3km / 해안: 델로보 성 야경 순환 약 4.4km(체력 여유 시) / 짧게: Piazza dei Martiri 왕복 약 1.6km · 거리는 OpenStreetMap 기반 표시용 추정이며 소요시간은 아이 걸음 기준 추정</li>
       <li>2024·2025년 이브에 나폴리시가 키아이아·보메로·구시가지 등의 병·캔 음료 판매 금지와 인파 통제 조례를 시행했다는 보도가 있음 · 공식 원문 미확인 · 2026년 조례는 12월 중순 재확인</li>
       <li>The RomeHello의 체크아웃 후 짐 보관 가능 여부를 사전에 재확인</li>
     </ul>
+    <p><a href="https://www.ansa.it/campania/notizie/2026/12/06/napoli-si-illumina-per-natale-acceso-lalbero-in-piazza-municipio_cf4daf2d-6b6e-495e-8858-8a6bf3f4943c.html" target="_blank" rel="noopener">12/6 나폴리 트리 점등 보도</a> · <a href="https://www.turismocampano.it/eventi/mercatini-di-natale-a-chiaia-napoli-2026" target="_blank" rel="noopener">키아이아 크리스마스 마켓 안내</a></p>
   </details>
 </div>
 
@@ -203,7 +205,7 @@
     <li data-place-ids="7">산탄젤로성 내부 관람은 넣지 않고 15:30 전후 숙소 복귀·휴식 목표</li>
     <li>17:30 전후 나보나 근처에서 가족 함께 이른 저녁</li>
     <li data-place-ids="25">18:30 전후 아내와 딸은 공식 택시로 출발 → 19:15까지 Teatro Costanzi 도착</li>
-    <li data-place-ids="40">19:00~20:30 전후 나머지 가족은 나보나 광장 크리스마스 마켓 구경 · 2026년 개장 일정·운영시간은 미발표</li>
+    <li data-place-ids="40">19:00~20:30 전후 나머지 가족은 나보나 광장 크리스마스 마켓 구경 · 2026/12/5~2027/1/6 마켓 운영 공식 발표 · 저녁 개별 운영은 현장 확인</li>
     <li data-place-ids="30" data-priority="optional">여유가 있으면 나머지 가족은 판테온 광장 야경과 젤라토 · 숙소에서 도보 5분 안팎</li>
     <li data-place-ids="25">20:00 아내와 딸 《백조의 호수》 관람 · 종료는 22:30 전후 추정</li>
     <li data-place-ids="7">21:00 전후 나머지 가족 숙소 복귀·휴식 · 다음 날 07:30 출발</li>
@@ -250,19 +252,21 @@
 <div class="day-card" id="day-1231">
   <h3>12월 31일 목요일 · 트레비·스페인·핀초와 새해 전야</h3>
   <p class="day-card__meta">9일차 · 로마 4/5박</p>
-  <span class="status tentative">잠정</span><span class="status recheck">공식 행사 발표 대기</span>
-  <p class="route">Navona 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소</p>
+  <span class="status confirmed">23:30 나보나 광장 새해맞이 계획</span><span class="status recheck">공식 카운트다운 미확인</span>
+  <p class="route">Navona 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소 → Piazza Navona → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 새해 전야 공식 행사·교통 통제를 확인하고 귀가 동선을 정해요.</li>
+    <li>방문 전 · 나보나 광장 주변 새해 전야 행사·안전 통제를 확인해요.</li>
   </ul>
   <ul>
     <li data-place-ids="50">10:30 전후 숙소 출발 → 트레비 분수</li>
     <li data-place-ids="50,60">트레비 → 스페인 광장·계단 → Trinità dei Monti를 한 방향으로 연결</li>
-    <li data-place-ids="62,64">점심 후 Pincio 전망대 → Piazza del Popolo까지 보고 보르게세 공원 안쪽은 생략</li>
+    <li data-place-ids="62,64">점심 후 Pincio 전망대에서 가족사진 → Piazza del Popolo까지 보고 보르게세 공원 안쪽은 생략</li>
     <li data-place-ids="7">15:30~16:00 전후 숙소 복귀 → 오후에는 쉬어 자정 행사 체력 확보</li>
     <li>17:30~19:00 전후 이른 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 혼잡에 대비해 오후에 먹을 것을 미리 확보</li>
-    <li>저녁 후 숙소에서 쉬다가 밤에 가족 컨디션과 행사 일정에 맞춰 새해 전야 행사 관람</li>
-    <li>로마시 공식 행사·교통 통제가 발표되면 자정 관람 위치와 어린이 동반 귀가 동선 확정</li>
+    <li data-place-ids="40">19:00~20:30 전후 나보나 광장 크리스마스 마켓과 연말 분위기 구경 · 가족 컨디션에 따라 짧게</li>
+    <li data-place-ids="7">20:30~23:30 숙소 휴식 · 가족끼리 한 해의 기억과 새해 소원 나누기</li>
+    <li data-place-ids="40"><strong>23:30 나보나 광장으로 도보 이동 → 00:00 가족과 2027년 새해맞이</strong> · 공식 카운트다운 행사 미확인 · 혼잡하거나 폭죽이 위험하면 숙소에서 새해맞이</li>
+    <li data-place-ids="7">00:15 전후 숙소 복귀 · 별도 송년 콘서트나 먼 장소 이동 없음</li>
   </ul>
 </div>
 
@@ -321,5 +325,5 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·오르비에토 렌터카 일정을 다시 판단합니다.
-- 12월 31일과 1월 1일은 공식 행사 발표 후 세부 동선을 확정합니다.
+- 12월 31일 23:30 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일은 공식 행사에 따라 세부 동선을 정합니다.
 - 1월 2일 일정이 밀리면 포로·팔라티노 범위를 줄이고 17:00~17:30경 Navona에서 FCO로 출발하는 공항 이동 여유를 우선합니다.
