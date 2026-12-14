@@ -41,35 +41,22 @@
       </div>
       <div class="arrival-step">
         <h4><span class="arrival-number">02</span>가족 승차권 구매</h4>
-        <p><strong>공항에 도착해서 Trenitalia 매표소에서 구매</strong>하는 것이 기본이에요. 비행기 연착을 고려해 미리 사지 않아요.</p>
+        <p>공항 철도역에 도착하면 <strong>Trenitalia 매표소에서 가족 4명 승차권</strong>을 구매해요.</p>
         <div class="arrival-ticket">
           <div><span>성인 2명 × €14</span><strong>€28</strong></div>
           <div><span>어린이 2명 (만 4~11세)</span><strong>무료</strong></div>
           <div class="arrival-total"><span>합계 · 편도 4명</span><strong>€28</strong></div>
         </div>
-        <p class="arrival-caption">공식 매표소 06:45~22:12 · 필요시 여권으로 어린이 나이 증명</p>
+        <p class="arrival-caption">어린이 나이를 확인할 때 여권을 보여주면 돼요.</p>
         <div class="arrival-phrase">
           <strong>직원에게 이 문장을 보여주세요</strong>
           <p lang="en">Two adults and two children under twelve, to Roma Termini on the Leonardo Express, please. The children travel free, right?</p>
           <small>성인 2명과 12세 미만 어린이 2명입니다. 어린이는 무료 맞죠?</small>
         </div>
-        <h5>매표소가 닫혔다면? 앱 또는 자동발매기</h5>
-        <dl class="arrival-form">
-          <div><dt>From</dt><dd>Fiumicino Aeroporto</dd></div>
-          <div><dt>To</dt><dd>Roma Termini</dd></div>
-          <div><dt>날짜</dt><dd>2026.12.23</dd></div>
-          <div><dt>인원</dt><dd>성인 2 · 어린이 2 (실제 나이 입력)</dd></div>
-        </dl>
-        <p>Leonardo Express 직통인지, 어린이 무료가 적용됐는지 확인한 후 결제해요.</p>
-        <a class="arrival-action" href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener">Trenitalia 공식 예매 사이트 ↗</a>
-        <p class="arrival-caution"><strong>주의</strong> · 개찰구에서 신용카드만 태그하면 어린이 무료표를 받을 수 없어요. 4인 €40 단체권도 필요 없어요.</p>
       </div>
       <div class="arrival-step">
         <h4><span class="arrival-number">03</span>승차권 확인 · 열차 탑승</h4>
-        <div class="arrival-ticket-types">
-          <div><strong>종이 승차권</strong><p>표의 조건을 확인하고 필요한 경우 탑승 전 인증기에 인증. QR 개찰구는 표를 스캔해요.</p></div>
-          <div><strong>디지털 승차권(DRT)</strong><p>예정 출발 시각에 자동 인증. 시간을 바꿀 때는 기존 출발 시각 전에 앱에서 변경해요.</p></div>
-        </div>
+        <p>매표소에서 받은 승차권의 인증 조건을 확인하고, 필요하면 탑승 전 인증해요. QR 개찰구에서는 승차권을 스캔해요.</p>
         <p>출발 전광판(Partenze)에서 아래 목적지를 찾아요.</p>
         <div class="arrival-board"><small>DESTINAZIONE · 목적지</small><strong>Roma Termini</strong><span>Leonardo Express · Binario = 승강장 번호</span></div>
         <p class="arrival-caution"><strong>주의</strong> · Orte / Fara Sabina 방면 FL1 일반열차는 타지 않아요.</p>
@@ -98,7 +85,6 @@
         <strong>공식 안내 · 2026-12-14 확인</strong>
         <a href="https://www.trenitalia.com/en/connections/leonardo-express.html" target="_blank" rel="noopener">Leonardo Express 운임·운행 안내 ↗</a>
         <a href="https://www.trenitalia.com/en/services/connections-to-and-from-rome-fiumicino-airport.html" target="_blank" rel="noopener">공항 매표소 안내 ↗</a>
-        <a href="https://www.trenitalia.com/en/information/digital-regional-ticket.html" target="_blank" rel="noopener">디지털 승차권 규정 ↗</a>
         <a href="https://www.trenitalia.com/en/information/travelling-on-regional-trains.html" target="_blank" rel="noopener">종이 승차권 규정 ↗</a>
         <a href="https://www.theromehello.com/hostel-rome-center-esquilino" target="_blank" rel="noopener">숙소 공식 위치 ↗</a>
       </div>

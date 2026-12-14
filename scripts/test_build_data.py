@@ -43,10 +43,12 @@ class BuildDataTest(unittest.TestCase):
         day = build_data(ROOT)["days"][0]
         html = day["details"]
         for fragment in ('arrival-guide', 'arrival-metrics', 'arrival-sign',
-                         'arrival-phrase', 'arrival-form', 'arrival-board',
+                         'arrival-phrase', 'arrival-ticket', 'arrival-board',
                          'arrival-times', 'arrival-fallback', '€28', 'Roma Termini'):
             self.assertIn(fragment, html)
         self.assertEqual(html.count('class="arrival-step"'), 5)
+        for fragment in ('매표소가 닫혔다면', '자동발매기', '22:12', 'arrival-form', '디지털 승차권'):
+            self.assertNotIn(fragment, html)
         self.assertIn('open=', html)
         self.assertIn('arrival-guide', build_documents(ROOT)["itinerary"]["html"])
 
