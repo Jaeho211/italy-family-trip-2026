@@ -1,0 +1,7 @@
+{
+  "note": "12/30 오르비에토 점심 후보 · 미예약 · 좌표는 지도 제공자 검색 결과(2026-12-14) 표시용",
+  "pins": [
+    {"name": "Tipica Trattoria Etrusca", "address": "Via Lorenzo Maitani 10, Orvieto", "category": "식사", "coordinates": [12.1116218, 42.7164977]},
+    {"name": "La Taverna dell'Etrusco", "address": "Via I della Misericordia 5, Orvieto", "category": "피자", "coordinates": [12.108446, 42.718555]}
+  ]
+}

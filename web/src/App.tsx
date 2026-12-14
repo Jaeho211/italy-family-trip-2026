@@ -298,7 +298,7 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
         <a href="#/docs/checklist"><Icon name="list" size={26} /><strong>출발 전 체크리스트</strong><span>준비물과 출발 전 점검</span></a>
         <a href={mapUrl()}><Icon name="map" size={26} /><strong>여행 지도</strong><span>권역·날짜별 장소</span></a>
         <a href="#/docs/itinerary"><Icon name="doc" size={26} /><strong>상세 일정 문서</strong><span>전체 계획과 공식 출처</span></a>
-        <a href="#/restaurants"><Icon name="pin" size={26} /><strong>식당 찾기</strong><span>로마·나폴리 후보 검색</span></a>
+        <a href="#/restaurants"><Icon name="pin" size={26} /><strong>식당 찾기</strong><span>로마·나폴리·오르비에토 후보 검색</span></a>
         <a href="#/docs/accommodation"><Icon name="bed" size={26} /><strong>숙소·도시별 안내</strong><span>상세 여행 자료</span></a>
       </div>
     </section>
@@ -569,7 +569,7 @@ export default function App() {
     {data && <div className="view" key={hash}>
       {documentRoute
         ? <DocumentsPage slug={documentRoute[1]} anchor={documentRoute[2]} />
-        : restaurantView ? <main className="wrap document-page"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1><iframe className="restaurant-widget" title="로마·나폴리 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
+        : restaurantView ? <main className="wrap document-page"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1><iframe className="restaurant-widget" title="로마·나폴리·오르비에토 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
         : reservationsView
         ? <ReservationsPage />
         : mapDate !== null ? <MapPage data={data} date={mapDate} goDay={goDay} />

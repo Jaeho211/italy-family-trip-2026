@@ -64,7 +64,7 @@
 1. 07:30 숙소에서 택시 출발 · 08:00 Noleggiare Roma Termini 차량 수령
 2. 차량 확인 후 08:30 로마 출발 · 교통에 따라 10:00~10:15 도착 목표
 3. 10:15~12:15 [치비타 디 바뇨레조](https://www.google.com/maps/search/?api=1&query=Civita+di+Bagnoregio){ target="_blank" rel="noopener" } · 다리 왕복 포함 약 2시간
-4. 12:15 치비타 출발 · 13:00 전후 오르비에토 도착, 13:15 점심
+4. 12:15 치비타 출발 · 13:00 전후 오르비에토 도착, 13:15 점심 · 예약 없이 [식당 찾기](restaurants.md) 지도의 오르비에토 후보 2곳 중 현장 선택
 5. 14:30 전후 [오르비에토 두오모](https://www.google.com/maps/search/?api=1&query=Duomo+di+Orvieto){ target="_blank" rel="noopener" }
 6. 두오모 후 구시가지 산책 또는 휴식
 7. 16:30 로마 복귀 시작 · 연료 보충 후 20:00까지 Roma Termini 반납

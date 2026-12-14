@@ -1495,5 +1495,27 @@
     ],
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=40.8376062,14.2482886",
     "sourceNumber": 34
+  },
+  {
+    "city": "civita",
+    "name": "Tipica Trattoria Etrusca",
+    "category": "식사",
+    "sourceCategory": "12/30 점심 후보",
+    "coordinates": [
+      12.1116218,
+      42.7164977
+    ],
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=42.7164977,12.1116218"
+  },
+  {
+    "city": "civita",
+    "name": "La Taverna dell'Etrusco",
+    "category": "피자",
+    "sourceCategory": "12/30 점심 후보",
+    "coordinates": [
+      12.108446,
+      42.718555
+    ],
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=42.718555,12.108446"
   }
 ]

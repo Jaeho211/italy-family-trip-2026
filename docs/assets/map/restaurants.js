@@ -19,7 +19,7 @@
   const listHelp = document.getElementById("list-help");
   const mapMessage = document.getElementById("map-message");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (["rome", "naples"].includes(params.get("city"))) cityInput.value = params.get("city");
+  if (["rome", "naples", "civita"].includes(params.get("city"))) cityInput.value = params.get("city");
   if (validQuery) anchor = {coordinates:queryCoordinates, name:params.get("label") || "선택한 장소", city:cityInput.value};
   filtersPanel.open = !anchor;
   let candidates = [];
@@ -97,7 +97,7 @@
   function update() {
     const city = cityInput.value;
     const visible = filteredCandidates();
-    const cityName = city === "rome" ? "로마" : "나폴리";
+    const cityName = {rome:"로마", naples:"나폴리", civita:"오르비에토"}[city];
     nearbyContext.hidden = !anchor;
     document.querySelector('.restaurant-app').classList.toggle('is-nearby', Boolean(anchor));
     nearbyTitle.textContent = anchor ? `${anchor.name} 주변` : "";

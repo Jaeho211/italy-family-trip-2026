@@ -83,8 +83,20 @@ for line in naples_section.splitlines():
         "sourceNumber": int(number),
     })
 
-if len(entries) != 133:
-    raise ValueError(f"Expected 133 candidates, got {len(entries)}")
+orvieto_pins = json.loads((ROOT / "research/orvieto-restaurant-pins.json").read_text(encoding="utf-8"))["pins"]
+for pin in orvieto_pins:
+    lng, lat = pin["coordinates"]
+    entries.append({
+        "city": "civita",
+        "name": pin["name"],
+        "category": pin["category"],
+        "sourceCategory": "12/30 점심 후보",
+        "coordinates": pin["coordinates"],
+        "googleUrl": f"https://www.google.com/maps/search/?api=1&query={lat},{lng}",
+    })
+
+if len(entries) != 135:
+    raise ValueError(f"Expected 135 candidates, got {len(entries)}")
 
 OUTPUT.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Wrote {len(entries)} candidates to {OUTPUT}")
