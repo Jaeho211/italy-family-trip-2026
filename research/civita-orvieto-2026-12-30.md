@@ -13,10 +13,10 @@
 
 - 07:30 숙소에서 택시 출발, 08:00 Noleggiare Roma Termini 차량 수령
 - 차량 확인 후 08:30 출발, 10:00~10:15 치비타 도착 목표
-- 10:15~11:30 치비타
-- 12:30 전후 오르비에토 두오모
-- 13:30 전후 점심
-- 15:20 성 패트릭 우물 또는 휴식
+- 10:15~12:15 치비타 (다리 왕복 포함 약 2시간)
+- 12:15 치비타 출발, 13:00 전후 오르비에토 도착
+- 13:15 전후 점심
+- 14:30 전후 오르비에토 두오모
 - 16:30 로마 복귀 시작, 연료 보충 후 20:00까지 Roma Termini 반납
 
 ## 확인된 사실
@@ -34,14 +34,12 @@
 - 08:00은 예약 수령시각이므로 서류·차량 상태 확인을 반영해 실제 출발은 08:30을 목표로 한다.
 - 10:00~10:15 치비타 도착은 도로 정체가 심하지 않다는 가정의 일정 추론이며 보장된 소요시간이 아니다.
 - 29일 발레는 아내와 딸만 관람하므로 나머지 가족과 다음 날 운전자는 저녁에 쉴 수 있다.
-- 성 패트릭 우물은 가족 전체의 수면과 체력을 확인한 뒤 선택한다.
 - 두오모 17:00 폐관과 겨울 일몰을 고려해 16:30에는 오르비에토에서 출발한다.
 
 ## 재확인 항목
 
-- 치비타 12월 30일 매표시간과 주차·셔틀
+- 치비타 평일 매표소(Mercatello) 운영시간과 주차·셔틀
 - 오르비에토 두오모 연말 특별시간과 전례 통제
-- 성 패트릭 우물 겨울 운영
 - 예약 차량의 실제 등급·자동변속, 보장 범위, 보증금, 연료·취소 조건
 - Via Giolitti에서 출발할 때와 Via Marsala로 돌아올 때의 ZTL 회피 경로
 - Noleggiare 지점의 12월 30일 특별 운영 변경 여부
@@ -55,6 +53,17 @@
 
 - [치비타 티켓 안내](https://civitadibagnoregio.cloud/it/informazioni-sul-ticket)
 - [오르비에토 두오모 방문 안내](https://www.duomodiorvieto.it/visita/organizza-la-visita)
-- [성 패트릭 우물 안내](https://liveorvieto.com/blog/monumenti/pozzo-di-san-patrizio/)
 - [오르비에토 2026 관광 프로그램](https://comune.orvieto.tr.it/it/news/146698/orvieto-always-on-tutte-le-emozioni-da-vivere-in-citta-nel-2026)
 - [Noleggiare Roma Termini 공식 지점 안내](https://www.noleggiare.it/en/car-rent/locations/car-rental-roma-termini/)
+
+## 2026-12-14 · 성 패트릭 우물 제외·치비타 시간 확대
+
+- **결정(사용자):** 성 패트릭 우물을 빼고 그 시간을 치비타에 쓴다. 08:00 수령·16:30 출발·20:00 반납은 유지한다.
+- **추론:** 기존 75분은 다리 왕복 시간을 빼면 마을 체류가 40분 남짓이라 핵심 희망지로는 짧다. 약 2시간으로 늘린다.
+- **점심 위치 판단(추론):** 오르비에토에서는 수요일 점심 영업을 여행 안내 사이트로 확인한 식당이 있어 점심을 오르비에토 13:15로 둔다. 치비타·바뇨레조 겨울 평일 식당 영업은 확인하지 않았다.
+- **오르비에토 수요일 휴무(확인):** Trattoria La Grotta(italia.it), Duca di Orvieto(식당 공식 사이트), Ristoria dei Monaldeschi(italia.it). 점심 후보는 수요일 영업으로 안내된 Tipica Trattoria Etrusca(Via Maitani 10, Frommers·Wanderlog 기준 매일 점심)와 La Taverna dell'Etrusco(Via della Misericordia 5, Wanderlog 기준 수요일 12:30~14:30)이며, 둘 다 공식 출처가 아니므로 `검증 필요`다.
+- **치비타 입장권(공식 안내, 2026-12-14 확인):** 1인 €5, 온라인·앱·현장 동일 가격. 6세 미만 무료(신분증). 매표소는 바쁜 날(토·일·공휴일) Piazzale Battaglini, 한산한 날은 다리 근처 Mercatello. Piazzale Battaglini에서 마을까지 도보 약 15분 또는 Belvedere 셔틀. 겨울 매표시간은 안내에 없다.
+- 출처: [치비타 티켓 안내](https://civitadibagnoregio.cloud/it/informazioni-sul-ticket)
+
+확인일: 2026-12-14 · 재확인: 출발 48시간 전
+

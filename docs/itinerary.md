@@ -244,20 +244,20 @@
   <span class="status tentative">일정 합의</span><span class="status confirmed">렌터카 예약 완료</span><span class="status recheck">겨울 특별 운영 재확인</span>
   <p class="route">로마 → 치비타 디 바뇨레조 → 오르비에토 → 로마</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 치비타·오르비에토 겨울 특별 운영, 차량 등급·보장·보증금과 식당 영업을 확인해요.</li>
+    <li>방문 전 · 치비타 입장권(1인 €5, 6세 미만 무료)을 공식 사이트나 앱에서 미리 사 두면 평일 매표소를 찾지 않아도 돼요.</li>
+    <li>방문 전 · 오르비에토 두오모 연말 운영, 차량 등급·보장·보증금과 점심 식당 영업을 확인해요.</li>
     <li>출발 전 · 비·안개·결빙 우려가 크면 렌터카 일정을 다시 판단해요.</li>
-    <li>오늘 · 전날 공연 후 체력을 보고 성 패트릭 우물 방문을 선택해요.</li>
     <li>반납 전 · 연료를 보충하고 20:00까지 Roma Termini에 차량을 반납해요.</li>
   </ul>
   <ul>
     <li>07:30 숙소에서 택시 출발 → 08:00 Noleggiare Roma Termini에서 차량 수령</li>
     <li data-place-ids="70">차량 확인 후 08:30 출발 → 10:00~10:15 치비타 도착 목표</li>
-    <li data-place-ids="70">10:15~11:30 치비타 입장과 산책</li>
-    <li data-place-ids="80">12:30 전후 오르비에토 도착 · 두오모와 점심 우선</li>
-    <li data-place-ids="90" data-priority="optional">성 패트릭 우물은 전날 공연 후 가족 체력과 운영시간에 따라 선택</li>
+    <li data-place-ids="70">10:15~12:15 치비타 · 다리 왕복 포함 약 2시간, 전망대 사진과 골목 산책</li>
+    <li data-place-ids="80">12:15 치비타 출발 → 13:00 전후 오르비에토 도착 · 13:15 점심</li>
+    <li data-place-ids="80">14:30 전후 두오모 관람 · 겨울 평일 17:00 폐관</li>
     <li>16:30 로마로 출발 → 연료 보충 후 20:00까지 Roma Termini 반납</li>
   </ul>
-  <p><strong>재확인:</strong> 치비타 매표, 오르비에토 두오모 전례·특별시간, 성 패트릭 우물, 차량 등급·보장·보증금과 식당 영업을 2026년 11월 말에 확인합니다.</p>
+  <p><strong>재확인:</strong> 오르비에토 두오모 전례·특별시간, 차량 등급·보장·보증금과 점심 식당 영업을 출발 전에 확인합니다. 성 패트릭 우물은 2026-12-14에 일정에서 뺐습니다.</p>
   <p><a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/civita-orvieto-2026-12-30.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
 </div>
 
