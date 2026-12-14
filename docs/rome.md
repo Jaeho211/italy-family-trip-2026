@@ -50,7 +50,7 @@
 
 ## 12월 31일 · 트레비·스페인·핀초와 새해 전야
 
-<span class="status tentative">잠정</span><span class="status booking">저녁 예약 필요</span><span class="status recheck">공식 행사 발표 대기</span>
+<span class="status tentative">잠정</span><span class="status recheck">공식 행사 발표 대기</span>
 
 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소 휴식 → 새해 전야
 
@@ -58,7 +58,8 @@
 - 트레비 분수 → 스페인 광장·계단 → Trinità dei Monti를 한 방향으로 연결합니다.
 - 점심 후 Pincio 전망대와 Piazza del Popolo까지 이어서 보고, 보르게세 공원 안쪽으로는 깊게 들어가지 않습니다.
 - 15:30~16:00 전후 숙소 복귀를 목표로 오후를 비워 자정 행사 체력을 확보합니다.
-- 새해 전야 저녁은 사전예약하고, 로마시 공식 행사·교통 통제가 발표되면 자정 관람 위치와 귀가 동선을 확정합니다.
+- 17:30~19:00 전후 이른 저녁은 사전 예약 없이 외식·포장·숙소 식사 중 선택합니다. 혼잡이나 조기 영업 종료에 대비해 오후에 먹을 것을 미리 확보합니다.
+- 저녁 후 숙소에서 쉬다가 가족 컨디션에 맞춰 새해 전야 행사를 구경합니다. 로마시 공식 행사·교통 통제가 발표되면 자정 관람 위치와 귀가 동선을 확정합니다.
 
 ## 1월 1일 · 신년행사 또는 트라스테베레 산책
 

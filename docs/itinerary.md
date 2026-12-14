@@ -250,17 +250,18 @@
 <div class="day-card" id="day-1231">
   <h3>12월 31일 목요일 · 트레비·스페인·핀초와 새해 전야</h3>
   <p class="day-card__meta">9일차 · 로마 4/5박</p>
-  <span class="status tentative">잠정</span><span class="status booking">저녁 예약 필요</span><span class="status recheck">공식 행사 발표 대기</span>
+  <span class="status tentative">잠정</span><span class="status recheck">공식 행사 발표 대기</span>
   <p class="route">Navona 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 새해 전야 저녁 예약과 공식 행사·귀가 동선을 정해요.</li>
+    <li>방문 전 · 새해 전야 공식 행사·교통 통제를 확인하고 귀가 동선을 정해요.</li>
   </ul>
   <ul>
     <li data-place-ids="50">10:30 전후 숙소 출발 → 트레비 분수</li>
     <li data-place-ids="50,60">트레비 → 스페인 광장·계단 → Trinità dei Monti를 한 방향으로 연결</li>
     <li data-place-ids="62,64">점심 후 Pincio 전망대 → Piazza del Popolo까지 보고 보르게세 공원 안쪽은 생략</li>
     <li data-place-ids="7">15:30~16:00 전후 숙소 복귀 → 오후에는 쉬어 자정 행사 체력 확보</li>
-    <li>새해 전야 식사 사전 예약</li>
+    <li>17:30~19:00 전후 이른 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 혼잡에 대비해 오후에 먹을 것을 미리 확보</li>
+    <li>저녁 후 숙소에서 쉬다가 밤에 가족 컨디션과 행사 일정에 맞춰 새해 전야 행사 관람</li>
     <li>로마시 공식 행사·교통 통제가 발표되면 자정 관람 위치와 어린이 동반 귀가 동선 확정</li>
   </ul>
 </div>
