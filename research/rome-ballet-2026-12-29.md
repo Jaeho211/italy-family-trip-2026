@@ -80,3 +80,11 @@
 - 17:30 전후 가족 함께 이른 저녁 → 18:30 전후 공식 택시로 극장 이동(19:15 도착 목표) → 22:30 전후 종료(추정) 후 060609 또는 Roma Capitale 공식 택시 앱으로 귀가.
 - 공연을 보지 않는 가족은 나보나 광장 크리스마스 마켓(2026 일정 미발표)·판테온 광장 야경 후 21:00 전후 숙소 휴식.
 - 근거와 미확인 항목: [`evening-gaps-1225-1229-2026-11-25.md`](evening-gaps-1225-1229-2026-11-25.md)
+
+## 2026-12-14 · 귀가 택시 호출 방식 변경
+
+기존 060609·Roma Capitale 앱 대신 FREENOW 또는 Uber Taxi를 이용한다(사용자 결정). 공식 안내에서 로마 택시 호출 지원을 확인했다. Android 앱 명칭은 Freenow by Lyft – taxi & more이다. 공연 직후 배차는 보장되지 않으므로 필요 시 극장 직원에게 도움을 요청한다. 재확인: 공연 당일.
+
+- [FREENOW 이탈리아 서비스 안내](https://support.free-now.com/hc/en-it/articles/360020698173-Freenow-Services-Options)
+- [Uber 로마 택시 공식 안내](https://www.uber.com/it/it/r/cities/taxi/roma-lazio-it/)
+- [Freenow by Lyft 공식 Android 앱](https://play.google.com/store/apps/details?id=taxi.android.client)

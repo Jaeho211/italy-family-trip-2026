@@ -207,7 +207,7 @@
     <li>바티칸 09:00 단체 정규투어(14~20명)는 예약 확정됐어요. 집합 시각·장소, 투어 전용 입장권 및 어린이 요금을 확인해요.</li>
     <li>출발 1주 전 · 발레 공연 변경 여부를 재확인해요.</li>
     <li>오늘 · 대성당 보안검색 시간을 확보하고, 공연 관람 가족은 이른 저녁 후 19:15까지 Teatro Costanzi에 도착해요.</li>
-    <li>현장에서 · 공연이 끝나면 060609 또는 Roma Capitale 공식 앱으로 면허 택시를 불러 숙소로 돌아와요.</li>
+    <li>현장에서 · 공연이 끝나면 FREENOW 또는 Uber Taxi로 면허 택시를 불러 숙소로 돌아와요.</li>
   </ul>
   <ul>
     <li data-place-ids="10">예약 안내에 맞춰 집합 · 09:00 바티칸 단체 정규투어 시작(예약 완료)</li>
@@ -221,7 +221,7 @@
     <li data-place-ids="30" data-priority="optional">여유가 있으면 나머지 가족은 판테온 광장 야경과 젤라토 · 숙소에서 도보 5분 안팎</li>
     <li data-place-ids="25">20:00 아내와 딸 《백조의 호수》 관람 · 종료는 22:30 전후 추정</li>
     <li data-place-ids="7">21:00 전후 나머지 가족 숙소 복귀·휴식 · 다음 날 07:30 출발</li>
-    <li data-place-ids="7">22:30 전후 공연 종료 후 아내와 딸은 공식 택시(060609·Roma Capitale 앱)로 숙소 복귀</li>
+    <li data-place-ids="7">22:30 전후 공연 종료 후 아내와 딸은 FREENOW 또는 Uber Taxi로 숙소 복귀</li>
   </ul>
   <details class="day-details">
     <summary>운영·예약 확인 더보기</summary>
@@ -233,7 +233,7 @@
       <li>20:00 공연은 Fumi Kaneko와 Vadim Muntagirov 출연 회차</li>
       <li>아내와 딸의 티켓 2석 예매 완료 · 2026-10-10 확인, 출발 1주 전 공연 변경 재확인</li>
       <li>공연 종료 22:30 전후는 2024년 같은 프로덕션 러닝타임(휴식 포함 약 2시간 30분) 기준 추정 · 공연 1주 전 공식 러닝타임 재확인</li>
-      <li>로마시 공식 관광 안내상 면허 택시는 060609 또는 Roma Capitale 택시 호출 앱으로 부를 수 있음 · 극장 앞 택시 승강장 위치는 현장 확인</li>
+      <li>FREENOW와 Uber Taxi는 로마에서 택시 호출을 지원함(2026-12-14 공식 서비스 안내 확인) · 공연 직후 배차는 현장 상황에 따르며 필요하면 극장 직원에게 도움 요청</li>
       <li>나보나 광장 크리스마스 마켓은 로마시 공식 관광 사이트 기준 2025~26년 1월 6일까지 운영 · 2026년 일정과 운영시간은 미발표이며 12월 초 재확인</li>
     </ul>
     <p><a href="https://tickets.museivaticani.va/" target="_blank" rel="noopener">바티칸 공식 티켓 포털</a> · <a href="https://www.operaroma.it/spettacoli/il-lago-dei-cigni-7/" target="_blank" rel="noopener">발레 공식 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/vatican-2026-12-29.md" target="_blank" rel="noopener">바티칸 상세 조사</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/rome-ballet-2026-12-29.md" target="_blank" rel="noopener">발레 상세 조사</a></p>
