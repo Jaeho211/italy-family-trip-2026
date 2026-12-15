@@ -112,6 +112,16 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn("긴 코스 도보 길찾기", day["details"])
         self.assertEqual({w["properties"]["id"] for w in data["walks"] if w["properties"]["date"] == day["date"]}, {"A", "A-gallery", "B", "C"})
 
+    def test_naples_metro_plan(self):
+        days = {d['date']: d for d in build_data(ROOT)['days']}
+        for date in ('2026-12-25', '2026-12-26', '2026-12-27'):
+            self.assertIn('Linea 2', ' '.join(s['text'] for s in days[date]['steps']))
+            self.assertNotIn('택시', ' '.join(s['text'] for s in days[date]['steps']))
+        self.assertIn('Piazza Amedeo', days['2026-12-25']['steps'][0]['text'])
+        self.assertIn('08:00 Noleggiare', days['2026-12-25']['steps'][2]['text'])
+        self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
+        self.assertIn('택시', days['2026-12-28']['steps'][0]['text'])
+
     def test_arrival_day_map(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-23")

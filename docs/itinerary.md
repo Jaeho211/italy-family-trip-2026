@@ -107,13 +107,13 @@
     <li data-meal-id="1224-lunch" data-place-ids="5">11:00 The RomeHello 체크아웃 → 가능하면 짐 보관 후 테르미니 근처에서 점심</li>
     <li>13:10 전후 짐 수령 → 13:30까지 Roma Termini 도착</li>
     <li>14:00 Frecciarossa 9527 출발 → <strong>15:13 Napoli Centrale 도착</strong> · 예약 완료</li>
-    <li data-place-ids="6">15:15 이후 택시로 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 이동 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
+    <li data-place-ids="6">15:15 이후 캐리어를 싣는 큰 택시로 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 이동 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
     <li>17:00 전후 숙소 근처 슈퍼마켓에서 12/25 저녁거리(빵·치즈·과일·간편식 등) 구매 · 이브 조기 종료 대비 · 문을 닫았으면 저녁 식사 때 포장으로 대체</li>
     <li data-meal-id="1224-dinner">17:30~18:30 전후 가족 크리스마스이브 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 가능하면 봉골레 파스타나 해산물 요리, 스트루폴리(Struffoli) 전통 디저트 맛보기</li>
     <li data-place-ids="160">19:00~20:00 전후 Via Chiaia 거리·Piazza del Plebiscito에서 크리스마스이브 조명 산책 · 열려 있는 키아이아 마켓을 만나면 아이들과 작은 기념품 구경 · 피곤하면 짧게</li>
     <li data-place-ids="150" data-priority="optional">여유가 있으면 19:30 전후 Galleria Umberto I 외관·통로 구경 · 실내 영업·출입 가능 여부는 미확인</li>
     <li data-place-ids="155" data-priority="optional">20:00 전후 체력이 충분하면 Piazza Municipio 대형 크리스마스트리와 예수 탄생 장식 구경 · 조명·접근은 현장 상황에 따라</li>
-    <li data-place-ids="6">20:30~21:00 전후 숙소 복귀 · 무니치피오 광장을 생략하면 일찍 복귀 · 다음 날 07:05 아말피 출발 준비</li>
+    <li data-place-ids="6">20:30~21:00 전후 숙소 복귀 · 무니치피오 광장을 생략하면 일찍 복귀 · 다음 날 07:00 지하철 출발 준비</li>
   </ul>
   <details class="day-details">
     <summary>로마 오전 산책 · 두 가지 코스</summary>
@@ -147,37 +147,37 @@
   <h3>12월 25일 금요일 · 아말피 해안 드라이브</h3>
   <p class="day-card__meta">3일차 · 나폴리 2/4박</p>
   <span class="status weather">날씨 조건부</span><span class="status confirmed">Noleggiare 차량 예약 완료</span><span class="status confirmed">간편식 지참</span><span class="status recheck">성탄절 수령 재확인</span>
-  <p class="route">나폴리 → 포지타노 → 아말피 → 라벨로 선택 → 살레르노 방향 → 나폴리 중앙역 조기 반납 → 숙소 저녁·휴식</p>
+  <p class="route">숙소 → Linea 2 → 나폴리 중앙역 → 포지타노 → 아말피 → 라벨로 선택 → 살레르노 방향 → 나폴리 중앙역 조기 반납 → Linea 2 → 숙소 저녁·휴식</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>출발 전 · 성탄절 08:00 렌터카 수령과 Key-box 조기 반납 가능 여부를 확인해요.</li>
     <li>전날 저녁 · 날씨·SS163 도로 통제를 확인하고 출발 여부를 결정해요.</li>
     <li>반납할 때 · 무인 반납 시 차량·연료·주차면·열쇠 투입을 사진과 영상으로 남겨요.</li>
   </ul>
   <ul>
-    <li>08:00 Noleggiare 나폴리 중앙역점에서 자동변속 하이브리드 또는 동급 차량 수령 · 예약 반납은 22:00이지만 돌아오는 즉시 조기 반납 목표</li>
-    <li>07:05~07:10 Uber Taxi 호출 · 07:15까지 미배차면 Piazza Amedeo역으로 이동</li>
-    <li>Trenitalia Linea 2로 Napoli Piazza Garibaldi 이동 후 연결 통로를 따라 Napoli Centrale로 이동</li>
+    <li data-place-ids="90">07:00 전후 숙소 출발 → Piazza Amedeo역에서 Linea 2 탑승</li>
+    <li data-place-ids="92">Piazza Garibaldi 하차 → Napoli Centrale 연결 통로 → 07:45 전후 렌터카 사무실 도착 목표</li>
+    <li>08:00 Noleggiare 나폴리 중앙역점에서 차량 수령 · 예약 반납은 22:00이지만 돌아오는 즉시 조기 반납 목표</li>
     <li data-place-ids="180">포지타노 전망과 짧은 산책을 우선</li>
     <li data-place-ids="190">아말피에서 준비한 간편식 점심과 중심부 산책</li>
     <li data-place-ids="200" data-priority="optional">라벨로는 날씨·주차·시간이 충분할 때만 추가</li>
     <li>15:30~16:00 해안 출발 · 일몰(16:40 전후 추정) 전 SS163 핵심 구간을 마치고 살레르노–나폴리 고속도로로 복귀</li>
     <li>17:30~18:30 전후 Corso Meridionale Parkinstation 2층 지정 주차면·Key-box에 조기 반납 · 차를 키아이아 숙소 쪽으로 가져가지 않음 · 예약 시각 전 반납 가능 여부는 지점 확인 필요</li>
-    <li data-place-ids="6">18:30 전후 택시로 숙소 이동 · 택시가 잡히지 않으면 Linea 2로 Piazza Amedeo까지 이동(성탄절 운행 재확인)</li>
+    <li data-place-ids="6">18:30 전후 Piazza Garibaldi에서 Linea 2 탑승 → Piazza Amedeo 하차 → 숙소 도보 복귀</li>
     <li data-place-ids="6">저녁은 12/24에 사 둔 음식으로 숙소에서 해결하고 휴식 · 문 연 피자집이 보이면 현장 선택(예약 없음) · 다음 날 09:30 출발</li>
   </ul>
   <details class="day-details">
     <summary>렌터카·성탄절 운영 확인 더보기</summary>
     <ul>
       <li>Noleggiare 중앙역점의 일반 평일 영업시간은 08:00~20:00이며 성탄절 08:00 수령은 출발 48시간 전 재확인</li>
-      <li>Uber 앱에서 나폴리의 면허 택시를 24시간 호출할 수 있지만 실제 배차는 보장되지 않음</li>
-      <li>Linea 2는 Piazza Amedeo와 Napoli Piazza Garibaldi를 연결하며, 성탄절 실제 열차 시각은 12월 중순 재확인</li>
+      <li>Linea 2 승차권은 역에서 가족 4장 구매 후 종이 승차권 인증. 왕복 모두 지하철 이용</li>
+      <li>가는 방향 San Giovanni-Barra 방면, 돌아오는 방향 Campi Flegrei·Pozzuoli 방면. 성탄절 실제 열차 시각은 출발 전 확인(12/15 현재 미확인)</li>
       <li>반납은 Corso Meridionale의 Parkinstation 2층 지정 주차면과 Key-box 이용 · 주차장은 01:00까지 운영(10/11 지점 회신) · 예약 22:00보다 이른 조기 반납 허용 여부는 12월 초 지점 메일로 확인</li>
       <li>2025년 성탄절에는 이탈리아 주요 슈퍼마켓 체인 대부분이 휴무였고 일부 Conad·Carrefour Express 매장만 영업했다는 보도가 있음 · 25일 저녁거리는 24일에 구매</li>
       <li>무인 반납 시 차량 외관·휠·실내·연료·주차면·열쇠 투입을 사진과 영상으로 기록</li>
       <li>12/24 빵·샌드위치 재료·과일·물을 준비하고, 당일 식당은 영업·메뉴·가격 확인 후 선택</li>
     </ul>
     <p><strong>날씨 판단:</strong> 출발 48시간 전 1차, 전날 저녁 최종 결정. 강한 비·짙은 안개·강풍·도로 통제가 있으면 취소합니다.</p>
-    <p><a href="https://www.noleggiare.it/en/car-rental-service-at-napoli-centrale-railway-station/" target="_blank" rel="noopener">Noleggiare 나폴리 중앙역점</a> · <a href="https://www.uber.com/it/en/r/cities/taxi/napoli-campania-it/" target="_blank" rel="noopener">Uber Taxi 나폴리</a> · <a href="https://www.trenitalia.com/it/regionale/campania/metro-napoli.html" target="_blank" rel="noopener">Trenitalia Linea 2</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/amalfi-christmas-2026-12-25.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
+    <p><a href="https://www.noleggiare.it/en/car-rental-service-at-napoli-centrale-railway-station/" target="_blank" rel="noopener">Noleggiare 나폴리 중앙역점</a> · <a href="https://www.trenitalia.com/it/regionale/campania/metro-napoli.html" target="_blank" rel="noopener">Trenitalia Linea 2</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/amalfi-christmas-2026-12-25.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
   </details>
 </div>
 
@@ -187,21 +187,21 @@
   <span class="status tentative">가족 자유관광</span><span class="status review">톨레도역 기본 · 산텔모 성 선택</span><span class="status recheck">공휴일 운영·교통 재확인</span>
   <p class="route">Piazza Cavour → 나폴리 대성당(선택) → 산 그레고리오 아르메노 거리 → Spaccanapoli → Via Toledo → 톨레도 지하철역(기본) → [선택: Linea 1 Vanvitelli → 산텔모 성 → Funicolare Centrale] → Galleria Umberto I → Piazza del Plebiscito → 숙소</p>
   <ul>
-    <li>09:30~10:00 키아이아 숙소 출발 → Piazza Amedeo역에서 Linea 2로 Piazza Cavour 이동 · 공휴일 운행이 맞지 않으면 택시</li>
+    <li data-place-ids="90,94">09:30~10:00 키아이아 숙소 출발 → Piazza Amedeo역에서 Linea 2로 Piazza Cavour 이동</li>
     <li data-place-ids="122" data-priority="optional">10:30 전후 나폴리 대성당 외관 · 공휴일 전례와 내부 개방에 따라 생략 가능</li>
     <li data-place-ids="124">11:00 전후 산 그레고리오 아르메노 크리스마스 거리 · 공방 개별 영업 미확인</li>
     <li data-meal-id="1226-lunch">12:00 전후 문 연 피자 가게에서 점심 · 대기가 길면 다른 가게 선택</li>
     <li data-place-ids="130,132,134" data-priority="mixed">13:00 전후 Spaccanapoli 구시가지 산책 · Santa Chiara·Gesù Nuovo 내부 관람은 선택</li>
     <li data-place-ids="140,142">13:30~13:50 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상 · 역 개방 시 기본 코스</li>
     <li data-place-ids="175" data-priority="optional">선택 A · 14:00 Linea 1 Toledo → Vanvitelli 이동, 언덕길 도보 → 14:30~15:30 산텔모 성 전망 관람 · 12/26 개방·날씨·지하철 운행 확인 시만 진행</li>
-    <li data-priority="optional">선택 A 복귀 · 15:45 전후 Piazza Fuga에서 Funicolare Centrale → Augusteo 하행 · 공휴일 운행 확인, 운행하지 않으면 택시 등으로 변경</li>
+    <li data-priority="optional">선택 A 복귀 · 15:45 전후 Piazza Fuga에서 Funicolare Centrale → Augusteo 하행 · 공휴일 운행 확인, 필요하면 Linea 1로 Toledo 복귀</li>
     <li data-place-ids="150,152,160,162" data-priority="mixed">16:15 전후 Galleria Umberto I·Piazza del Plebiscito 산책(산카를로 극장·왕궁은 외관) · 산텔모 성 생략 시 14:00부터 여유 있게 방문</li>
     <li data-place-ids="6,158,170" data-priority="mixed">16:30~17:00 Via Chiaia로 숙소 복귀 · 해안 산책은 체력·날씨가 좋을 때만 선택</li>
   </ul>
   <details class="day-details">
     <summary>공휴일·산텔모 성 선택 기준 더보기</summary>
     <ul>
-      <li>12월 26일은 이탈리아 공휴일(Santo Stefano)이며 공방·식당·Linea 1·Linea 2·Funicolare Centrale 특별 운영은 미확인</li>
+      <li>12월 26일은 공휴일(Santo Stefano). ANM Linea 1·중앙 푸니쿨라 연장 운행 공지 확인(12/15). Linea 2 및 공방·식당은 별도 확인</li>
       <li>톨레도역은 ANM 지하철 Linea 1 역이며 관람 전용 시설이 아닌 실제 운영 역 · 역 출입이나 깊은 구역 방문은 운영·승차권 조건에 따름</li>
       <li>ANM 공식 노선상 Toledo → Vanvitelli로 이동 가능, 귀로는 Funicolare Centrale의 Piazza Fuga → Augusteo 이용 가능 · 특별 운행 여부는 방문 전 확인</li>
       <li>이탈리아 문화부의 산텔모 성 일반 운영은 토요일 08:30~18:30, 마지막 입장 17:30 · 12/26 특별 개방과 악천후 통제는 별도로 확인</li>
@@ -221,11 +221,11 @@
     <li>오늘 · 입장권 4장·여권·30×30×15cm 이하 작은 가방을 챙겨요.</li>
   </ul>
   <ul>
-    <li>07:10 전후 숙소 출발 → 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토</li>
-    <li>08:00 Napoli Porta Nolana 출발 EAV(Napoli Garibaldi 경유) → 08:39 Pompei Scavi–Villa dei Misteri 도착 · 놓치면 08:30 출발 → 09:09 도착</li>
+    <li data-place-ids="90,92">07:00 전후 숙소 출발 → Piazza Amedeo에서 Linea 2 → Piazza Garibaldi 하차 후 EAV 소렌토선 승강장 이동</li>
+    <li>Napoli Garibaldi에서 08:03 전후 EAV 소렌토선 탑승 목표(Porta Nolana 08:00 출발편) → 08:39 Pompei Scavi–Villa dei Misteri 도착 예정 · 다음 편은 08:33 전후 → 09:09 예정</li>
     <li data-place-ids="110">09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → 부오나투어 한국어 해설 약 2시간 → 자유 관람</li>
     <li data-meal-id="1227-lunch">점심·휴식 후 Pompei Scavi 14:35·15:05·15:35 출발 EAV로 나폴리 복귀(Napoli Garibaldi 15:13·15:43·16:13 도착)</li>
-    <li data-place-ids="6">16:00 전후 숙소 복귀, 다음 날 로마 이동을 위해 휴식</li>
+    <li data-place-ids="6">Napoli Garibaldi에서 Linea 2로 환승 → Piazza Amedeo → 숙소 도보 복귀, 다음 날 로마 이동을 위해 휴식</li>
     <li>렌터카 미사용, 에르콜라노 제외</li>
   </ul>
   <details class="day-details">
@@ -250,6 +250,7 @@
     <li>방문 전 · 도착 시각이 바뀌면 에어비앤비 메시지로 호스트에게 알려요.</li>
   </ul>
   <ul>
+    <li data-place-ids="92">09:15 전후 키아이아 숙소 출발 → 캐리어와 함께 큰 택시로 Napoli Centrale 이동</li>
     <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
     <li data-place-ids="7">12:30~13:00 전후 숙소 도착 예상 · Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량 이용(교통·대기 상황에 따라 변동)</li>
     <li data-meal-id="1228-lunch">13:00 이후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인) · 청소 중이면 짐만 두고 점심</li>

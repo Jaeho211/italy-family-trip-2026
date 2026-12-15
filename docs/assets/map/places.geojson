@@ -560,6 +560,86 @@
     {
       "type": "Feature",
       "properties": {
+        "sort": 90,
+        "name": "Piazza Amedeo역 (Linea 2)",
+        "description": "키아이아 숙소 인근 지하철 2호선 역이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/25 렌터카 왕복",
+          "12/26 구시가지 출발",
+          "12/27 폼페이 왕복"
+        ],
+        "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
+        "googleQuery": "Napoli Piazza Amedeo station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2329,
+          40.837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sort": 92,
+        "name": "Napoli Centrale·Piazza Garibaldi",
+        "description": "고속열차와 Linea 2, EAV 소렌토선이 연결되는 교통 거점이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/24 나폴리 도착",
+          "12/25 렌터카 왕복",
+          "12/27 EAV 환승",
+          "12/28 로마 출발"
+        ],
+        "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
+        "googleQuery": "Napoli Centrale railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2726,
+          40.8528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sort": 94,
+        "name": "Piazza Cavour역 (Linea 2)",
+        "description": "나폴리 대성당과 구시가지 북쪽에 가까운 지하철역이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 구시가지 출발"
+        ],
+        "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
+        "googleQuery": "Napoli Piazza Cavour station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2539,
+          40.8543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "나폴리 국립고고학박물관",
         "description": "폼페이와 에르콜라노에서 출토된 조각·벽화·모자이크 등을 볼 수 있는 고고학박물관이에요.",
         "group": "naples",

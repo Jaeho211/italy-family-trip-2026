@@ -95,8 +95,6 @@ def build_data(root):
                     steps.append(step)
         # In the source, the car booking summary precedes the morning transfer.
         # Present those existing instructions in their execution order.
-        if key == '1225':
-            steps = steps[1:3] + steps[:1] + steps[3:]
         items = [step['text'] for step in steps]
         place_priorities = {}
         for place in places:
