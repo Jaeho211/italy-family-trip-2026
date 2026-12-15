@@ -1,0 +1,48 @@
+# 날짜별 식당 추천 · 2026-12-15
+
+## 설계
+
+`docs/assets/journey/meals.json`에 식사 시점·기준 지역과 식당 카탈로그를 분리해 저장한다. `docs/itinerary.md`의 실제 식사 단계에 `data-meal-id`를 연결한다. 기존 135개 전체 지도 후보는 변경하지 않으며 추천 목록은 독립적으로 조사한다. 식당 지도와 추천 목록은 같은 데이터셋이 아님을 표시한다. 폼페이는 기존 지도 지원 범위 밖이므로 Google Maps 주변 검색으로 연결한다. 실시간 순위·예약·영업 여부를 제공하는 서비스가 아니다.
+
+## 조사 범위
+
+- 공식 안내의 식당명·지점·음식 유형에 근거해 일정 동선에 맞는 후보를 선별했다. `official`은 식당/운영자 자체 사이트, `secondary`는 지역 관광·언론·리뷰 사이트, `candidate`는 기존 지도에서 가져온 미검증 후보이다. `reason`은 공식 평가가 아니라 일정 적합성에 대한 판단이다.
+- 12/24 테르미니: Mercato Centrale은 역 부근 푸드홀. La Lupa 공식 크리스마스 안내에는 24일 점심 영업(평소 12:00부터, 당일 16:00 종료)이 명시돼 있다. Alfredo 공식 사이트는 피자·파스타 가격 범위를 제공한다. 미확정 11:30 식사 시작을 전제로 모든 후보가 열려 있다고 표시하지 않는다.
+- 12/24 키아이아: 이른 저녁에 포장 가능한 길거리 음식 후보를 우선한다. Brandi는 공식 일반 영업이 19:30부터라 제외했다([공식 안내](https://pizzeriabrandi.com/information/)). 특별 이브 영업과 대기는 확인되지 않았고, 해산물 파스타를 먹는 기존 선택지는 유지한다.
+- 12/31 저녁: 평소 연속 영업 안내가 있는 나보나 주변 후보 중심. 연말 특별 메뉴·가격·운영은 미확인이고 무예약 외식·포장·숙소 식사 원칙을 유지한다. 신정·성탄 연휴의 실제 영업은 현장에서 확인한다.
+- 가격은 공식 공개 메뉴 단가가 확인되는 경우에만 표기했다. 가족 총액·실시간 평점·대기·도보 ETA는 추정하지 않았다. 사진의 이용 허가를 확보하지 않아 신규 이미지는 사용하지 않았다.
+
+## 출처 (2026-12-15 확인)
+
+- Mercato Centrale Roma — 공식: [안내](https://www.mercatocentrale.com/rome/artisans/)
+- La Lupa Ristorante Romano — 공식: [안내](https://www.laluparistoranteromano.it/en/restaurant-open-christmas-new-year-termini/)
+- A tavola da Alfredo — 공식: [안내](https://ristorantealfredoroma.com/en/)
+- Pizzeria Donna Sofia a Chiaia — 2차 자료: [안내](https://www.tripadvisor.it/Restaurant_Review-g187785-d21186737-Reviews-Pizzeria_Donna_Sofia_a_Chiaia-Naples_Province_of_Naples_Campania.html)
+- Passione di Sofì — 2차 자료: [안내](https://www.gamberorosso.it/rubriche/classifiche/dove-mangiare-cuoppo-napoli/)
+- Antica Pizza Fritta da Zia Esterina Sorbillo — 공식: [안내](https://www.sorbillo.it/antica-pizza-fritta-da-zia-esterina-sorbillo/)
+- Gino e Toto Sorbillo — 공식: [안내](https://www.sorbillo.it/gino-sorbillo-antica-pizzeria/)
+- Antica Pizzeria Di Matteo — 공식: [안내](https://anticapizzeriadimatteo.it/)
+- L’Antica Pizzeria da Michele — 공식: [안내](https://www.damichele.net/sede-di-napoli/)
+- Hortus Pompei — 공식: [안내](https://www.pompei-hortus.it/)
+- Suisse Garden Pompei — 공식: [안내](https://www.suissepompei.it/)
+- Tiberius — 공식: [안내](https://tiberiusonline.com/en/home-en/)
+- Cantina e Cucina — 공식: [안내](https://cantinaecucina.it/en/homepage-english/)
+- Mimì & Cocò Original — 공식: [안내](https://www.mimiecoco.com/en/mimi-coco-original-2/)
+- Ristorante Virginiae — 공식: [안내](https://ristorantevirginiae.it/en/)
+- Ristorante Pizzeria 4 Fiumi — 공식: [안내](https://www.ristorante-4fiumi.com/)
+- Da Marcello — 공식: [안내](https://ristorantedamarcello.com/menu/)
+- Ristorante Pizzeria Marcantonio — 공식: [안내](https://ristorantemarcantonio.it/menu/)
+- Satiricus — 공식: [안내](https://www.satiricus.it/en/restaurant/)
+- Tipica Trattoria Etrusca — 2차 자료: [안내](https://www.tripadvisor.it/Restaurant_Review-g194843-d1076174-Reviews-Tipica_Trattoria_Etrusca-Orvieto_Province_of_Terni_Umbria.html)
+- La Taverna dell’Etrusco — 2차 자료: [안내](https://www.orvietoviva.com/en/la-taverna-etrusco/)
+- Antica Osteria Croce — 공식: [안내](https://www.anticaosteriacroce.it/en-gb/menu)
+- Cantina Belsiana — 공식: [안내](https://cantinabelsiana.com/)
+- Pastificio Guerra — 2차 자료: [안내](https://secretroma.com/en/cheap-pasta-factory-war-rome-center/)
+- Tonnarello Original — 공식: [안내](https://tonnarello.it/)
+- Nannarella — 기존 지도 후보: [안내](https://www.google.com/maps/search/?api=1&query=Nannarella+Piazza+di+San+Calisto+Roma)
+- Trapizzino Trastevere — 기존 지도 후보: [안내](https://www.google.com/maps/search/?api=1&query=Trapizzino+Piazza+Trilussa+Roma)
+- La Nuova Piazzetta – Colosseo — 공식: [안내](https://www.lanuovapiazzetta.com/en/menu/)
+- Ristoro della Salute — 공식: [안내](https://en.ristorantecolosseo.it/menu/)
+- Suburra 1930 — 공식: [안내](https://suburra1930.it/?lang=en)
+
+추가 참고: [Mercato Centrale 공식 위치](https://www.mercatocentrale.com/rome/), [Mimì & Cocò 공식 영업시간](https://www.mimiecoco.com/en/mimi-coco-original-2/), [Cantina e Cucina 공식 영업·무예약 방침](https://cantinaecucina.it/en/homepage-english/). 재확인 시점: 식사 당일.

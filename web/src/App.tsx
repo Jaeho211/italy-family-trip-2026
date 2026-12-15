@@ -6,10 +6,12 @@ import MapPage from './MapPage';
 import ReservationsPage from './ReservationsPage';
 import DocumentsPage from './DocumentsPage';
 import Icon from './Icon';
+import MealPage from './MealPage';
+import type { Meal } from './MealPage';
 import type { Walk } from './MapPage';
 import './styles.css';
 
-type TripStep = { text: string; places: number[]; priority: string };
+type TripStep = { text: string; places: number[]; priority: string; mealId?: string };
 type TripDay = {
   id: string; date: string; title: string; subtitle: string; city: string;
   region: string; meta: string; route: string; steps: TripStep[];
@@ -22,7 +24,7 @@ type Place = {
     note?: string; description?: string; dates?: string[]; googleQuery?: string };
   geometry: { type: 'Point'; coordinates: [number, number] };
 };
-type TripData = { days: TripDay[]; places: Place[]; walks?: Walk[] };
+type TripData = { days: TripDay[]; places: Place[]; walks?: Walk[]; meals?: Meal[] };
 type Tab = 'home' | 'schedule' | 'map' | 'reservations';
 
 const base = import.meta.env.BASE_URL;
@@ -365,6 +367,10 @@ function WalkCandidates({ day, data }: {day: TripDay; data: TripData}) {
 }
 function Steps({ day, data }: {day: TripDay; data: TripData}) {
   const lookup = new Map(data.places.map(place => [place.properties.sort, place.properties]));
+  const mealLink = (step: TripStep) => {
+    const meal = data.meals?.find(item => item.id === step.mealId);
+    return meal ? <a className="meal-step-link" href={'#/meal/' + meal.id}><Icon name="food" size={20} /><span><strong>{meal.meal} 식당 추천</strong><small>{meal.area} · {meal.candidates.length}곳</small></span><Icon name="arrow" size={18} /></a> : null;
+  };
 
   // Feature photography belongs to the actual sightseeing stop, not a preceding
   // transfer. Only verified, single-place steps receive a photograph.
@@ -447,6 +453,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
                 {placeId !== null && introIds(step.places, index).includes(placeId) && <p className="feature-place-intro">{place?.description}</p>}
                 <p>{rest}</p>
                 {placeLinks(step.places)}
+                {mealLink(step)}
               </div>
             </article>
           </li>;
@@ -460,6 +467,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
             {stripPhotos.has(index) && photoStrip(stripPhotos.get(index)!)}
             {placeIntros(introIds(step.places, index))}
             {placeLinks(step.places.filter(id => !stripPhotos.get(index)?.includes(id)))}
+            {mealLink(step)}
           </div>
         </li>;
       })}
@@ -544,6 +552,8 @@ export default function App() {
   const [mapDate, setMapDate] = useState<string | null>(routeMapDate);
   const [error, setError] = useState<string | null>(null);
   const reservationsView = hash === '#/reservations';
+  const mealRoute = hash.match(/^#\/meal\/([0-9]{4}-(?:lunch|dinner))$/);
+  const meal = data?.meals?.find(item => item.id === mealRoute?.[1]);
   const documentRoute = hash.match(/^#\/docs\/([a-z-]+)(?:\/([^/]+))?$/);
   const restaurantView = hash === '#/restaurants' || hash.startsWith('#/restaurants?');
 
@@ -584,7 +594,7 @@ export default function App() {
   const current = useMemo(() => data?.days.find(day => day.date === route), [data, route]);
   const goDay = (date: string) => { window.location.hash = '#/day/' + date; };
   const tab: Tab = reservationsView ? 'reservations' : mapDate !== null ? 'map'
-    : current || hash === '#/schedule' ? 'schedule' : 'home';
+    : current || mealRoute || hash === '#/schedule' ? 'schedule' : 'home';
   return <div className={restaurantView ? 'app-shell restaurant-mode' : 'app-shell'}>
     <Header tab={tab} />
     {error && <main className="loading wrap"><h1>데이터를 불러오지 못했어요.</h1><p>{error}</p><button type="button" onClick={() => window.location.reload()}>다시 불러오기</button></main>}
@@ -593,6 +603,7 @@ export default function App() {
       {documentRoute
         ? <DocumentsPage slug={documentRoute[1]} anchor={documentRoute[2]} />
         : restaurantView ? <main className="wrap document-page restaurant-page"><div className="restaurant-head"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1></div><iframe className="restaurant-widget" title="로마·나폴리·오르비에토 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
+        : mealRoute ? (meal ? <MealPage meal={meal} /> : <main className="wrap document-page"><a href="#/schedule">← 전체 일정</a><p>식사 추천을 찾을 수 없어요.</p></main>)
         : reservationsView
         ? <ReservationsPage />
         : mapDate !== null ? <MapPage data={data} date={mapDate} goDay={goDay} />

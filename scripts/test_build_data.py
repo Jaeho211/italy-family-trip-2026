@@ -39,6 +39,23 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(next(day for day in days if day["date"] == "2026-12-26")["reminders"], [])
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
+    def test_meal_recommendations(self):
+        data = build_data(ROOT)
+        meals = {m['id']: m for m in data['meals']}
+        refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
+        self.assertEqual(len(meals), 13)
+        self.assertEqual(len(refs), len(meals))
+        self.assertEqual({mid for mid, _ in refs}, set(meals))
+        for mid, date in refs:
+            self.assertEqual(meals[mid]['date'], date)
+            self.assertNotEqual(date, '2026-12-25')
+            self.assertTrue(2 <= len(meals[mid]['candidates']) <= 5)
+        self.assertEqual(meals['1224-lunch']['city'], 'rome')
+        self.assertEqual(meals['1224-lunch']['anchor'], 4)
+        self.assertEqual(meals['1224-lunch']['candidates'][0]['id'], 'mercato')
+        self.assertEqual(len(meals['1230-lunch']['candidates']), 2)
+        self.assertIn('예약 없음', meals['1231-dinner']['context'])
+
     def test_arrival_guide(self):
         day = build_data(ROOT)["days"][0]
         html = day["details"]

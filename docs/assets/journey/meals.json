@@ -1,0 +1,567 @@
+{
+  "checked": "2026-12-15",
+  "restaurants": {
+    "mercato": {
+      "name": "Mercato Centrale Roma",
+      "address": "Via Giovanni Giolitti 36, Roma, Italy",
+      "categories": [
+        "간편식",
+        "피자"
+      ],
+      "menu": "피자 · 다양한 푸드홀 음식",
+      "reason": "역에 붙어 있고 각자 먹고 싶은 메뉴를 골라 시간을 조절하기 좋아요.",
+      "source": "https://www.mercatocentrale.com/rome/artisans/",
+      "sourceType": "official"
+    },
+    "lupa": {
+      "name": "La Lupa Ristorante Romano",
+      "address": "Via Marghera 37, Roma, Italy",
+      "categories": [
+        "파스타",
+        "식사"
+      ],
+      "menu": "까르보나라 · 아마트리치아나 · 살팀보카",
+      "reason": "12:00부터 로마식 점심을 먹기 좋아요. 12/24 점심 영업도 공식 안내에 있어요.",
+      "source": "https://www.laluparistoranteromano.it/en/restaurant-open-christmas-new-year-termini/",
+      "sourceType": "official"
+    },
+    "alfredo": {
+      "name": "A tavola da Alfredo",
+      "address": "Via Principe Amedeo 126/A, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "피자 · 까르보나라 · 고기 요리",
+      "reason": "테르미니역 근처에서 아이들과 메뉴를 다양하게 고를 수 있어요.",
+      "source": "https://ristorantealfredoroma.com/en/",
+      "sourceType": "official",
+      "price": "피자 €8~14 · 파스타 €10~15"
+    },
+    "donna": {
+      "name": "Pizzeria Donna Sofia a Chiaia",
+      "address": "Via Chiaia 188, Napoli, Italy",
+      "categories": [
+        "피자",
+        "간편식"
+      ],
+      "menu": "마르게리타 · 쿠오포",
+      "reason": "키아이아 산책길에서 피자와 튀김을 간단히 포장하기 좋은 후보예요.",
+      "source": "https://www.tripadvisor.it/Restaurant_Review-g187785-d21186737-Reviews-Pizzeria_Donna_Sofia_a_Chiaia-Naples_Province_of_Naples_Campania.html",
+      "sourceType": "secondary"
+    },
+    "sofi": {
+      "name": "Passione di Sofì",
+      "address": "Via Toledo 206, Napoli, Italy",
+      "categories": [
+        "간편식"
+      ],
+      "menu": "쿠오포(모둠 튀김) · 나폴리식 길거리 음식",
+      "reason": "플레비시토 광장 가까이에서 포장해 간편하게 먹기 좋아요.",
+      "source": "https://www.gamberorosso.it/rubriche/classifiche/dove-mangiare-cuoppo-napoli/",
+      "sourceType": "secondary"
+    },
+    "esterina": {
+      "name": "Antica Pizza Fritta da Zia Esterina Sorbillo",
+      "address": "Piazza Trieste e Trento 53, Napoli, Italy",
+      "categories": [
+        "피자",
+        "간편식"
+      ],
+      "menu": "피자 프리타(튀긴 피자)",
+      "reason": "광장 산책과 연결하기 좋은 나폴리식 간편식 후보예요.",
+      "source": "https://www.sorbillo.it/antica-pizza-fritta-da-zia-esterina-sorbillo/",
+      "sourceType": "official"
+    },
+    "sorbillo": {
+      "name": "Gino e Toto Sorbillo",
+      "address": "Via dei Tribunali 32, Napoli, Italy",
+      "categories": [
+        "피자"
+      ],
+      "menu": "나폴리식 피자",
+      "reason": "크리스마스 공방 거리와 가까운 전통 피자 명소예요.",
+      "source": "https://www.sorbillo.it/gino-sorbillo-antica-pizzeria/",
+      "sourceType": "official"
+    },
+    "dimatteo": {
+      "name": "Antica Pizzeria Di Matteo",
+      "address": "Via dei Tribunali 94, Napoli, Italy",
+      "categories": [
+        "피자",
+        "간편식"
+      ],
+      "menu": "나폴리식 피자 · 튀김",
+      "reason": "구시가지 산책 중 들르기 편한 피자집이에요.",
+      "source": "https://anticapizzeriadimatteo.it/",
+      "sourceType": "official"
+    },
+    "michele": {
+      "name": "L’Antica Pizzeria da Michele",
+      "address": "Via Cesare Sersale 1, Napoli, Italy",
+      "categories": [
+        "피자"
+      ],
+      "menu": "마르게리타 · 마리나라",
+      "reason": "간단한 전통 피자 메뉴가 있는 구시가지의 유명 식당이에요.",
+      "source": "https://www.damichele.net/sede-di-napoli/",
+      "sourceType": "official"
+    },
+    "hortus": {
+      "name": "Hortus Pompei",
+      "address": "Via Villa dei Misteri, Pompei, Italy",
+      "categories": [
+        "피자",
+        "식사"
+      ],
+      "menu": "피자 · 지중해 요리",
+      "reason": "포르타 마리나 쪽 관람을 마치고 식사하기 편해요.",
+      "source": "https://www.pompei-hortus.it/",
+      "sourceType": "official"
+    },
+    "suisse": {
+      "name": "Suisse Garden Pompei",
+      "address": "Piazza Porta Marina Inferiore, Pompei, Italy",
+      "categories": [
+        "식사",
+        "간편식"
+      ],
+      "menu": "간단한 식사",
+      "reason": "폼페이 서쪽 출입구 부근의 휴식 겸 식사 후보예요.",
+      "source": "https://www.suissepompei.it/",
+      "sourceType": "official"
+    },
+    "tiberius": {
+      "name": "Tiberius",
+      "address": "Via Villa dei Misteri 7, Pompei, Italy",
+      "categories": [
+        "피자",
+        "식사"
+      ],
+      "menu": "피자 · 지중해 요리",
+      "reason": "유적지와 EAV 역 가까운 식당 후보예요.",
+      "source": "https://tiberiusonline.com/en/home-en/",
+      "sourceType": "official"
+    },
+    "cantina": {
+      "name": "Cantina e Cucina",
+      "address": "Via del Governo Vecchio 87, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "피자 · 로마식 요리",
+      "reason": "나보나 숙소 근처에서 예약 없이 방문하는 식당이에요.",
+      "source": "https://cantinaecucina.it/en/homepage-english/",
+      "sourceType": "official"
+    },
+    "mimi": {
+      "name": "Mimì & Cocò Original",
+      "address": "Via del Governo Vecchio 72, Roma, Italy",
+      "categories": [
+        "파스타",
+        "식사"
+      ],
+      "menu": "까르보나라 · 핀사 · 치킨 꼬치",
+      "reason": "숙소 근처에서 파스타 외 메뉴도 고를 수 있어요.",
+      "source": "https://www.mimiecoco.com/en/mimi-coco-original-2/",
+      "sourceType": "official"
+    },
+    "virginiae": {
+      "name": "Ristorante Virginiae",
+      "address": "Via di Parione 41, Roma, Italy",
+      "categories": [
+        "파스타",
+        "식사"
+      ],
+      "menu": "까르보나라 · 카초 에 페페 · 살팀보카",
+      "reason": "나보나 광장 주변에서 로마 전통 요리를 맛보기 좋아요.",
+      "source": "https://ristorantevirginiae.it/en/",
+      "sourceType": "official"
+    },
+    "fiumi": {
+      "name": "Ristorante Pizzeria 4 Fiumi",
+      "address": "Piazza Navona 37–38, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "피자 · 파스타 · 고기 · 생선",
+      "reason": "나보나 광장 자체에 있어 이동이 간단하고 메뉴 선택 폭이 넓어요.",
+      "source": "https://www.ristorante-4fiumi.com/",
+      "sourceType": "official"
+    },
+    "marcello": {
+      "name": "Da Marcello",
+      "address": "Borgo Pio 87, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "수제 파스타 · 화덕 피자 · 해산물",
+      "reason": "성베드로 광장 근처로 늦은 점심도 가능한 평소 연속 영업 식당이에요.",
+      "source": "https://ristorantedamarcello.com/menu/",
+      "sourceType": "official"
+    },
+    "marcantonio": {
+      "name": "Ristorante Pizzeria Marcantonio",
+      "address": "Borgo Pio 146, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "로마식 피자 · 수제 파스타",
+      "reason": "바티칸 관람 후 산탄젤로성 방향으로 이동하기 좋아요.",
+      "source": "https://ristorantemarcantonio.it/menu/",
+      "sourceType": "official"
+    },
+    "satiricus": {
+      "name": "Satiricus",
+      "address": "Borgo Pio, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "피자 · 파스타 · 고기 · 생선",
+      "reason": "보르고 피오 지역에서 늦은 점심을 먹을 수 있는 후보예요.",
+      "source": "https://www.satiricus.it/en/restaurant/",
+      "sourceType": "official"
+    },
+    "etrusca": {
+      "name": "Tipica Trattoria Etrusca",
+      "address": "Via Lorenzo Maitani 10, Orvieto, Italy",
+      "categories": [
+        "식사",
+        "파스타"
+      ],
+      "menu": "움브리아 지역 전통 요리",
+      "reason": "두오모 관람 전 기존에 정한 점심 후보예요.",
+      "source": "https://www.tripadvisor.it/Restaurant_Review-g194843-d1076174-Reviews-Tipica_Trattoria_Etrusca-Orvieto_Province_of_Terni_Umbria.html",
+      "sourceType": "secondary"
+    },
+    "taverna": {
+      "name": "La Taverna dell’Etrusco",
+      "address": "Piazza della Repubblica, Orvieto, Italy",
+      "categories": [
+        "피자",
+        "식사"
+      ],
+      "menu": "화덕 피자 · 이탈리아 요리",
+      "reason": "오르비에토 중심 광장에서 피자와 식사를 고를 수 있는 기존 후보예요.",
+      "source": "https://www.orvietoviva.com/en/la-taverna-etrusco/",
+      "sourceType": "secondary"
+    },
+    "croce": {
+      "name": "Antica Osteria Croce",
+      "address": "Via della Croce, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "수제 파스타 · 피자 · 핀사",
+      "reason": "스페인 광장 가까이에서 앉아서 가족 점심을 먹기 좋아요.",
+      "source": "https://www.anticaosteriacroce.it/en-gb/menu",
+      "sourceType": "official"
+    },
+    "belsiana": {
+      "name": "Cantina Belsiana",
+      "address": "Via Belsiana, Roma, Italy",
+      "categories": [
+        "식사"
+      ],
+      "menu": "이탈리아 전통 요리 · 치즈·살루미",
+      "reason": "스페인 광장 근처 작은 골목에서 점심을 먹을 수 있는 후보예요.",
+      "source": "https://cantinabelsiana.com/",
+      "sourceType": "official"
+    },
+    "guerra": {
+      "name": "Pastificio Guerra",
+      "address": "Via della Croce 8, Roma, Italy",
+      "categories": [
+        "파스타",
+        "간편식"
+      ],
+      "menu": "당일 파스타",
+      "reason": "앉아서 먹는 식당보다 간단한 포장 점심에 어울려요.",
+      "source": "https://secretroma.com/en/cheap-pasta-factory-war-rome-center/",
+      "sourceType": "secondary"
+    },
+    "tonnarello": {
+      "name": "Tonnarello Original",
+      "address": "Via della Paglia 1, Roma, Italy",
+      "categories": [
+        "파스타",
+        "식사"
+      ],
+      "menu": "로마식 파스타",
+      "reason": "트라스테베레 중심부의 식사 후보예요.",
+      "source": "https://tonnarello.it/",
+      "sourceType": "official"
+    },
+    "nannarella": {
+      "name": "Nannarella",
+      "address": "Piazza di San Calisto 7, Roma, Italy",
+      "categories": [
+        "파스타",
+        "식사"
+      ],
+      "menu": "로마식 요리",
+      "reason": "트라스테베레 성당 주변에서 식사하는 기존 지도 후보예요.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Nannarella+Piazza+di+San+Calisto+Roma",
+      "sourceType": "candidate"
+    },
+    "trapizzino": {
+      "name": "Trapizzino Trastevere",
+      "address": "Piazza Trilussa 46, Roma, Italy",
+      "categories": [
+        "간편식"
+      ],
+      "menu": "트라피치노(속을 채운 피자 빵)",
+      "reason": "시스토 다리로 돌아가기 전에 간단한 저녁을 고를 수 있어요.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Trapizzino+Piazza+Trilussa+Roma",
+      "sourceType": "candidate"
+    },
+    "piazzetta": {
+      "name": "La Nuova Piazzetta – Colosseo",
+      "address": "Via del Buon Consiglio, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "까르보나라 · 피자 · 로마 전통 요리",
+      "reason": "포로 로마노와 콜로세움 사이 동선에 맞는 식당이에요.",
+      "source": "https://www.lanuovapiazzetta.com/en/menu/",
+      "sourceType": "official"
+    },
+    "ristoro": {
+      "name": "Ristoro della Salute",
+      "address": "Piazza del Colosseo 2/A, Roma, Italy",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "피자 · 파스타 · 어린이 메뉴",
+      "reason": "콜로세움 바로 앞이라 입장 시각에 맞춰 이동하기 좋아요.",
+      "source": "https://en.ristorantecolosseo.it/menu/",
+      "sourceType": "official",
+      "price": "어린이 피자·파스타 메뉴 €12"
+    },
+    "suburra": {
+      "name": "Suburra 1930",
+      "address": "Piazza della Suburra, Roma, Italy",
+      "categories": [
+        "파스타",
+        "식사"
+      ],
+      "menu": "로마식 파스타 · 이탈리아 요리",
+      "reason": "몬티 지구의 식사 후보로 콜로세움까지 걸어갈 수 있어요.",
+      "source": "https://suburra1930.it/?lang=en",
+      "sourceType": "official"
+    }
+  },
+  "meals": [
+    {
+      "id": "1224-lunch",
+      "date": "2026-12-24",
+      "meal": "점심",
+      "area": "테르미니역 주변",
+      "time": "체크아웃 후",
+      "context": "14:00 나폴리행 열차 · 역 가까운 곳 우선",
+      "city": "rome",
+      "anchor": 4,
+      "candidates": [
+        "mercato",
+        "lupa",
+        "alfredo"
+      ]
+    },
+    {
+      "id": "1224-dinner",
+      "date": "2026-12-24",
+      "meal": "저녁",
+      "area": "키아이아·플레비시토",
+      "time": "17:30~18:30",
+      "context": "크리스마스이브 산책 전 · 일찍 먹거나 포장",
+      "city": "naples",
+      "anchor": 158,
+      "candidates": [
+        "donna",
+        "sofi",
+        "esterina"
+      ]
+    },
+    {
+      "id": "1226-lunch",
+      "date": "2026-12-26",
+      "meal": "점심",
+      "area": "나폴리 구시가지",
+      "time": "12:00 전후",
+      "context": "크리스마스 거리 산책 후 · 나폴리식 피자",
+      "city": "naples",
+      "anchor": 124,
+      "candidates": [
+        "sorbillo",
+        "dimatteo",
+        "michele"
+      ]
+    },
+    {
+      "id": "1227-lunch",
+      "date": "2026-12-27",
+      "meal": "점심",
+      "area": "폼페이 서쪽 입구·EAV 역",
+      "time": "관람 후",
+      "context": "폼페이 관람 후 · 14:35 이후 EAV 복귀",
+      "city": "pompeii",
+      "anchor": 110,
+      "candidates": [
+        "hortus",
+        "suisse",
+        "tiberius"
+      ]
+    },
+    {
+      "id": "1228-lunch",
+      "date": "2026-12-28",
+      "meal": "점심",
+      "area": "나보나 숙소 주변",
+      "time": "13:00 이후",
+      "context": "짐을 맡긴 뒤 · 16:00 판테온 입장",
+      "city": "rome",
+      "anchor": 40,
+      "candidates": [
+        "cantina",
+        "mimi",
+        "virginiae"
+      ]
+    },
+    {
+      "id": "1228-dinner",
+      "date": "2026-12-28",
+      "meal": "저녁",
+      "area": "판테온·나보나 주변",
+      "time": "17:00 이후",
+      "context": "판테온 관람·광장 산책 후",
+      "city": "rome",
+      "anchor": 40,
+      "candidates": [
+        "mimi",
+        "cantina",
+        "fiumi"
+      ]
+    },
+    {
+      "id": "1229-lunch",
+      "date": "2026-12-29",
+      "meal": "점심",
+      "area": "성베드로 광장·보르고 피오",
+      "time": "투어 종료 후",
+      "context": "바티칸에서 산탄젤로성 방향 · 늦은 점심",
+      "city": "rome",
+      "anchor": 20,
+      "candidates": [
+        "marcello",
+        "marcantonio",
+        "satiricus"
+      ]
+    },
+    {
+      "id": "1229-dinner",
+      "date": "2026-12-29",
+      "meal": "저녁",
+      "area": "나보나 숙소 주변",
+      "time": "17:30 전후",
+      "context": "18:30 공연장 이동 전 · 빠른 식사 우선",
+      "city": "rome",
+      "anchor": 40,
+      "candidates": [
+        "mimi",
+        "cantina",
+        "fiumi"
+      ]
+    },
+    {
+      "id": "1230-lunch",
+      "date": "2026-12-30",
+      "meal": "점심",
+      "area": "오르비에토 중심부",
+      "time": "13:15",
+      "context": "14:30 두오모 관람 · 기존 두 후보 유지",
+      "city": "civita",
+      "anchor": 80,
+      "candidates": [
+        "etrusca",
+        "taverna"
+      ]
+    },
+    {
+      "id": "1231-lunch",
+      "date": "2026-12-31",
+      "meal": "점심",
+      "area": "스페인 광장 주변",
+      "time": "핀초 전망대 방문 전",
+      "context": "트레비·스페인 광장 산책 후",
+      "city": "rome",
+      "anchor": 60,
+      "candidates": [
+        "croce",
+        "belsiana",
+        "guerra"
+      ]
+    },
+    {
+      "id": "1231-dinner",
+      "date": "2026-12-31",
+      "meal": "저녁",
+      "area": "나보나 숙소 주변",
+      "time": "17:30~19:00",
+      "context": "사전 예약 없음 · 외식·포장·숙소 식사 중 선택",
+      "city": "rome",
+      "anchor": 40,
+      "candidates": [
+        "mimi",
+        "cantina",
+        "fiumi"
+      ]
+    },
+    {
+      "id": "0101-dinner",
+      "date": "2027-01-01",
+      "meal": "저녁",
+      "area": "트라스테베레",
+      "time": "이른 저녁",
+      "context": "대안 산책을 선택했을 때 · 시스토 다리로 복귀",
+      "city": "rome",
+      "anchor": 244,
+      "candidates": [
+        "tonnarello",
+        "nannarella",
+        "trapizzino"
+      ]
+    },
+    {
+      "id": "0102-lunch",
+      "date": "2027-01-02",
+      "meal": "점심",
+      "area": "콜로세움·포로 로마노",
+      "time": "12:30~13:30",
+      "context": "13:45까지 콜로세움 입구 도착",
+      "city": "rome",
+      "anchor": 210,
+      "candidates": [
+        "ristoro",
+        "piazzetta",
+        "suburra"
+      ]
+    }
+  ]
+}

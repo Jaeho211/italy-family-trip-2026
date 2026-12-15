@@ -89,7 +89,10 @@ def build_data(root):
                     place_ids = [int(value) for value in c.attrs.get('data-place-ids', '').split(',') if value]
                     if not set(place_ids) <= {p['properties']['sort'] for p in places}:
                         raise ValueError(f'Unknown place reference in {key}: {place_ids}')
-                    steps.append(dict(text=c.text(), places=place_ids, priority=c.attrs.get('data-priority', 'main')))
+                    step = dict(text=c.text(), places=place_ids, priority=c.attrs.get('data-priority', 'main'))
+                    if c.attrs.get('data-meal-id'):
+                        step['mealId'] = c.attrs['data-meal-id']
+                    steps.append(step)
         # In the source, the car booking summary precedes the morning transfer.
         # Present those existing instructions in their execution order.
         if key == '1225':
@@ -120,6 +123,30 @@ def build_data(root):
     for walk in walks:
         if walk['properties']['date'] not in dates:
             raise ValueError(f"Walk route {walk['properties']['id']} has unknown date")
-    return dict(days=days, places=places, walks=walks)
+    meal_source = json.loads((root / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))
+    catalog = meal_source['restaurants']
+    place_lookup = {p['properties']['sort']: p for p in places}
+    refs = [(step['mealId'], day['date']) for day in days for step in day['steps'] if 'mealId' in step]
+    meals = []
+    seen = set()
+    for slot in meal_source['meals']:
+        mid = slot['id']
+        if mid in seen or refs.count((mid, slot['date'])) != 1:
+            raise ValueError(f'Invalid meal reference: {mid}')
+        seen.add(mid)
+        ids = slot['candidates']
+        if not 2 <= len(ids) <= 5 or len(ids) != len(set(ids)) or any(rid not in catalog for rid in ids):
+            raise ValueError(f'Invalid restaurant candidates: {mid}')
+        anchor = place_lookup[slot['anchor']]
+        if slot['city'] not in {'rome', 'naples', 'pompeii', 'civita'} or anchor['properties']['region'] != slot['city']:
+            raise ValueError(f'Invalid meal anchor: {mid}')
+        for rid in ids:
+            restaurant = catalog[rid]
+            if not all(restaurant.get(k) for k in ('name', 'address', 'categories', 'menu', 'reason', 'source', 'sourceType')) or not restaurant['source'].startswith('https://'):
+                raise ValueError(f'Incomplete restaurant: {rid}')
+        meals.append(dict(slot, coordinates=anchor['geometry']['coordinates'], candidates=[dict(catalog[rid], id=rid) for rid in ids], checked=meal_source['checked']))
+    if len(refs) != len(seen) or {mid for mid, _ in refs} != seen:
+        raise ValueError('Meal data and itinerary references differ')
+    return dict(days=days, places=places, walks=walks, meals=meals)
 
 

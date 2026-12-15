@@ -102,12 +102,12 @@
     <li>오늘 · 내일 아말피에서 먹을 점심·간식·물과 숙소 저녁거리를 미리 사 둬요.</li>
   </ul>
   <ul>
-    <li data-place-ids="5">11:00 The RomeHello 체크아웃 → 가능하면 짐 보관 후 테르미니 근처에서 점심</li>
+    <li data-meal-id="1224-lunch" data-place-ids="5">11:00 The RomeHello 체크아웃 → 가능하면 짐 보관 후 테르미니 근처에서 점심</li>
     <li>13:10 전후 짐 수령 → 13:30까지 Roma Termini 도착</li>
     <li>14:00 Frecciarossa 9527 출발 → <strong>15:13 Napoli Centrale 도착</strong> · 예약 완료</li>
     <li data-place-ids="6">15:15 이후 택시로 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 이동 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
     <li>17:00 전후 숙소 근처 슈퍼마켓에서 12/25 저녁거리(빵·치즈·과일·간편식 등) 구매 · 이브 조기 종료 대비 · 문을 닫았으면 저녁 식사 때 포장으로 대체</li>
-    <li>17:30~18:30 전후 가족 크리스마스이브 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 가능하면 봉골레 파스타나 해산물 요리, 스트루폴리(Struffoli) 전통 디저트 맛보기</li>
+    <li data-meal-id="1224-dinner">17:30~18:30 전후 가족 크리스마스이브 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 가능하면 봉골레 파스타나 해산물 요리, 스트루폴리(Struffoli) 전통 디저트 맛보기</li>
     <li data-place-ids="160">19:00~20:00 전후 Via Chiaia 거리·Piazza del Plebiscito에서 크리스마스이브 조명 산책 · 열려 있는 키아이아 마켓을 만나면 아이들과 작은 기념품 구경 · 피곤하면 짧게</li>
     <li data-place-ids="150" data-priority="optional">여유가 있으면 19:30 전후 Galleria Umberto I 외관·통로 구경 · 실내 영업·출입 가능 여부는 미확인</li>
     <li data-place-ids="155" data-priority="optional">20:00 전후 체력이 충분하면 Piazza Municipio 대형 크리스마스트리와 예수 탄생 장식 구경 · 조명·접근은 현장 상황에 따라</li>
@@ -177,7 +177,7 @@
     <li>09:30~10:00 키아이아 숙소 출발 → Piazza Amedeo역에서 Linea 2로 Piazza Cavour 이동 · 공휴일 운행이 맞지 않으면 택시</li>
     <li data-place-ids="122" data-priority="optional">10:30 전후 나폴리 대성당 외관 · 공휴일 전례와 내부 개방에 따라 생략 가능</li>
     <li data-place-ids="124">11:00 전후 산 그레고리오 아르메노 크리스마스 거리 · 공방 개별 영업 미확인</li>
-    <li>12:00 전후 문 연 피자 가게에서 점심 · 대기가 길면 다른 가게 선택</li>
+    <li data-meal-id="1226-lunch">12:00 전후 문 연 피자 가게에서 점심 · 대기가 길면 다른 가게 선택</li>
     <li data-place-ids="130,132,134" data-priority="mixed">13:00 전후 Spaccanapoli 구시가지 산책 · Santa Chiara·Gesù Nuovo 내부 관람은 선택</li>
     <li data-place-ids="140,142">13:30~13:50 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상 · 역 개방 시 기본 코스</li>
     <li data-place-ids="175" data-priority="optional">선택 A · 14:00 Linea 1 Toledo → Vanvitelli 이동, 언덕길 도보 → 14:30~15:30 산텔모 성 전망 관람 · 12/26 개방·날씨·지하철 운행 확인 시만 진행</li>
@@ -211,7 +211,7 @@
     <li>07:10 전후 숙소 출발 → 택시로 Napoli Porta Nolana 이동 · 미배차면 Piazza Amedeo–Piazza Garibaldi Linea 2 검토</li>
     <li>08:00 Napoli Porta Nolana 출발 EAV(Napoli Garibaldi 경유) → 08:39 Pompei Scavi–Villa dei Misteri 도착 · 놓치면 08:30 출발 → 09:09 도착</li>
     <li data-place-ids="110">09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → 부오나투어 한국어 해설 약 2시간 → 자유 관람</li>
-    <li>점심·휴식 후 Pompei Scavi 14:35·15:05·15:35 출발 EAV로 나폴리 복귀(Napoli Garibaldi 15:13·15:43·16:13 도착)</li>
+    <li data-meal-id="1227-lunch">점심·휴식 후 Pompei Scavi 14:35·15:05·15:35 출발 EAV로 나폴리 복귀(Napoli Garibaldi 15:13·15:43·16:13 도착)</li>
     <li data-place-ids="6">16:00 전후 숙소 복귀, 다음 날 로마 이동을 위해 휴식</li>
     <li>렌터카 미사용, 에르콜라노 제외</li>
   </ul>
@@ -239,10 +239,10 @@
   <ul>
     <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
     <li data-place-ids="7">12:30~13:00 전후 숙소 도착 예상 · Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량 이용(교통·대기 상황에 따라 변동)</li>
-    <li>13:00 이후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인) · 청소 중이면 짐만 두고 점심</li>
+    <li data-meal-id="1228-lunch">13:00 이후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인) · 청소 중이면 짐만 두고 점심</li>
     <li data-place-ids="7">청소가 끝나면 숙소에서 짐 정리·휴식 → 판테온으로 도보 이동</li>
     <li data-place-ids="30"><strong>16:00~17:00 판테온 입장 시간대 · 예약 완료</strong> · 가능하면 16:00 전후 도착</li>
-    <li data-place-ids="40,42,7">17:00 이후 나보나 광장·크리스마스 마켓(운영 시), 여유가 있으면 캄포 데 피오리 산책 → 저녁·숙소 복귀</li>
+    <li data-meal-id="1228-dinner" data-place-ids="40,42,7">17:00 이후 나보나 광장·크리스마스 마켓(운영 시), 여유가 있으면 캄포 데 피오리 산책 → 저녁·숙소 복귀</li>
   </ul>
   <details class="day-details">
     <summary>운영·티켓 확인 더보기</summary>
@@ -269,9 +269,9 @@
     <li data-place-ids="10">예약 안내에 맞춰 집합 · 09:00 바티칸 단체 정규투어 시작(예약 완료)</li>
     <li data-place-ids="10">오전 바티칸 박물관과 시스티나 성당</li>
     <li data-place-ids="20">투어 동선에 따라 성베드로 대성당 내부와 광장 관람 · 실제 종료 시각과 보안 통제에 맞춰 조정</li>
-    <li data-place-ids="22,24,7">늦은 점심 후 Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리를 따라 Navona 숙소 방향으로 이동</li>
+    <li data-meal-id="1229-lunch" data-place-ids="22,24,7">늦은 점심 후 Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리를 따라 Navona 숙소 방향으로 이동</li>
     <li data-place-ids="7">산탄젤로성 내부 관람은 넣지 않고 15:30 전후 숙소 복귀·휴식 목표</li>
-    <li>17:30 전후 나보나 근처에서 가족 함께 이른 저녁</li>
+    <li data-meal-id="1229-dinner">17:30 전후 나보나 근처에서 가족 함께 이른 저녁</li>
     <li data-place-ids="25">18:30 전후 아내와 딸은 공식 택시로 출발 → 19:15까지 Teatro Costanzi 도착</li>
     <li data-place-ids="40">19:00~20:30 전후 나머지 가족은 나보나 광장 크리스마스 마켓 구경 · 2026/12/5~2027/1/6 마켓 운영 공식 발표 · 저녁 개별 운영은 현장 확인</li>
     <li data-place-ids="30" data-priority="optional">여유가 있으면 나머지 가족은 판테온 광장 야경과 젤라토 · 숙소에서 도보 5분 안팎</li>
@@ -309,7 +309,7 @@
     <li>07:30 숙소에서 택시 출발 → 08:00 Noleggiare Roma Termini에서 차량 수령</li>
     <li data-place-ids="70">차량 확인 후 08:30 출발 → 10:00~10:15 치비타 도착 목표</li>
     <li data-place-ids="70">10:15~12:15 치비타 · 다리 왕복 포함 약 2시간, 전망대 사진과 골목 산책</li>
-    <li data-place-ids="80">12:15 치비타 출발 → 13:00 전후 오르비에토 도착 · 13:15 점심 · 후보 2곳(예약 없음)은 식당 찾기 지도의 오르비에토에서 확인</li>
+    <li data-meal-id="1230-lunch" data-place-ids="80">12:15 치비타 출발 → 13:00 전후 오르비에토 도착 · 13:15 점심 · 후보 2곳(예약 없음)은 식당 찾기 지도의 오르비에토에서 확인</li>
     <li data-place-ids="80">14:30 전후 두오모 관람 · 겨울 평일 17:00 폐관</li>
     <li>16:30 로마로 출발 → 연료 보충 후 20:00까지 Roma Termini 반납</li>
   </ul>
@@ -328,9 +328,9 @@
   <ul>
     <li data-place-ids="50">10:30 전후 숙소 출발 → 트레비 분수</li>
     <li data-place-ids="50,60">트레비 → 스페인 광장·계단 → Trinità dei Monti를 한 방향으로 연결</li>
-    <li data-place-ids="62,64">점심 후 Pincio 전망대에서 가족사진 → Piazza del Popolo까지 보고 보르게세 공원 안쪽은 생략</li>
+    <li data-meal-id="1231-lunch" data-place-ids="62,64">점심 후 Pincio 전망대에서 가족사진 → Piazza del Popolo까지 보고 보르게세 공원 안쪽은 생략</li>
     <li data-place-ids="7">15:30~16:00 전후 숙소 복귀 → 오후에는 쉬어 자정 행사 체력 확보</li>
-    <li>17:30~19:00 전후 이른 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 혼잡에 대비해 오후에 먹을 것을 미리 확보</li>
+    <li data-meal-id="1231-dinner">17:30~19:00 전후 이른 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 혼잡에 대비해 오후에 먹을 것을 미리 확보</li>
     <li data-place-ids="40">19:00~20:30 전후 나보나 광장 크리스마스 마켓과 연말 분위기 구경 · 가족 컨디션에 따라 짧게</li>
     <li data-place-ids="7">20:30~23:30 숙소 휴식 · 가족끼리 한 해의 기억과 새해 소원 나누기</li>
     <li data-place-ids="40"><strong>23:30 나보나 광장으로 도보 이동 → 00:00 가족과 2027년 새해맞이</strong> · 공식 카운트다운 행사 미확인 · 혼잡하거나 폭죽이 위험하면 숙소에서 새해맞이</li>
@@ -350,7 +350,7 @@
     <li>Rome Parade 또는 Roma Capodarte 공식 프로그램 중 가족형 행사를 우선</li>
     <li data-place-ids="240" data-priority="backup">행사가 맞지 않으면 오후 택시로 Gianicolo 전망대까지 올라가 내리막 중심 대안 산책 시작</li>
     <li data-place-ids="242,244,246,7" data-priority="backup">Gianicolo → Fontana dell'Acqua Paola → Santa Maria in Trastevere → Piazza Trilussa → Ponte Sisto → Navona 숙소</li>
-    <li data-place-ids="7" data-priority="backup">트라스테베레에서 이른 저녁을 먹고 Ponte Sisto를 건너 숙소까지 도보 복귀</li>
+    <li data-meal-id="0101-dinner" data-place-ids="7" data-priority="backup">트라스테베레에서 이른 저녁을 먹고 Ponte Sisto를 건너 숙소까지 도보 복귀</li>
     <li>신정 휴관을 고려해 예약이 필요한 핵심 유료 관광지는 넣지 않음</li>
   </ul>
 </div>
@@ -367,7 +367,7 @@
     <li data-place-ids="7">아침은 숙소에서 여유 있게 보내고 10:00 iFlat Luxury Navona Apartment 체크아웃</li>
     <li data-place-ids="220">Piazza Navona 인근 외부 짐보관소에 짐을 맡긴 뒤 택시로 포로 로마노 이동</li>
     <li data-place-ids="220,230">10:45~12:30 포로 로마노와 팔라티노 언덕 · 핵심 구역 중심</li>
-    <li>12:30~13:30 점심 · 13:45까지 콜로세움 입구 도착</li>
+    <li data-meal-id="0102-lunch">12:30~13:30 점심 · 13:45까지 콜로세움 입구 도착</li>
     <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
     <li>16:30 전후 Navona 복귀 → 짐 수령</li>
     <li>17:00~17:30경 Roma Capitale 공식 택시로 FCO 직행 · Termini와 Leonardo Express는 기본 동선에서 제외</li>
