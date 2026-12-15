@@ -1,13 +1,14 @@
 {
   "2026-12-23": {
-    "file": "termini",
-    "alt": "로마 테르미니 역의 기차 승강장",
-    "caption": "로마 도착 · Roma Termini"
+    "file": "leonardo-express",
+    "alt": "피우미치노 공항역에 정차한 Leonardo Express 열차",
+    "caption": "로마 도착 · Leonardo Express"
   },
   "2026-12-24": {
-    "file": "napoli-centrale",
-    "alt": "나폴리 중앙역 입구와 역 이름 표지",
-    "caption": "나폴리 도착 · Napoli Centrale"
+    "file": "plebiscito-cover",
+    "alt": "나폴리 플레비시토 광장과 산 프란체스코 디 파올라 성당",
+    "caption": "나폴리 첫 산책 · 플레비시토 광장",
+    "placeId": 160
   },
   "2026-12-25": {
     "file": "praiano",
@@ -15,10 +16,10 @@
     "caption": "포지타노–아말피 해안도로 · 프라이아노"
   },
   "2026-12-26": {
-    "file": "toledo",
-    "alt": "나폴리 톨레도 지하철역 내부",
-    "caption": "나폴리 · 톨레도 지하철역",
-    "placeId": 142
+    "file": "gregorio-cover",
+    "alt": "산 그레고리오 아르메노 거리의 크리스마스 구유 공예품 판매대",
+    "caption": "나폴리 구시가지 · 산 그레고리오 아르메노",
+    "placeId": 124
   },
   "2026-12-27": {
     "file": "pompeii-forum",
@@ -27,10 +28,10 @@
     "placeId": 110
   },
   "2026-12-28": {
-    "file": "navona",
-    "alt": "로마 나보나 광장의 야간 분수 풍경",
-    "caption": "판테온 이후 산책 · 나보나 광장",
-    "placeId": 40
+    "file": "pantheon-cover",
+    "alt": "밤에 조명이 켜진 로마 판테온 정면",
+    "caption": "예약 방문 · 판테온",
+    "placeId": 30
   },
   "2026-12-29": {
     "file": "sant-angelo",
@@ -50,15 +51,15 @@
     "placeId": 60
   },
   "2027-01-01": {
-    "file": "trastevere",
-    "alt": "로마 트라스테베레의 산타 마리아 광장",
-    "caption": "대안 산책 · 트라스테베레",
-    "placeId": 244
+    "file": "gianicolo-cover",
+    "alt": "자니콜로 언덕에서 내려다본 로마 시내 전경",
+    "caption": "새해 산책 · 자니콜로 언덕",
+    "placeId": 240
   },
   "2027-01-02": {
-    "file": "forum",
-    "alt": "로마 포로 로마노 고대 유적 풍경",
-    "caption": "콜로세움 이후 방문 · 포로 로마노",
-    "placeId": 220
+    "file": "colosseum-cover",
+    "alt": "로마 콜로세움 전경",
+    "caption": "마지막 일정 · 콜로세움",
+    "placeId": 210
   }
 }

@@ -131,3 +131,16 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 | pompeii-forum.jpg | [Forum (Pompeii) and the Vesuvio.jpg](https://commons.wikimedia.org/wiki/File:Forum_(Pompeii)_and_the_Vesuvio.jpg) — Commonists (2021-05-02) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 원본 페이지에서 저작자 및 라이선스를 확인했습니다(2026-12-15). 기존 관광지 사진과 동일하게 축소·재압축·화면 크롭을 적용하며 CC BY-SA 사본은 원본과 같은 라이선스를 따릅니다.
+
+## 날짜 대표 사진 6장 교체 (2026-12-15)
+
+| 로컬 파일 | 원본 / 저작자 | 라이선스 |
+|---|---|---|
+| leonardo-express.jpg | [Leonardo Express trains at Fiumicino Station.jpg](https://commons.wikimedia.org/wiki/File:Leonardo_Express_trains_at_Fiumicino_Station.jpg) — Spaghettifier | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| plebiscito-cover.jpg | [Piazza del Plebiscito (Naples).jpg](https://commons.wikimedia.org/wiki/File:Piazza_del_Plebiscito_(Naples).jpg) — Yair Haklai | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| gregorio-cover.jpg | [La via dei pastori - particolare di un banco- Napoli.jpg](https://commons.wikimedia.org/wiki/File:La_via_dei_pastori_-_particolare_di_un_banco-_Napoli.jpg) — Raffaella from Napoli | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| pantheon-cover.jpg | [Pantheon, Rome, from the front.jpg](https://commons.wikimedia.org/wiki/File:Pantheon%2C_Rome%2C_from_the_front.jpg) — Think321 | CC0 1.0 |
+| gianicolo-cover.jpg | [Panorama di Roma.jpg](https://commons.wikimedia.org/wiki/File:Panorama_di_Roma.jpg) — Dv2024 | CC0 1.0 |
+| colosseum-cover.jpg | [Colosseum of Rome, Italy.jpg](https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome%2C_Italy.jpg) — Wilfredor | CC0 1.0 |
+
+Wikimedia Commons 원본 페이지에서 저작자와 라이선스를 확인했습니다. 기존 관광지 사진과 동일하게 축소·JPEG 재압축·화면 크롭을 적용하며, CC BY-SA 표시용 사본은 각각 원본과 같은 라이선스를 따릅니다. 같은 날 장소 상세 사진과 중복되지 않는 별도 원본을 사용합니다.

@@ -29,6 +29,13 @@ from trip_app import build_data
 from render_documents import build_documents
 PHOTOS = {
     "rome": "Colosseum, Rome.jpg",
+    # Distinct date covers: never repeat a same-day stop photograph.
+    "leonardo-express": "Leonardo Express trains at Fiumicino Station.jpg",
+    "plebiscito-cover": "Piazza del Plebiscito (Naples).jpg",
+    "gregorio-cover": "La via dei pastori - particolare di un banco- Napoli.jpg",
+    "pantheon-cover": "Pantheon, Rome, from the front.jpg",
+    "gianicolo-cover": "Panorama di Roma.jpg",
+    "colosseum-cover": "Colosseum of Rome, Italy.jpg",
     "pantheon": "Façade of the Pantheon, Rome, Italy.jpg",
     "vatican": "Saint Peter Basilica Rome.jpg",
     "civita": "Civita di Bagnoregio aerial panorama. June 2024.jpg",
