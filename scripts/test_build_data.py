@@ -65,6 +65,15 @@ class BuildDataTest(unittest.TestCase):
         self.assertTrue(set(registry.get('galleries', {})) <= ids)
         self.assertTrue(all(url.startswith('https://') for url in registry.get('galleries', {}).values()))
         self.assertEqual(set(assignments.values()), set(photos))
+        public = registry.get('publicPhotos', {})
+        self.assertTrue(set(public) <= ids)
+        self.assertFalse(set(public) & set(assignments))
+        self.assertEqual(len({p['imageUrl'] for p in public.values()}), len(public))
+        for photo in public.values():
+            self.assertEqual(photo['rights'], 'unverified')
+            self.assertTrue(photo['imageUrl'].startswith('https://'))
+            self.assertTrue(photo['source'].startswith('https://'))
+            self.assertTrue(photo['caption'] and photo['publisher'])
         for photo in photos.values():
             self.assertEqual(photo['kind'], 'restaurant')
             self.assertTrue(photo['author'] and photo['license'] and photo['caption'])

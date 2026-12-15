@@ -1,6 +1,6 @@
 # Photo credits
 
-사진은 Wikimedia Commons에서 자유 라이선스(CC0, CC BY, CC BY-SA)로 공개된 파일만 사용합니다. 2026-11-25 이전에는 CC0·CC BY 4.0만 썼고, 이날부터 CC BY-SA를 포함합니다. 파일별 출처·허가 조건은 아래 링크에서 확인할 수 있습니다. 실제 여행의 계절·날씨를 나타내는 사진은 아닙니다.
+관광지 사진은 Wikimedia Commons에서 자유 라이선스(CC0, CC BY, CC BY-SA)로 공개된 파일만 사용합니다. 식당 사진의 별도 기준은 아래를 참고하세요. 2026-11-25 이전에는 CC0·CC BY 4.0만 썼고, 이날부터 CC BY-SA를 포함합니다. 파일별 출처·허가 조건은 아래 링크에서 확인할 수 있습니다. 실제 여행의 계절·날씨를 나타내는 사진은 아닙니다.
 
 | 로컬 파일 | 원본 파일 / 출처 | 표기된 라이선스 |
 |---|---|---|
@@ -72,4 +72,37 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 | meal-sorbillo.jpg | [Via dei Tribunali - Pizzeria Gino Sorbillo - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Via_dei_Tribunali_-_Pizzeria_Gino_Sorbillo_-_panoramio.jpg) — Mister No | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | meal-michele.jpg | [La vera pizza Napolitana (319020748).jpg](https://commons.wikimedia.org/wiki/File:La_vera_pizza_Napolitana_(319020748).jpg) — Leandro Neumann Ciuffo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 
-재사용 허가를 확인하지 못한 사진은 다운로드하거나 사이트에 삽입하지 않습니다. 해당 식당의 원본 사진 페이지 또는 Google Maps 링크로 연결합니다.
+가족 여행용이라는 사용자 요청에 따라 식당별 공개 사진도 추가합니다. 아래 추가 사진은 재사용 허가가 확인되지 않았으며 출처 표기가 재사용 허가를 뜻하지 않습니다. 저작권은 각 권리자에게 있습니다. 이미지 제공이 거부되거나 파일을 받지 못하면 원본 페이지 링크만 사용합니다.
+
+### 추가 식당 사진 · 공개 출처, 재사용 조건 미확인 (2026-12-15)
+
+| 식당 ID | 출처 페이지 | 내용 |
+|---|---|---|
+| mercato | [Los Traveleros](https://lostraveleros.com/mercato-centrale-roma/) | 푸드홀 내부 |
+| lupa | [La Lupa 공식 홈페이지](https://www.laluparistoranteromano.it/) | 식당 내부 |
+| alfredo | [Tripadvisor](https://www.tripadvisor.com/HotelsNear-g187791-d1133004-Alfredo_Ristorante-Rome_Lazio.html) | 식당 내부 |
+| donna | [Tripadvisor](https://www.tripadvisor.com/Restaurant_Review-g187785-d21186737-Reviews-Pizzeria_Donna_Sofia_a_Chiaia-Naples_Province_of_Naples_Campania.html) | 피자 |
+| sofi | [Menufyy](https://passione-di-sofi.menufyy.com/) | 매장 외관 |
+| esterina | [Mindtrip](https://mindtrip.ai/restaurant/naples-campania/antica-pizza-fritta-da-zia-esterina-sorbillo/re-NjUyIH2w) | 매장 입구 |
+| dimatteo | [Bella Sorella Suite](https://bellasorellanapoli.com/pizzeria-di-matteo) | 94번지 매장 외관 |
+| hortus | [Tripadvisor](https://www.tripadvisor.it/Restaurant_Review-g187786-d1977568-Reviews-or15-Hortus_Porta_Marina-Pompeii_Province_of_Naples_Campania.html) | 정원 좌석 |
+| tiberius | [TheFork](https://www.thefork.com/restaurant/tiberius-r332561) | 야외 테이블 |
+| cantina | [O’Bon Paris](https://www.obonparis.com/en/magazine/rome-2days-itinerary) | 식당 내부 |
+| mimi | [TravelPal](https://travelpal.ai/destinations/europe/italy/lazio/roma/mimi-coco-via-del-governo-vecchio-72) | 72번지 매장 외관 |
+| virginiae | [Virginiae 공식 홈페이지](https://www.ristorantevirginiae.it/it/il-ristorante/) | 식당 내부 |
+| fiumi | [HelpTourists](https://help-tourists-in-rome.com/en/rome-sights/piazza-navona-rome-facts-tips-about-fountain-church-restaurants/) | 나보나 광장 야외 좌석 |
+| marcello | [Localoria](https://ristorante-da-marcello.localoria.com/) | 야외 좌석 |
+| marcantonio | [Localoria](https://ristorante-pizzeria-marcantonio.localoria.com/) | 식당 내부 |
+| satiricus | [Booknbook](https://www.booknbook.it/en/restaurant/satiricus/profile) | 식당 내부 |
+| etrusca | [Tripadvisor](https://www.tripadvisor.com/Restaurant_Review-g194843-d1076174-Reviews-Tipica_Trattoria_Etrusca-Orvieto_Province_of_Terni_Umbria.html) | 식당 입구 |
+| croce | [ForGroups](https://www.forgroups.it/r/ristoranti-per-gruppi-roma/antica-osteria-croce-roma.php) | 야외 좌석 |
+| belsiana | [TheFork](https://www.thefork.com/restaurant/cantina-belsiana-r76769) | 매장 외관 |
+| guerra | [Eduardo & Mônica](https://www.eduardo-monica.com/new-blog/roteiro-roma-4-dias-passo-a-passo) | 파스타 가게 입구 |
+| tonnarello | [MichMich en vadrouille](https://michmichenvadrouille.com/weekend-4jours-rome-itineraire/) | 매장 외관 |
+| nannarella | [Mindtrip](https://mindtrip.ai/restaurant/rome-lazio/nannarella/re-IqAgqZWD) | 야외 좌석 |
+| trapizzino | [Trapizzino 공식 홈페이지](https://www.trapizzino.it/en/trapizzino/trapizzino-roma-trastevere/) | 트라스테베레점 트라피치노 |
+| piazzetta | [Weeblyte](https://la-nuova-piazzetta.weeblyte.com/) | 매장 입구 |
+| ristoro | [Ristoro della Salute 공식 홈페이지](https://www.ristorantecolosseo.it/) | 식당 내부 |
+| suburra | [Suburra 1930 공식 홈페이지](https://www.suburra1930.it/) | 식당 내부 |
+
+빌드 시 명시된 이미지 URL에서 로컬 썸네일을 생성합니다. 원본 이미지 URL은 `web/src/meal-photos.json`에 기록합니다. 외부 이미지에 대한 런타임 핫링크나 접근 제한 우회는 하지 않습니다.

@@ -6,12 +6,22 @@ type MealPhoto = { filename: string; author: string; license: string; licenseUrl
 const mealPhotos = photoRegistry.photos as Record<string, MealPhoto>;
 const restaurantPhotos = photoRegistry.restaurants as Record<string, string>;
 const restaurantGalleries = photoRegistry.galleries as Record<string, string>;
+type PublicPhoto = { imageUrl: string; source: string; caption: string; publisher: string; rights: string };
+const publicPhotos = photoRegistry.publicPhotos as Record<string, PublicPhoto>;
 
 function RestaurantPhoto({ restaurant }: {restaurant: Candidate}) {
   const [failed, setFailed] = useState(false);
   const key = restaurantPhotos[restaurant.id];
   const photo = mealPhotos[key];
-  if (!photo || failed || photo.kind !== 'restaurant') return null;
+  if (failed) return null;
+  const publicPhoto = publicPhotos[restaurant.id];
+  if (!photo && publicPhoto) return <figure className="meal-photo">
+    <a className="meal-photo-image" href={publicPhoto.source} target="_blank" rel="noopener noreferrer" aria-label={restaurant.name + ' 사진 출처'}>
+      <img src={import.meta.env.BASE_URL + 'photos/sm/meal-public-' + restaurant.id + '.jpg'} alt={restaurant.name + ' · ' + publicPhoto.caption} loading="lazy" decoding="async" onError={() => setFailed(true)} />
+    </a>
+    <figcaption><span>{publicPhoto.caption}</span><small>사진 출처 · <a href={publicPhoto.source} target="_blank" rel="noopener noreferrer">{publicPhoto.publisher}</a></small></figcaption>
+  </figure>;
+  if (!photo || photo.kind !== 'restaurant') return null;
   const label = '실제 식당 사진';
   return <figure className="meal-photo">
     <a className="meal-photo-image" href={photo.source} target="_blank" rel="noopener noreferrer" aria-label={photo.caption + ' 원본 사진'}>
@@ -78,7 +88,7 @@ export default function MealPage({ meal }: {meal: Meal}) {
         {r.price && <p className="meal-price">{r.price} <small>({meal.checked.slice(5)} 기준)</small></p>}
         <div className="meal-actions">
           <a href={r.source} target="_blank" rel="noopener noreferrer">{r.sourceType === 'official' ? '메뉴·공식 안내' : '식당 정보'} <Icon name="external" size={14} /></a>
-          <a href={restaurantGalleries[r.id] || mapSearch(r.name + ', ' + r.address)} target="_blank" rel="noopener noreferrer">식당 사진 <Icon name="external" size={14} /></a>
+          <a href={publicPhotos[r.id]?.source || restaurantGalleries[r.id] || mapSearch(r.name + ', ' + r.address)} target="_blank" rel="noopener noreferrer">식당 사진 <Icon name="external" size={14} /></a>
           <a className="meal-directions" href={directions(r)} target="_blank" rel="noopener noreferrer"><Icon name="pin" size={16} />길찾기</a>
         </div>
       </article>)}

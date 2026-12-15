@@ -28,6 +28,192 @@
     "dimatteo": "https://www.flickr.com/photos/miradas_compartidas/53487273636/",
     "cantina": "https://www.flickr.com/photos/70952817@N00/52939767194",
     "tonnarello": "https://www.turismoroma.it/en/hospitality/tonnarello",
-    "guerra": "https://www.tripadvisor.com/Restaurant_Review-g187791-d4014442-Reviews-Pastificio_Guerra-Rome_Lazio.html"
+    "guerra": "https://www.tripadvisor.com/Restaurant_Review-g187791-d4014442-Reviews-Pastificio_Guerra-Rome_Lazio.html",
+    "suisse": "https://www.suissepompei.it/",
+    "taverna": "https://www.orvietoviva.com/en/la-taverna-etrusco/"
+  },
+  "publicPhotos": {
+    "mercato": {
+      "imageUrl": "https://lostraveleros.com/wp-content/uploads/2019/07/MCR_WebRis_Settembre2018_115.jpg",
+      "source": "https://lostraveleros.com/mercato-centrale-roma/",
+      "caption": "푸드홀 내부",
+      "publisher": "Los Traveleros",
+      "rights": "unverified"
+    },
+    "lupa": {
+      "imageUrl": "https://files.cdn-files-a.com/uploads/9705244/800_66e4411b57deb.jpg",
+      "source": "https://www.laluparistoranteromano.it/",
+      "caption": "식당 내부",
+      "publisher": "La Lupa 공식 홈페이지",
+      "rights": "unverified"
+    },
+    "alfredo": {
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/33/85/4e/photo0jpg.jpg?h=-1&s=1&w=1200",
+      "source": "https://www.tripadvisor.com/HotelsNear-g187791-d1133004-Alfredo_Ristorante-Rome_Lazio.html",
+      "caption": "식당 내부",
+      "publisher": "Tripadvisor",
+      "rights": "unverified"
+    },
+    "donna": {
+      "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/27/52/d0/49/si-chiama-preziosa-ed.jpg",
+      "source": "https://www.tripadvisor.com/Restaurant_Review-g187785-d21186737-Reviews-Pizzeria_Donna_Sofia_a_Chiaia-Naples_Province_of_Naples_Campania.html",
+      "caption": "피자",
+      "publisher": "Tripadvisor",
+      "rights": "unverified"
+    },
+    "sofi": {
+      "imageUrl": "https://static2.menufyy.com/passione-di-sofi-albums-1.jpg",
+      "source": "https://passione-di-sofi.menufyy.com/",
+      "caption": "매장 외관",
+      "publisher": "Menufyy",
+      "rights": "unverified"
+    },
+    "esterina": {
+      "imageUrl": "https://tcdn.mindtrip.ai/images/180040/hpoq3e.png",
+      "source": "https://mindtrip.ai/restaurant/naples-campania/antica-pizza-fritta-da-zia-esterina-sorbillo/re-NjUyIH2w",
+      "caption": "매장 입구",
+      "publisher": "Mindtrip",
+      "rights": "unverified"
+    },
+    "dimatteo": {
+      "imageUrl": "https://cdn.myportfolio.com/22fef68b-78d5-4c1d-8aa4-cceec2bb7cd1/9d70ab47-0568-4429-b42e-17f914c62bea_car_202x158.jpg?h=edbff2c422c5f3d0d45c391941edb046",
+      "source": "https://bellasorellanapoli.com/pizzeria-di-matteo",
+      "caption": "94번지 매장 외관",
+      "publisher": "Bella Sorella Suite",
+      "rights": "unverified"
+    },
+    "hortus": {
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/45/ec/24/chalet-porta-marina-sas.jpg?h=500&s=1&w=800",
+      "source": "https://www.tripadvisor.it/Restaurant_Review-g187786-d1977568-Reviews-or15-Hortus_Porta_Marina-Pompeii_Province_of_Naples_Campania.html",
+      "caption": "정원 좌석",
+      "publisher": "Tripadvisor",
+      "rights": "unverified"
+    },
+    "tiberius": {
+      "imageUrl": "https://cdn.thefork.com/tf-lab/image/upload/w_500%2Ch_500%2Cc_fill%2Cq_auto%2Cf_auto%2Cg_auto%3Asubject/restaurant/db02e93b-62ec-416c-b76e-d4df2c7c4d7e/ac09fdfe-b434-4075-b7f5-b8269421947f.jpg",
+      "source": "https://www.thefork.com/restaurant/tiberius-r332561",
+      "caption": "야외 테이블",
+      "publisher": "TheFork",
+      "rights": "unverified"
+    },
+    "cantina": {
+      "imageUrl": "https://www.obonparis.com/uploads/ROME%20ITINERARY/CANTINA%20E%20CUCINA-17.jpg",
+      "source": "https://www.obonparis.com/en/magazine/rome-2days-itinerary",
+      "caption": "식당 내부",
+      "publisher": "O’Bon Paris",
+      "rights": "unverified"
+    },
+    "mimi": {
+      "imageUrl": "https://cdn.travelpal.ai/prod/places/AwYtqo-_gfd8VMZuFJ-k7Owha2p/photos/google/webp/9501e2834a47dec21df068b9.webp",
+      "source": "https://travelpal.ai/destinations/europe/italy/lazio/roma/mimi-coco-via-del-governo-vecchio-72",
+      "caption": "72번지 매장 외관",
+      "publisher": "TravelPal",
+      "rights": "unverified"
+    },
+    "virginiae": {
+      "imageUrl": "https://www.ristorantevirginiae.it/wp-content/uploads/2023/01/sala-ristorante-roma-Virginiae.jpg",
+      "source": "https://www.ristorantevirginiae.it/it/il-ristorante/",
+      "caption": "식당 내부",
+      "publisher": "Virginiae 공식 홈페이지",
+      "rights": "unverified"
+    },
+    "fiumi": {
+      "imageUrl": "https://help-tourists-in-rome.com/wp-content/uploads/2019/08/ROM_Piazza-Navona_Restaurans_l.jpg",
+      "source": "https://help-tourists-in-rome.com/en/rome-sights/piazza-navona-rome-facts-tips-about-fountain-church-restaurants/",
+      "caption": "나보나 광장 야외 좌석",
+      "publisher": "HelpTourists",
+      "rights": "unverified"
+    },
+    "marcello": {
+      "imageUrl": "https://cdn.localoria.com/57066-llphoto-1.jpg",
+      "source": "https://ristorante-da-marcello.localoria.com/",
+      "caption": "야외 좌석",
+      "publisher": "Localoria",
+      "rights": "unverified"
+    },
+    "marcantonio": {
+      "imageUrl": "https://cdn.localoria.com/56993-llphoto-1.jpg",
+      "source": "https://ristorante-pizzeria-marcantonio.localoria.com/",
+      "caption": "식당 내부",
+      "publisher": "Localoria",
+      "rights": "unverified"
+    },
+    "satiricus": {
+      "imageUrl": "https://www.booknbook.it/storage/public/restaurants/7664-satiricus/profile/gallery/351337433_104087442711266_5978215466834503023_n.jpg",
+      "source": "https://www.booknbook.it/en/restaurant/satiricus/profile",
+      "caption": "식당 내부",
+      "publisher": "Booknbook",
+      "rights": "unverified"
+    },
+    "etrusca": {
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/25/e1/d2/caption.jpg?h=1200&s=1&w=1200",
+      "source": "https://www.tripadvisor.com/Restaurant_Review-g194843-d1076174-Reviews-Tipica_Trattoria_Etrusca-Orvieto_Province_of_Terni_Umbria.html",
+      "caption": "식당 입구",
+      "publisher": "Tripadvisor",
+      "rights": "unverified"
+    },
+    "croce": {
+      "imageUrl": "https://www.forgroups.it/images/ristorante-gruppi-gallery/antica-osteria-croce-1730.webp",
+      "source": "https://www.forgroups.it/r/ristoranti-per-gruppi-roma/antica-osteria-croce-roma.php",
+      "caption": "야외 좌석",
+      "publisher": "ForGroups",
+      "rights": "unverified"
+    },
+    "belsiana": {
+      "imageUrl": "https://cdn.thefork.com/tf-lab/image/upload/w_1080%2Cc_fill%2Cq_auto%2Cf_auto/customer/8da18f7d-dfe2-464a-aa67-c34a8d217c44/fb47be36-bf6c-4587-a12a-d08e34fdfb59.jpg",
+      "source": "https://www.thefork.com/restaurant/cantina-belsiana-r76769",
+      "caption": "매장 외관",
+      "publisher": "TheFork",
+      "rights": "unverified"
+    },
+    "guerra": {
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/52c0b141e4b0b87925bacd01/a26303d5-cbaf-42ac-a6ce-25381984f3de/Roteiro%2BRoma%2Bo%2Bque%2Bfazer",
+      "source": "https://www.eduardo-monica.com/new-blog/roteiro-roma-4-dias-passo-a-passo",
+      "caption": "파스타 가게 입구",
+      "publisher": "Eduardo & Mônica",
+      "rights": "unverified"
+    },
+    "tonnarello": {
+      "imageUrl": "https://michmichenvadrouille.com/wp-content/uploads/2022/04/trastavere_restaurant_rome_weekend.jpg",
+      "source": "https://michmichenvadrouille.com/weekend-4jours-rome-itineraire/",
+      "caption": "매장 외관",
+      "publisher": "MichMich en vadrouille",
+      "rights": "unverified"
+    },
+    "nannarella": {
+      "imageUrl": "https://tcdn.mindtrip.ai/images/389540/svq44l.png",
+      "source": "https://mindtrip.ai/restaurant/rome-lazio/nannarella/re-IqAgqZWD",
+      "caption": "야외 좌석",
+      "publisher": "Mindtrip",
+      "rights": "unverified"
+    },
+    "trapizzino": {
+      "imageUrl": "https://www.trapizzino.it/cms/wp-content/uploads/2018/08/trapizzino-roma-trastevere10.jpg",
+      "source": "https://www.trapizzino.it/en/trapizzino/trapizzino-roma-trastevere/",
+      "caption": "트라스테베레점 트라피치노",
+      "publisher": "Trapizzino 공식 홈페이지",
+      "rights": "unverified"
+    },
+    "piazzetta": {
+      "imageUrl": "https://fnb.com-photos.com/49542/la-nuova-piazzetta-AF1QipOJclzqQdVRW5_voxxXs8wk-4CiehbH5TeXsjM.jpg",
+      "source": "https://la-nuova-piazzetta.weeblyte.com/",
+      "caption": "매장 입구",
+      "publisher": "Weeblyte",
+      "rights": "unverified"
+    },
+    "ristoro": {
+      "imageUrl": "https://www.ristorantecolosseo.it/wp/wp-content/uploads/2017/09/home1-centered.jpg",
+      "source": "https://www.ristorantecolosseo.it/",
+      "caption": "식당 내부",
+      "publisher": "Ristoro della Salute 공식 홈페이지",
+      "rights": "unverified"
+    },
+    "suburra": {
+      "imageUrl": "https://suburra1930.it/wp-content/uploads/2019/01/suburra-locale-1200x800-2.jpg",
+      "source": "https://www.suburra1930.it/",
+      "caption": "식당 내부",
+      "publisher": "Suburra 1930 공식 홈페이지",
+      "rights": "unverified"
+    }
   }
 }

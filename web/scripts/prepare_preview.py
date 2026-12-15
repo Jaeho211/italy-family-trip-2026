@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Prepare React data directly from the authoritative Markdown and GeoJSON.
 
-Photos are copied locally from verified, freely licensed Wikimedia Commons files
-(CC0, CC BY or CC BY-SA; see web/PHOTO_CREDITS.md).
-The runtime never hotlinks external photographs.
+Tourist photos use freely licensed Wikimedia Commons files. Restaurant photos
+also include curated public-source photos with unverified reuse rights, by the
+owner's explicit request (see web/PHOTO_CREDITS.md). No runtime hotlinks.
 """
 import argparse
 import hashlib
+import io
 import json
+from concurrent.futures import ThreadPoolExecutor
 import markdown
 import re
 import shutil
@@ -222,7 +224,17 @@ def validate_meal_photos(data):
     galleries = MEAL_PHOTO_REGISTRY.get('galleries', {})
     if not set(galleries) <= ids or any(not url.startswith('https://') for url in galleries.values()):
         raise SystemExit('Invalid restaurant gallery reference')
-    print(f'Validated {len(assignments)} actual restaurant photo mappings and {len(galleries)} gallery links')
+    public_photos = MEAL_PHOTO_REGISTRY.get('publicPhotos', {})
+    if not set(public_photos) <= ids or set(public_photos) & set(assignments):
+        raise SystemExit('Invalid public restaurant photo IDs')
+    for rid, photo in public_photos.items():
+        if not all(photo.get(k) for k in ('imageUrl', 'source', 'caption', 'publisher')) or photo.get('rights') != 'unverified':
+            raise SystemExit(f'Incomplete public restaurant photo: {rid}')
+        if not all(urllib.parse.urlsplit(photo[k]).scheme == 'https' and urllib.parse.urlsplit(photo[k]).hostname for k in ('imageUrl', 'source')):
+            raise SystemExit(f'Invalid public photo URL: {rid}')
+    if len({p['imageUrl'] for p in public_photos.values()}) != len(public_photos):
+        raise SystemExit('Public image assigned to multiple restaurants')
+    print(f'Validated {len(assignments)} Commons restaurant photos, {len(public_photos)} public photo sources and {len(galleries)} gallery links')
 
 
 def render_reservation_markdown(value):
@@ -280,6 +292,41 @@ def normalize_photo(full: Path, small: Path):
         if not small.is_file() or small.stat().st_mtime < full.stat().st_mtime:
             im.thumbnail((SMALL_BOX, SMALL_BOX), Image.LANCZOS)
             im.save(small, "JPEG", quality=76, optimize=True, progressive=True)
+
+
+def prepare_public_meal_photos(out: Path):
+    """Download only explicitly curated URLs; optional assets cannot block the trip site."""
+    sources = MEAL_PHOTO_REGISTRY.get('publicPhotos', {})
+    def prepare(item):
+        rid, photo = item
+        target = out / 'sm' / ('meal-public-' + rid + '.jpg')
+        try:
+            if target.is_file() and target.stat().st_size > 1000:
+                with Image.open(target) as image:
+                    image.verify()
+                return rid, True
+            request = urllib.request.Request(photo['imageUrl'], headers={'User-Agent': USER_AGENT, 'Accept': 'image/*'})
+            with urllib.request.urlopen(request, timeout=15) as response:
+                if not response.geturl().startswith('https://'):
+                    raise ValueError('Unexpected non-HTTPS redirect')
+                payload = response.read(10_000_001)
+            if len(payload) > 10_000_000:
+                raise ValueError('Photo too large')
+            with Image.open(io.BytesIO(payload)) as image:
+                if image.width < 160 or image.height < 120:
+                    raise ValueError('Photo too small')
+                image = image.convert('RGB')
+                image.thumbnail((SMALL_BOX, SMALL_BOX), Image.Resampling.LANCZOS)
+                temp = target.with_suffix('.tmp')
+                image.save(temp, 'JPEG', quality=82, optimize=True, progressive=True)
+                temp.replace(target)
+            return rid, True
+        except Exception as exc:
+            print(f'Optional restaurant photo unavailable: {rid}: {exc}', flush=True)
+            return rid, False
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(prepare, sources.items()))
+    print(f'Public restaurant photos available: {sum(ok for _, ok in results)}/{len(results)}')
 
 
 def main():
@@ -346,6 +393,7 @@ def main():
                 raise SystemExit(f"Photo preparation failed for {key}: {error}")
             normalize_photo(dst, out / "sm" / (key + ".jpg"))
             time.sleep(3)  # Avoid rapid-fire independent download requests on fresh builds.
+        prepare_public_meal_photos(out)
 
 
 if __name__ == "__main__":

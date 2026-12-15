@@ -62,3 +62,7 @@
 - guerra: https://www.tripadvisor.com/Restaurant_Review-g187791-d4014442-Reviews-Pastificio_Guerra-Rome_Lazio.html
 
 나머지 후보는 기존 Google Maps의 해당 지점 사진 확인 링크를 사용한다. 모든 식당의 자체 게시 가능한 사진을 확보한 것은 아니다. 사진을 확보하지 못한 경우 일반 음식·풍경으로 대체하지 않는다.
+
+## 2026-12-15 · 공개 식당 사진 추가
+
+기존 Commons 2곳과 별도로 공개 웹에서 확인한 식당 사진 26곳의 원본 페이지·이미지 URL을 `web/src/meal-photos.json`에 등록했다. 재게시 권리는 미확인이고 이미지 제공 사이트가 실제 촬영 저작권자라는 의미도 아니다. Suisse Garden 및 La Taverna dell’Etrusco는 직접 사진을 확실히 연결하지 못해 원본 식당 안내 페이지를 유지한다. 배포 시 다운로드 성공 여부에 따라 표시되며 불가할 경우 원본 링크만 제공한다. 일정·식당 추천 데이터·가격은 변경하지 않는다.
