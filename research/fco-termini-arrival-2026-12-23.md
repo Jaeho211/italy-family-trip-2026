@@ -74,3 +74,10 @@
 - [Trenitalia Leonardo Express 안내](https://www.trenitalia.com/it/regionale/collegamenti-regionale/leonardo-express.html)
 - [Trenitalia Leonardo Express 상세 시간표 PDF](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf)
 - [Aeroporti di Roma 철도 안내](https://m.adr.it/en/web/aeroporti-di-roma-en/pax-fco-train)
+
+## 2026-12-15 · 막차와 숙소 프런트 확인
+
+- 겨울 시간표상 공항발 막차는 23:23이다. 상세 근거는 [`leonardo-express-2026-12-23.md`](leonardo-express-2026-12-23.md).
+- [The RomeHello 공식 서비스 안내](https://theromehello.com/services): 프런트 24시간(“Available 24/7”), 체크아웃 후 무료 짐 보관(“Free luggage storage … even on your last day after check-out”). 공식 FAQ 페이지에는 체크인 시각 답변이 표시되지 않았다. 개별 예약 조건이 아닌 공개 안내다.
+- 테르미니역 대안: Kipoint 수하물 보관소가 역 갤러리(Via Giolitti 34)에 있고 연중 운영한다고 안내한다. 운영시간·요금은 공식 페이지에 없다([Turismo Roma](https://www.turismoroma.it/it/accoglienza/kipoint-deposito-bagagli-stazione-termini)).
+- **확인일:** 2026-12-15

@@ -81,7 +81,7 @@
 10:00 체크아웃 → 나보나 인근 외부 짐보관 → [Roman Forum](https://www.google.com/maps/search/?api=1&query=Roman+Forum+Rome){ target="_blank" rel="noopener" } → Palatine Hill → 점심 → [Colosseum](https://www.google.com/maps/search/?api=1&query=Colosseum+Rome){ target="_blank" rel="noopener" } → 나보나 짐 수령 → FCO 직행
 
 - 아침은 숙소에서 여유 있게 보내고 공개 체크아웃 시각인 10:00에 맞춰 퇴실합니다.
-- 체크아웃 후 숙소 짐 보관은 전제로 하지 않고 Piazza Navona 인근 외부 짐보관소를 기본안으로 사용합니다.
+- 체크아웃 후 숙소 짐 보관은 전제로 하지 않고 Piazza Navona 인근 외부 짐보관소를 기본안으로 사용합니다. Stasher·Bounce 같은 앱에 캄포 데 피오리·나보나 근처 보관소가 여러 곳 있으며, 1/2 영업시간은 예약 화면에서 확인하고 예약합니다(2026-12-15 조사).
 - 기본 24h 통합권의 **14:15 콜로세움 입장**을 가족 4인 모두 확보했습니다(2026-12-04).
 - 10:45~12:30 포로·팔라티노, 12:30~13:30 점심, 13:45 입구 도착, 14:15~15:30 콜로세움 관람을 목표로 합니다.
 - 16:30 전후 나보나로 돌아와 짐을 수령하고 **17:00~17:30경 Roma Capitale 공식 택시로 FCO에 직행**합니다. Termini·Leonardo Express는 귀국일 기본 동선에서 제외합니다.

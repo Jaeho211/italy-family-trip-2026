@@ -14,3 +14,10 @@
 ## 남은 확인
 
 - 연말 특별 운행과 파업 공지는 출발 전에 EAV 공지에서 다시 확인한다.
+
+## 2026-12-15 · 연말 공지 확인
+
+- [EAV 철도 공지 목록](https://www.eavsrl.it/infomobilita-ferrovia/) 첫 페이지(최신순, 12/12까지)에 성탄·연말·12/27 특별 운행이나 나폴리–소렌토선 공사 공지는 없다.
+- 유일한 관련 공지는 [Linee Vesuviane 4시간 파업](https://www.eavsrl.it/linee-vesuviane-avviso-di-sciopero-di-4-ore-del-16-dicembre-2026/) 2026-12-16 19:45~23:45(기관사)로 여행 전이다.
+- 지역 대중교통 파업 금지 기간은 2026-12-17~2027-01-07(보도 기준, [`leonardo-express-2026-12-23.md`](leonardo-express-2026-12-23.md) 참고).
+- **확인일:** 2026-12-15 · **재확인:** 12/26 EAV 공지

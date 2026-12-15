@@ -53,3 +53,7 @@
 | ACC-005 | 로마 확정 숙소명·주소 | iFlat Luxury Navona Apartment | iFlat Reservation | 운영사 공개 리스팅 | Airbnb와 동일한 등록번호·공개 주소 확인 | 2026-08-31 | 숙소 변경 시 | [원문](https://iflat.kross.travel/iflat-luxury-navona-apartment) |
 | ROM-TAXI-001 | 로마 면허 택시 호출 | Taxi a Roma | Turismo Roma (Roma Capitale) | 공식 관광 안내 | 060609·공식 호출 앱 확인 | 2026-11-25 | 2026-12-20 | [원문](https://turismoroma.it/it/pagina/taxi) |
 | ROM-XMAS-001 | 나보나 광장 크리스마스 마켓 | Mercatini e Villaggi di Natale a Roma 2025-26 | Turismo Roma (Roma Capitale) | 공식 행사 안내 | 2025~26 사례 · 2026 일정 미발표 | 2026-11-25 | 2026-12-01 | [원문](https://turismoroma.it/it/eventi/mercatini-e-villaggi-di-natale-roma-2025-26) |
+| TRN-003 | Leonardo Express 겨울 시간표 | Orari Leonardo Express 2026–2027 | Trenitalia | 공식 시간표 PDF | 12/13~6/12 유효 · 공항발 막차 23:23 | 2026-12-15 | 출발 전날 | [원문](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf) |
+| EAV-003 | EAV 철도 공지 | Infomobilità Ferrovia | EAV | 공식 공지 목록 | 연말 특별 운행 공지 없음 · 12/16 파업만 | 2026-12-15 | 2026-12-26 | [원문](https://www.eavsrl.it/infomobilita-ferrovia/) |
+| ACC-006 | 테르미니 숙소 서비스 | Services | The RomeHello | 공식 안내 | 24시간 프런트·체크아웃 후 무료 짐 보관 | 2026-12-15 | 숙소 변경 시 | [원문](https://theromehello.com/services) |
+| ROM-MOB-001 | 로마 연말 교통계획 | Festività 2026 - il piano della mobilità | Turismo Roma (Roma Capitale) | 공식 교통 안내 | 12/31 지하철 02:30까지 · 버스 대부분 21:00 종료 | 2026-12-15 | 2026-12-30 | [원문](https://turismoroma.it/it/node/180612) |

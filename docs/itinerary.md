@@ -12,15 +12,15 @@
   <h3>12월 23일 수요일 · FCO 도착 후 테르미니 이동</h3>
   <p class="day-card__meta">1일차 · 테르미니 1/1박</p>
   <p class="route">로마 FCO 공항 → Leonardo Express → Roma Termini → The RomeHello</p>
-  <span class="status confirmed">항공·숙소 확정</span><span class="status recheck">늦은 체크인 재확인</span>
+  <span class="status confirmed">항공·숙소 확정</span><span class="status verified">24시간 프런트·막차 23:23 확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>출발 전 · 숙소 늦은 체크인 방법과 Leonardo Express 막차를 확인해요.</li>
+    <li>오늘 · 공항발 Leonardo Express 막차는 23:23이에요. 숙소 프런트는 24시간 열려 있어요.</li>
   </ul>
   <ul>
     <li data-place-ids="3">인천 14:05 출발 → 로마 FCO 19:35 도착</li>
     <li data-place-ids="4">입국·수하물 수령 후 Leonardo Express로 Roma Termini 이동</li>
     <li data-place-ids="5">The RomeHello(더 로마헬로)에 체크인하고 수면과 회복을 우선</li>
-    <li>2026년 12월 13일 이후 겨울 시간표가 발표되면 12월 23일 막차 재확인</li>
+    <li>겨울 시간표(12/13~)상 공항발은 15분 간격, 막차 23:23 → 테르미니 23:55 (2026-12-15 확인)</li>
   </ul>
   <details class="day-details arrival-guide" open>
     <summary>Leonardo Express · 공항에서 숙소까지</summary>
@@ -79,7 +79,7 @@
           <div><dt>21:45~22:15</dt><dd>숙소 도착</dd></div>
         </dl>
         <p class="arrival-caption">착륙 이후 시각은 혼잡·연착에 따라 달라지는 예상 범위예요.</p>
-        <div class="arrival-fallback"><strong>막차를 놓치면?</strong><p>일반 서비스 안내상 막차는 23:27. 12/23 당일 정확한 시간표는 출발 전 확인해요. 놓쳤다면 터미널 공식 택시 승강장에서 숙소로 직행하고 호객 차량은 피하세요.</p></div>
+        <div class="arrival-fallback"><strong>막차를 놓치면?</strong><p>겨울 시간표상 공항발 막차는 23:23이에요(일반 안내의 23:27보다 시간표 기준). 놓쳤다면 터미널 공식 택시 승강장에서 숙소로 직행하고 호객 차량은 피하세요.</p></div>
       </div>
       <div class="arrival-sources">
         <strong>공식 안내 · 2026-12-14 확인</strong>
@@ -98,13 +98,12 @@
   <span class="status confirmed">열차·나폴리 숙소 예약 완료</span><span class="status tentative">오전·저녁 자유 산책</span><span class="status recheck">이브 영업·교통 재확인</span>
   <p class="route">테르미니 숙소 주변 오전 산책(선택) → Roma Termini → Napoli Centrale → 키아이아 숙소 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I·Piazza Municipio(선택) → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · The RomeHello 체크아웃 후 짐 보관을 확인해요.</li>
     <li>오늘 · 내일 아말피에서 먹을 점심·간식·물과 숙소 저녁거리를 미리 사 둬요.</li>
   </ul>
   <ul>
     <li data-place-ids="8,9" data-priority="optional">아침에 일찍 일어나면 · 짧은 산책 20~40분: 숙소 → 레푸블리카 광장 → 산타 마리아 델리 안젤리 성당(08:00 개방) → 숙소. 광장만 보고 돌아와도 좋아요.</li>
     <li data-place-ids="11" data-priority="optional">시간이 충분하면 · 긴 산책 총 60~90분: 레푸블리카 광장·성당에 이어 산타 마리아 마조레 대성당 관람 후 숙소 복귀. 크리스마스이브에 어울리는 성탄 구유 유물과 모자이크를 볼 수 있어요.</li>
-    <li data-meal-id="1224-lunch" data-place-ids="5">11:00 The RomeHello 체크아웃 → 가능하면 짐 보관 후 테르미니 근처에서 점심</li>
+    <li data-meal-id="1224-lunch" data-place-ids="5">11:00 The RomeHello 체크아웃 → 숙소 무료 짐 보관 후 테르미니 근처에서 점심</li>
     <li>13:10 전후 짐 수령 → 13:30까지 Roma Termini 도착</li>
     <li>14:00 Frecciarossa 9527 출발 → <strong>15:13 Napoli Centrale 도착</strong> · 예약 완료</li>
     <li data-place-ids="6">15:15 이후 캐리어를 싣는 큰 택시로 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 이동 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
@@ -137,7 +136,7 @@
       <li>식당 예약은 하지 않아도 되며 외식·포장·숙소 식사 중 선택 · 내일 간식·물은 로마에서 미리 구매하면 편리</li>
       <li>저녁 산책 코스 후보 · 기본: 숙소 ↔ 플레비시토 광장 왕복 약 3.3km / 해안: 델로보 성 야경 순환 약 4.4km(체력 여유 시) / 짧게: Piazza dei Martiri 왕복 약 1.6km · 거리는 OpenStreetMap 기반 표시용 추정이며 소요시간은 아이 걸음 기준 추정</li>
       <li>2024·2025년 이브에 나폴리시가 키아이아·보메로·구시가지 등의 병·캔 음료 판매 금지와 인파 통제 조례를 시행했다는 보도가 있음 · 공식 원문 미확인 · 2026년 조례는 12월 중순 재확인</li>
-      <li>The RomeHello의 체크아웃 후 짐 보관 가능 여부를 사전에 재확인</li>
+      <li>The RomeHello 공식 안내상 체크아웃 후 무료 짐 보관 · 프런트 24시간 (2026-12-15 확인)</li>
     </ul>
     <p><a href="https://www.ansa.it/campania/notizie/2026/12/06/napoli-si-illumina-per-natale-acceso-lalbero-in-piazza-municipio_cf4daf2d-6b6e-495e-8858-8a6bf3f4943c.html" target="_blank" rel="noopener">12/6 나폴리 트리 점등 보도</a> · <a href="https://www.turismocampano.it/eventi/mercatini-di-natale-a-chiaia-napoli-2026" target="_blank" rel="noopener">키아이아 크리스마스 마켓 안내</a></p>
   </details>
@@ -337,7 +336,7 @@
   <span class="status confirmed">23:30 나보나 광장 새해맞이 계획</span><span class="status recheck">공식 카운트다운 미확인</span>
   <p class="route">Navona 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소 → Piazza Navona → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 나보나 광장 주변 새해 전야 행사·안전 통제를 확인해요.</li>
+    <li>방문 전 · 12/29~30에 로마시 새해 조례(폭죽 금지 등)를 확인해요.</li>
   </ul>
   <ul>
     <li data-place-ids="50">10:30 전후 숙소 출발 → 트레비 분수</li>
@@ -349,6 +348,7 @@
     <li data-place-ids="7">20:30~23:30 숙소 휴식 · 가족끼리 한 해의 기억과 새해 소원 나누기</li>
     <li data-place-ids="40"><strong>23:30 나보나 광장으로 도보 이동 → 00:00 가족과 2027년 새해맞이</strong> · 공식 카운트다운 행사 미확인 · 혼잡하거나 폭죽이 위험하면 숙소에서 새해맞이</li>
     <li data-place-ids="7">00:15 전후 숙소 복귀 · 별도 송년 콘서트나 먼 장소 이동 없음</li>
+    <li>31일 버스·트램은 대부분 21:00 종료, 지하철은 02:30까지(로마시 연말 교통계획, 2026-12-15 확인) · 나보나는 도보라 영향 없음</li>
   </ul>
 </div>
 
@@ -374,7 +374,7 @@
   <p class="day-card__meta">11일차 · 기내</p>
   <span class="status tentative">잠정</span><span class="status verified">겨울 운영 확인</span><span class="status confirmed">14:15 예약 완료</span><span class="status recheck">짐보관·택시요금 재확인</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 나보나 인근 짐보관소를 확보해요.</li>
+    <li>방문 전 · 나보나 인근 짐보관소를 앱(Stasher·Bounce 등)으로 예약해요.</li>
     <li>오늘 · 콜로세움 가족 4인 입장권과 여권을 챙겨요.</li>
   </ul>
   <ul>
@@ -395,7 +395,7 @@
       <li>콜로세움 입장 시간대 예약은 의무이며 방문 30일 전 판매 시작</li>
       <li>2026년 12월 4일 예약 확인: 2027년 1월 2일 14:15 가족 4인 발권 완료</li>
       <li>어린이 무료표 발권 완료 · 전원 여권 지참</li>
-      <li>숙소의 체크아웃 후 짐 보관은 기본 전제로 두지 않고 Navona 인근 외부 보관소의 실제 영업시간을 출발 전에 확인</li>
+      <li>숙소의 체크아웃 후 짐 보관은 기본 전제로 두지 않고 Navona 인근 외부 보관소를 앱으로 예약 · 1/2 영업시간은 예약 화면에서 확인</li>
       <li>Roma Capitale 공식 공항 정액은 중간 경유·정차 없는 직접 이동 기준이며 현재 Fiumicino Airport ↔ Aurelian Walls €55</li>
     </ul>
     <p><a href="https://colosseo.it/en/opening-times-and-tickets/" target="_blank" rel="noopener">공식 운영·티켓 안내</a> · <a href="https://ticketing.colosseo.it/en" target="_blank" rel="noopener">공식 예매처</a> · <a href="https://www.comune.roma.it/web-resources/cms/documents/Taxi_Tariffario_ITA_ENG_SPA.pdf" target="_blank" rel="noopener">Roma Capitale 공식 택시 요금표</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/colosseum-2027-01-02.md" target="_blank" rel="noopener">상세 조사 보기</a></p>

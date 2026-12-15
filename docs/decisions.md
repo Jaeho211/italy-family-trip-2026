@@ -6,7 +6,7 @@
 
 ### 테르미니 1박 → 나폴리 4박 → 로마 5박
 
-<span class="status confirmed">결정</span><span class="status recheck">겨울 막차 재확인</span>
+<span class="status confirmed">결정</span><span class="status verified">겨울 막차 23:23 확인</span>
 
 2026년 7월 30일 재검토로 도착일 숙박을 FCO 공항 인근에서 Roma Termini 인근으로 변경했습니다. FCO 19:35 도착 후 Leonardo Express로 이동하고, 다음 날 테르미니에서 나폴리행 고속열차를 바로 이용합니다. 12월 23일 막차는 겨울 시간표 발표 후 재확인합니다.
 
@@ -1061,3 +1061,12 @@
 
 - 12/27 날짜별 대표 사진 누락을 수정한다. 폼페이 포룸과 베수비오산의 실제 사진(Commonists, CC BY-SA 4.0)을 상단 커버로 등록하고 기존 폼페이 장소 사진은 유지하여 같은 사진을 반복하지 않는다.
 - 11일 전체의 날짜별 대표 사진 등록을 테스트로 확인한다. 일정·장소·예약은 변경하지 않는다.
+
+### 2026-12-15 · 출발 전 최종 확인 반영
+
+- Leonardo Express 겨울 시간표(12/13~) 공항발 막차 23:23을 기준으로 한다. The RomeHello 공식 안내의 24시간 프런트와 체크아웃 후 무료 짐 보관으로 12/23 늦은 체크인·12/24 짐 보관 확인 항목을 닫는다.
+- 12/25 렌터카 08:00 개점은 지점 메일로 확정(12/13)했고, 조기 반납 문의는 하지 않는다(사용자 결정).
+- 12/27 EAV 연말 특별 운행 공지는 12/15 기준 없음. 12/31 로마시 새해 조례는 미발표로 12/29~30 재확인한다. 1/2 짐은 나보나 인근 앱 보관소를 예약한다.
+- 바티칸·폼페이 투어 최종 집합 안내는 마이리얼트립 앱 예약 상세에서 확인한다. 일정·예약은 변경하지 않는다.
+
+근거: `research/leonardo-express-2026-12-23.md`, `research/fco-termini-arrival-2026-12-23.md`, `research/eav-sunday-2026-12-27.md`, `research/rome-new-year-eve-2026-12-31.md`, `research/colosseum-2027-01-02.md`, `research/amalfi-christmas-2026-12-25.md`.
