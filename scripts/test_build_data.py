@@ -68,6 +68,8 @@ class BuildDataTest(unittest.TestCase):
         public = registry.get('publicPhotos', {})
         self.assertTrue(set(public) <= ids)
         self.assertFalse(set(public) & set(assignments))
+        self.assertEqual(set(public) | set(assignments), ids)
+        self.assertEqual(len(public) + len(assignments), 30)
         self.assertEqual(len({p['imageUrl'] for p in public.values()}), len(public))
         for photo in public.values():
             self.assertEqual(photo['rights'], 'unverified')

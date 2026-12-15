@@ -106,3 +106,10 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 | suburra | [Suburra 1930 공식 홈페이지](https://www.suburra1930.it/) | 식당 내부 |
 
 빌드 시 명시된 이미지 URL에서 로컬 썸네일을 생성합니다. 원본 이미지 URL은 `web/src/meal-photos.json`에 기록합니다. 외부 이미지에 대한 런타임 핫링크나 접근 제한 우회는 하지 않습니다.
+
+### 누락 식당 2곳 추가 (2026-12-15)
+
+- Suisse Garden Pompei: [공식 홈페이지](https://www.suissepompei.it/) · [베란다 실내 사진](https://www.suissepompei.it/wp-content/uploads/2022/09/Ristorante_Veranda_SUISSE_POMPEI-732x1024.jpg)
+- La Taverna dell’Etrusco: [Orvietoviva 식당 안내](https://www.orvietoviva.com/en/la-taverna-etrusco/) · [식당 내부 사진](https://www.orvietoviva.com/nuovosito/wp-content/uploads/2015/03/Taverna-dell-Etrusco-Orvieto.jpg)
+
+두 원본 이미지를 직접 열어 확인했다. 재게시 조건은 미확인이다. 이제 추천 식당 30곳 모두 사진 출처를 등록했으며, 빌드 시 실제 파일 생성 성공 여부와는 구분한다.

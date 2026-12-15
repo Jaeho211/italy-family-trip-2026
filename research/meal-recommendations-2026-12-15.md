@@ -66,3 +66,7 @@
 ## 2026-12-15 · 공개 식당 사진 추가
 
 기존 Commons 2곳과 별도로 공개 웹에서 확인한 식당 사진 26곳의 원본 페이지·이미지 URL을 `web/src/meal-photos.json`에 등록했다. 재게시 권리는 미확인이고 이미지 제공 사이트가 실제 촬영 저작권자라는 의미도 아니다. Suisse Garden 및 La Taverna dell’Etrusco는 직접 사진을 확실히 연결하지 못해 원본 식당 안내 페이지를 유지한다. 배포 시 다운로드 성공 여부에 따라 표시되며 불가할 경우 원본 링크만 제공한다. 일정·식당 추천 데이터·가격은 변경하지 않는다.
+
+## 2026-12-15 · 사진 출처 누락 2곳 보완
+
+Suisse Garden은 [공식 사이트](https://www.suissepompei.it/)의 베란다 사진(`Ristorante_Veranda_SUISSE_POMPEI-732x1024.jpg`), La Taverna dell’Etrusco는 [Orvietoviva 식당 페이지](https://www.orvietoviva.com/en/la-taverna-etrusco/)의 식당 내부 사진(`Taverna-dell-Etrusco-Orvieto.jpg`)을 원본 이미지까지 확인했다. 기존 28곳에 더해 30곳 모두 사진 출처 등록을 완료했다. 재게시 조건과 실제 배포 파일 생성 여부는 별도 사항이다.

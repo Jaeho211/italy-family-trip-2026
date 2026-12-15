@@ -214,6 +214,20 @@
       "caption": "식당 내부",
       "publisher": "Suburra 1930 공식 홈페이지",
       "rights": "unverified"
+    },
+    "suisse": {
+      "imageUrl": "https://www.suissepompei.it/wp-content/uploads/2022/09/Ristorante_Veranda_SUISSE_POMPEI-732x1024.jpg",
+      "source": "https://www.suissepompei.it/",
+      "caption": "베란다 실내 식사 공간",
+      "publisher": "Suisse Garden 공식 홈페이지",
+      "rights": "unverified"
+    },
+    "taverna": {
+      "imageUrl": "https://www.orvietoviva.com/nuovosito/wp-content/uploads/2015/03/Taverna-dell-Etrusco-Orvieto.jpg",
+      "source": "https://www.orvietoviva.com/en/la-taverna-etrusco/",
+      "caption": "식당 내부와 테이블",
+      "publisher": "Orvietoviva",
+      "rights": "unverified"
     }
   }
 }
