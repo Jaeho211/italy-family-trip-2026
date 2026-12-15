@@ -123,3 +123,11 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 | santa-maria-maggiore.jpg | [Santa Maria Maggiore Nave.jpg](https://commons.wikimedia.org/wiki/File:Santa_Maria_Maggiore_Nave.jpg) — NateBergin | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 기존 사진과 동일하게 축소·재압축·화면 크롭을 적용하며 CC BY-SA 사본은 원본과 같은 라이선스를 따릅니다.
+
+## 12/27 폼페이 날짜 대표 사진 (2026-12-15)
+
+| 로컬 파일 | 원본 / 저작자 | 라이선스 |
+|---|---|---|
+| pompeii-forum.jpg | [Forum (Pompeii) and the Vesuvio.jpg](https://commons.wikimedia.org/wiki/File:Forum_(Pompeii)_and_the_Vesuvio.jpg) — Commonists (2021-05-02) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+원본 페이지에서 저작자 및 라이선스를 확인했습니다(2026-12-15). 기존 관광지 사진과 동일하게 축소·재압축·화면 크롭을 적용하며 CC BY-SA 사본은 원본과 같은 라이선스를 따릅니다.

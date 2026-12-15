@@ -39,6 +39,7 @@ PHOTOS = {
     "positano": "Positano, Italy (Unsplash).jpg",
     "amalfi": "Amalfi Coast, Amalfi, Italy (Unsplash a2-FEzCN84Q).jpg",
     "pompeii": "Composition ruins Pompeii.jpg",
+    "pompeii-forum": "Forum (Pompeii) and the Vesuvio.jpg",
     "ravello": "Villa Rufolo - 01.jpg",
     "termini": "Roma Termini - Platform 01.jpg",
     "gregorio": "Via San Gregorio Armeno.jpg",

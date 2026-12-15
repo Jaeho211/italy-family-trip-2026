@@ -122,6 +122,19 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
         self.assertIn('택시', days['2026-12-28']['steps'][0]['text'])
 
+    def test_pompeii_day_cover(self):
+        data = build_data(ROOT)
+        day = next(d for d in data["days"] if d["date"] == "2026-12-27")
+        covers = json.loads((ROOT / 'web/src/day-photos.json').read_text(encoding='utf-8'))
+        places = json.loads((ROOT / 'web/src/place-photos.json').read_text(encoding='utf-8'))
+        self.assertEqual(set(covers), {d['date'] for d in data['days']})
+        cover = covers[day['date']]
+        self.assertEqual(cover['placeId'], 110)
+        self.assertEqual(cover['file'], 'pompeii-forum')
+        self.assertTrue(any(110 in step['places'] for step in day['steps']))
+        self.assertEqual(places['110']['file'], 'pompeii')
+        self.assertNotEqual(cover['file'], places['110']['file'])
+
     def test_arrival_day_map(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-23")
