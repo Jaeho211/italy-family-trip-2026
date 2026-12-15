@@ -32,7 +32,7 @@ PHOTOS = {
     # Distinct date covers: never repeat a same-day stop photograph.
     "leonardo-express": "Leonardo Express trains at Fiumicino Station.jpg",
     "plebiscito-cover": "Piazza del Plebiscito (Naples).jpg",
-    "gregorio-cover": "La via dei pastori - particolare di un banco- Napoli.jpg",
+    "gregorio-street-cover": "Napoli, Via San Gregorio Armeno.jpg",
     "pantheon-cover": "Pantheon, Rome, from the front.jpg",
     "gianicolo-cover": "Panorama di Roma.jpg",
     "colosseum-cover": "Colosseum of Rome, Italy.jpg",

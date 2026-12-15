@@ -138,7 +138,7 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 |---|---|---|
 | leonardo-express.jpg | [Leonardo Express trains at Fiumicino Station.jpg](https://commons.wikimedia.org/wiki/File:Leonardo_Express_trains_at_Fiumicino_Station.jpg) — Spaghettifier | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | plebiscito-cover.jpg | [Piazza del Plebiscito (Naples).jpg](https://commons.wikimedia.org/wiki/File:Piazza_del_Plebiscito_(Naples).jpg) — Yair Haklai | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| gregorio-cover.jpg | [La via dei pastori - particolare di un banco- Napoli.jpg](https://commons.wikimedia.org/wiki/File:La_via_dei_pastori_-_particolare_di_un_banco-_Napoli.jpg) — Raffaella from Napoli | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| gregorio-street-cover.jpg | [Napoli, Via San Gregorio Armeno.jpg](https://commons.wikimedia.org/wiki/File:Napoli,_Via_San_Gregorio_Armeno.jpg) — Palickap | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | pantheon-cover.jpg | [Pantheon, Rome, from the front.jpg](https://commons.wikimedia.org/wiki/File:Pantheon%2C_Rome%2C_from_the_front.jpg) — Think321 | CC0 1.0 |
 | gianicolo-cover.jpg | [Panorama di Roma.jpg](https://commons.wikimedia.org/wiki/File:Panorama_di_Roma.jpg) — Dv2024 | CC0 1.0 |
 | colosseum-cover.jpg | [Colosseum of Rome, Italy.jpg](https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome%2C_Italy.jpg) — Wilfredor | CC0 1.0 |
