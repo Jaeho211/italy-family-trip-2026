@@ -208,10 +208,10 @@ def validate_meal_photos(data):
     catalog = MEAL_PHOTO_REGISTRY['photos']
     assignments = MEAL_PHOTO_REGISTRY['restaurants']
     ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
-    if set(assignments) != ids or set(assignments.values()) != set(catalog):
+    if not set(assignments) <= ids or set(assignments.values()) != set(catalog):
         raise SystemExit('Meal photo coverage mismatch')
     for key, photo in catalog.items():
-        if PHOTOS.get(key) != photo['filename'] or photo['kind'] not in {'restaurant', 'menu', 'area'}:
+        if PHOTOS.get(key) != photo['filename'] or photo['kind'] != 'restaurant':
             raise SystemExit(f'Invalid meal photo: {key}')
         if not all(photo.get(field) for field in ('author', 'license', 'licenseUrl', 'source', 'caption')):
             raise SystemExit(f'Missing meal photo credits: {key}')
@@ -219,7 +219,10 @@ def validate_meal_photos(data):
             raise SystemExit(f'Invalid meal photo source: {key}')
         if photo['kind'] == 'restaurant' and list(assignments.values()).count(key) != 1:
             raise SystemExit(f'Restaurant-specific photo shared across candidates: {key}')
-    print(f'Validated {len(assignments)} restaurant photo mappings')
+    galleries = MEAL_PHOTO_REGISTRY.get('galleries', {})
+    if not set(galleries) <= ids or any(not url.startswith('https://') for url in galleries.values()):
+        raise SystemExit('Invalid restaurant gallery reference')
+    print(f'Validated {len(assignments)} actual restaurant photo mappings and {len(galleries)} gallery links')
 
 
 def render_reservation_markdown(value):

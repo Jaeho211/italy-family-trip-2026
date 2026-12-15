@@ -5,13 +5,14 @@ import photoRegistry from './meal-photos.json';
 type MealPhoto = { filename: string; author: string; license: string; licenseUrl: string; source: string; caption: string; kind: string };
 const mealPhotos = photoRegistry.photos as Record<string, MealPhoto>;
 const restaurantPhotos = photoRegistry.restaurants as Record<string, string>;
+const restaurantGalleries = photoRegistry.galleries as Record<string, string>;
 
 function RestaurantPhoto({ restaurant }: {restaurant: Candidate}) {
   const [failed, setFailed] = useState(false);
   const key = restaurantPhotos[restaurant.id];
   const photo = mealPhotos[key];
-  if (!photo || failed) return null;
-  const label = photo.kind === 'restaurant' ? '실제 식당 사진' : photo.kind === 'area' ? '주변 풍경' : '메뉴 참고 사진';
+  if (!photo || failed || photo.kind !== 'restaurant') return null;
+  const label = '실제 식당 사진';
   return <figure className="meal-photo">
     <a className="meal-photo-image" href={photo.source} target="_blank" rel="noopener noreferrer" aria-label={photo.caption + ' 원본 사진'}>
       <img src={import.meta.env.BASE_URL + 'photos/sm/' + key + '.jpg'} alt={label + ' · ' + photo.caption} loading="lazy" decoding="async" onError={() => setFailed(true)} />
@@ -77,12 +78,12 @@ export default function MealPage({ meal }: {meal: Meal}) {
         {r.price && <p className="meal-price">{r.price} <small>({meal.checked.slice(5)} 기준)</small></p>}
         <div className="meal-actions">
           <a href={r.source} target="_blank" rel="noopener noreferrer">{r.sourceType === 'official' ? '메뉴·공식 안내' : '식당 정보'} <Icon name="external" size={14} /></a>
-          <a href={mapSearch(r.name + ', ' + r.address)} target="_blank" rel="noopener noreferrer">식당 사진·리뷰 <Icon name="external" size={14} /></a>
+          <a href={restaurantGalleries[r.id] || mapSearch(r.name + ', ' + r.address)} target="_blank" rel="noopener noreferrer">식당 사진 <Icon name="external" size={14} /></a>
           <a className="meal-directions" href={directions(r)} target="_blank" rel="noopener noreferrer"><Icon name="pin" size={16} />길찾기</a>
         </div>
       </article>)}
     </div>
-    <p className="meal-footnote">조사일 {meal.checked} · 추천 후보이며 예약된 식당은 아니에요. 연말 영업과 메뉴는 방문 시 확인하세요. 메뉴 참고 사진은 해당 식당의 실제 제공 음식이 아닐 수 있어요. 주변 지도는 기존 전체 후보를 보여줘요.</p>
+    <p className="meal-footnote">조사일 {meal.checked} · 추천 후보이며 예약된 식당은 아니에요. 연말 영업과 메뉴는 방문 시 확인하세요. 주변 지도는 기존 전체 후보를 보여줘요.</p>
     <section className="meal-ai">
       <h2>ChatGPT에게 다른 식당 추천받기</h2>
       <p>일정과 식사 조건을 담은 문장을 복사해서 질문할 수 있어요.</p>

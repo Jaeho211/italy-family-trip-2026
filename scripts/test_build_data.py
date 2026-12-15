@@ -60,10 +60,13 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         registry = json.loads((ROOT / 'web/src/meal-photos.json').read_text(encoding='utf-8'))
         photos, assignments = registry['photos'], registry['restaurants']
-        self.assertEqual(set(assignments), {r['id'] for m in data['meals'] for r in m['candidates']})
+        ids = {r['id'] for m in data['meals'] for r in m['candidates']}
+        self.assertTrue(set(assignments) <= ids)
+        self.assertTrue(set(registry.get('galleries', {})) <= ids)
+        self.assertTrue(all(url.startswith('https://') for url in registry.get('galleries', {}).values()))
         self.assertEqual(set(assignments.values()), set(photos))
         for photo in photos.values():
-            self.assertIn(photo['kind'], ('restaurant', 'menu', 'area'))
+            self.assertEqual(photo['kind'], 'restaurant')
             self.assertTrue(photo['author'] and photo['license'] and photo['caption'])
             self.assertTrue(photo['source'].startswith('https://commons.wikimedia.org/wiki/File:'))
         for key, photo in photos.items():

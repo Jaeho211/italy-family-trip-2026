@@ -50,3 +50,15 @@
 ## 2026-12-15 · 사진 추가
 
 초기에는 사진을 사용하지 않았으나 사용자 요청에 따라 30개 카드에 Commons 사진을 배치한다. 실제 식당에서 찍은 사진 2종(소르빌로 본점 외관, 다 미켈레 본점 피자), 메뉴 참고 사진 9종, 기존 주변 풍경 2종을 사용한다. `web/src/meal-photos.json`에서 배치와 라이선스를 관리하고 `web/PHOTO_CREDITS.md`에 상세 출처를 기록한다. 메뉴 참고는 해당 식당의 실제 음식이 아님을 구분하며, Google Maps 사진·리뷰 링크로 개별 식당의 실제 사진을 확인할 수 있다. 사진은 로컬 다운로드 후 썸네일을 표시하며 외부 핫링크는 없다. 사진 데이터만 추가하며 기존 후보·가격·예약 계획은 그대로다.
+
+## 2026-12-15 · 실제 식당 사진만 사용하도록 정정
+
+이전 메뉴 참고·주변 풍경 정책을 폐기한다. 기존 소르빌로·다 미켈레 사진은 Commons 원문에서 식당 일치와 CC BY를 재확인했다. 아래 실제 식당 사진 페이지는 링크만 제공하며 사진 복제 권한으로 간주하지 않는다.
+
+- mercato: https://www.flickr.com/photos/97639524@N08/31912789901/
+- dimatteo: https://www.flickr.com/photos/miradas_compartidas/53487273636/
+- cantina: https://www.flickr.com/photos/70952817@N00/52939767194
+- tonnarello: https://www.turismoroma.it/en/hospitality/tonnarello
+- guerra: https://www.tripadvisor.com/Restaurant_Review-g187791-d4014442-Reviews-Pastificio_Guerra-Rome_Lazio.html
+
+나머지 후보는 기존 Google Maps의 해당 지점 사진 확인 링크를 사용한다. 모든 식당의 자체 게시 가능한 사진을 확보한 것은 아니다. 사진을 확보하지 못한 경우 일반 음식·풍경으로 대체하지 않는다.

@@ -65,18 +65,11 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 
 ## 식당 추천 화면 사진 (2026-12-15)
 
-| 로컬 파일 | 원본 파일 / 출처 | 라이선스 | 표시 유형 |
-|---|---|---|---|
-| meal-sorbillo.jpg | [Via dei Tribunali - Pizzeria Gino Sorbillo - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Via_dei_Tribunali_-_Pizzeria_Gino_Sorbillo_-_panoramio.jpg) — Mister No | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | 실제 식당 사진 |
-| meal-michele.jpg | [La vera pizza Napolitana (319020748).jpg](https://commons.wikimedia.org/wiki/File:La_vera_pizza_Napolitana_(319020748).jpg) — Leandro Neumann Ciuffo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | 실제 식당 사진 |
-| meal-margherita.jpg | [PizzaMargherita.jpg](https://commons.wikimedia.org/wiki/File:PizzaMargherita.jpg) — SIG SG 510 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 메뉴 참고 사진 |
-| meal-carbonara.jpg | [Carbonara romana made with short pasta.jpg](https://commons.wikimedia.org/wiki/File:Carbonara_romana_made_with_short_pasta.jpg) — LuKePicci | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 메뉴 참고 사진 |
-| meal-fritta.jpg | [Pizza fritta.jpg](https://commons.wikimedia.org/wiki/File:Pizza_fritta.jpg) — Luca Sartoni | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | 메뉴 참고 사진 |
-| meal-cuoppo.jpg | [Cuoppo 3.jpg](https://commons.wikimedia.org/wiki/File:Cuoppo_3.jpg) — Nicholas Gemini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 메뉴 참고 사진 |
-| meal-trapizzino.jpg | [Trapizzino - Pollo alla Cacciatora.jpg](https://commons.wikimedia.org/wiki/File:Trapizzino_-_Pollo_alla_Cacciatora.jpg) — Diego Zitelli | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | 메뉴 참고 사진 |
-| meal-amatriciana.jpg | [Bucatini allamatriciana.jpg](https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg) — Popo le Chien | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 메뉴 참고 사진 |
-| meal-cacio.jpg | [Cacio e pepe.jpg](https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg) — Popo le Chien | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 메뉴 참고 사진 |
-| meal-pinsa.jpg | [Pinsa Ortolana.jpg](https://commons.wikimedia.org/wiki/File:Pinsa_Ortolana.jpg) — Elmschrat | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 메뉴 참고 사진 |
-| meal-taglio.jpg | [Pizza à la coupe Romaine.jpg](https://commons.wikimedia.org/wiki/File:Pizza_%C3%A0_la_coupe_Romaine.jpg) — Nicoleon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 메뉴 참고 사진 |
+실제 해당 식당의 사진만 사용합니다. 일반 음식 사진과 주변 풍경은 식당 카드에서 제거했습니다. 사진은 축소·재압축 및 화면 크롭을 적용하며 원본·저작자·라이선스를 표시합니다.
 
-폼페이·오르비에토 주변 사진은 기존 `pompeii.jpg`, `orvieto-duomo.jpg`를 재사용합니다. 사진은 썸네일로 축소·재압축하고 브라우저에서 크롭하며 CC BY-SA 사본은 원본과 같은 라이선스를 따릅니다. 출처와 라이선스는 각 사진 아래에도 표시합니다. 실제 식당 사진은 과거 촬영 자료이며 메뉴 참고 사진은 특정 식당의 음식이나 양을 보장하지 않습니다.
+| 로컬 파일 | 원본 / 출처 | 라이선스 |
+|---|---|---|
+| meal-sorbillo.jpg | [Via dei Tribunali - Pizzeria Gino Sorbillo - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Via_dei_Tribunali_-_Pizzeria_Gino_Sorbillo_-_panoramio.jpg) — Mister No | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| meal-michele.jpg | [La vera pizza Napolitana (319020748).jpg](https://commons.wikimedia.org/wiki/File:La_vera_pizza_Napolitana_(319020748).jpg) — Leandro Neumann Ciuffo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+재사용 허가를 확인하지 못한 사진은 다운로드하거나 사이트에 삽입하지 않습니다. 해당 식당의 원본 사진 페이지 또는 Google Maps 링크로 연결합니다.
