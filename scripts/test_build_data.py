@@ -99,6 +99,19 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('open=', html)
         self.assertIn('arrival-guide', build_documents(ROOT)["itinerary"]["html"])
 
+    def test_rome_morning_walk(self):
+        data = build_data(ROOT)
+        day = next(d for d in data["days"] if d["date"] == "2026-12-24")
+        self.assertEqual(day["steps"][0]["places"], [8, 9])
+        self.assertEqual(day["steps"][1]["places"], [11])
+        self.assertTrue(all(s["priority"] == "optional" for s in day["steps"][:2]))
+        self.assertTrue({8, 9, 11} <= set(day["places"]))
+        self.assertEqual(day["steps"][2]["mealId"], "1224-lunch")
+        self.assertIn("11:00", day["steps"][2]["text"])
+        self.assertIn("14:00 Frecciarossa 9527", day["steps"][4]["text"])
+        self.assertIn("긴 코스 도보 길찾기", day["details"])
+        self.assertEqual({w["properties"]["id"] for w in data["walks"] if w["properties"]["date"] == day["date"]}, {"A", "A-gallery", "B", "C"})
+
     def test_arrival_day_map(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-23")

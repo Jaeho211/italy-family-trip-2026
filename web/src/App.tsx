@@ -349,7 +349,7 @@ function WalkCandidates({ day, data }: {day: TripDay; data: TripData}) {
   if (!walks.length) return null;
   return <section className="walks-card" aria-labelledby="walks-title">
     <div className="walks-card-head">
-      <h2 id="walks-title"><Icon name="walk" size={20} />산책 코스 후보</h2>
+      <h2 id="walks-title"><Icon name="walk" size={20} />{day.date === "2026-12-24" ? "나폴리 저녁 산책 코스 후보" : "산책 코스 후보"}</h2>
       <a href={'#/map/' + day.date}>지도에서 보기 <Icon name="arrow" size={15} /></a>
     </div>
     <ul className="walks-list">

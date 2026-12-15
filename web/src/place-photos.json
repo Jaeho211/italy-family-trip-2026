@@ -1,8 +1,23 @@
 {
+  "8": {
+    "file": "repubblica",
+    "alt": "레푸블리카 광장 나이아데스 분수",
+    "heading": "레푸블리카 광장"
+  },
+  "9": {
+    "file": "santa-maria-angeli",
+    "alt": "산타 마리아 델리 안젤리 성당의 내부",
+    "heading": "산타 마리아 델리 안젤리 성당"
+  },
   "10": {
     "file": "vatican-museums",
     "alt": "바티칸 박물관 키아라몬티 미술관의 조각 작품과 전시실",
     "heading": "바티칸 박물관"
+  },
+  "11": {
+    "file": "santa-maria-maggiore",
+    "alt": "산타 마리아 마조레 대성당의 황금빛 천장과 중앙 신랑",
+    "heading": "산타 마리아 마조레 대성당"
   },
   "20": {
     "file": "vatican",

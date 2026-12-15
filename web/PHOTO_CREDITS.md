@@ -113,3 +113,13 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 - La Taverna dell’Etrusco: [Orvietoviva 식당 안내](https://www.orvietoviva.com/en/la-taverna-etrusco/) · [식당 내부 사진](https://www.orvietoviva.com/nuovosito/wp-content/uploads/2015/03/Taverna-dell-Etrusco-Orvieto.jpg)
 
 두 원본 이미지를 직접 열어 확인했다. 재게시 조건은 미확인이다. 이제 추천 식당 30곳 모두 사진 출처를 등록했으며, 빌드 시 실제 파일 생성 성공 여부와는 구분한다.
+
+## 12/24 로마 오전 산책 사진 (2026-12-15)
+
+| 로컬 파일 | 원본 / 저작자 | 라이선스 |
+|---|---|---|
+| repubblica.jpg | [Fountain of the Naiads, Piazza della Repubblica, Rome.jpg](https://commons.wikimedia.org/wiki/File:Fountain_of_the_Naiads%2C_Piazza_della_Repubblica%2C_Rome.jpg) — Sunilbhar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| santa-maria-angeli.jpg | [Rom, die Kirche S. Maria degli Angeli e dei Martiri, Innenansicht.JPG](https://commons.wikimedia.org/wiki/File:Rom%2C_die_Kirche_S._Maria_degli_Angeli_e_dei_Martiri%2C_Innenansicht.JPG) — Dguendel | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| santa-maria-maggiore.jpg | [Santa Maria Maggiore Nave.jpg](https://commons.wikimedia.org/wiki/File:Santa_Maria_Maggiore_Nave.jpg) — NateBergin | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+기존 사진과 동일하게 축소·재압축·화면 크롭을 적용하며 CC BY-SA 사본은 원본과 같은 라이선스를 따릅니다.

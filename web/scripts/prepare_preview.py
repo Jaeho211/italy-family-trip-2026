@@ -80,6 +80,9 @@ PHOTOS = {
     "via-chiaia": "Neapol via chiaia przy numerze 56.jpg",
     "san-carlo": "Napoli - Teatro San CarloFacciata.jpg",
     "palazzo-reale": "Facciata del Palazzo Reale, Napoli.jpg",
+    "repubblica": "Fountain of the Naiads, Piazza della Repubblica, Rome.jpg",
+    "santa-maria-angeli": "Rom, die Kirche S. Maria degli Angeli e dei Martiri, Innenansicht.JPG",
+    "santa-maria-maggiore": "Santa Maria Maggiore Nave.jpg",
 }
 
 MEAL_PHOTO_REGISTRY = json.loads((WEB / 'src/meal-photos.json').read_text(encoding='utf-8'))

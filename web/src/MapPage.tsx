@@ -342,7 +342,7 @@ export default function MapPage({data, date, goDay}: {
 
     {walkChoices.length > 0 && currentWalk && <section className="walk-panel" aria-labelledby="walk-panel-title">
       <div className="walk-panel-head">
-        <h2 id="walk-panel-title">산책 코스 후보</h2>
+        <h2 id="walk-panel-title">{date === "2026-12-24" ? "나폴리 저녁 산책 코스 후보" : "산책 코스 후보"}</h2>
         <p>지도에서 선을 누르거나 아래에서 골라 보세요. 거리·시간은 표시용 추정이에요.</p>
       </div>
       <div className="walk-tabs" role="tablist" aria-label="산책 코스 선택">

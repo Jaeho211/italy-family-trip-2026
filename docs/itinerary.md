@@ -95,13 +95,15 @@
 <div class="day-card" id="day-1224">
   <h3>12월 24일 목요일 · 나폴리 이동과 크리스마스이브 산책</h3>
   <p class="day-card__meta">2일차 · 나폴리 1/4박</p>
-  <span class="status confirmed">열차·나폴리 숙소 예약 완료</span><span class="status tentative">저녁 자유 산책·식사 유동적</span><span class="status recheck">이브 영업·교통 재확인</span>
-  <p class="route">Roma Termini → Napoli Centrale → 키아이아 숙소 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I·Piazza Municipio(선택) → 숙소</p>
+  <span class="status confirmed">열차·나폴리 숙소 예약 완료</span><span class="status tentative">오전·저녁 자유 산책</span><span class="status recheck">이브 영업·교통 재확인</span>
+  <p class="route">테르미니 숙소 주변 오전 산책(선택) → Roma Termini → Napoli Centrale → 키아이아 숙소 → 저녁 식사 → Via Chiaia → Piazza del Plebiscito → Galleria Umberto I·Piazza Municipio(선택) → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · The RomeHello 체크아웃 후 짐 보관을 확인해요.</li>
     <li>오늘 · 내일 아말피에서 먹을 점심·간식·물과 숙소 저녁거리를 미리 사 둬요.</li>
   </ul>
   <ul>
+    <li data-place-ids="8,9" data-priority="optional">아침에 일찍 일어나면 · 짧은 산책 20~40분: 숙소 → 레푸블리카 광장 → 산타 마리아 델리 안젤리 성당(08:00 개방) → 숙소. 광장만 보고 돌아와도 좋아요.</li>
+    <li data-place-ids="11" data-priority="optional">시간이 충분하면 · 긴 산책 총 60~90분: 레푸블리카 광장·성당에 이어 산타 마리아 마조레 대성당 관람 후 숙소 복귀. 크리스마스이브에 어울리는 성탄 구유 유물과 모자이크를 볼 수 있어요.</li>
     <li data-meal-id="1224-lunch" data-place-ids="5">11:00 The RomeHello 체크아웃 → 가능하면 짐 보관 후 테르미니 근처에서 점심</li>
     <li>13:10 전후 짐 수령 → 13:30까지 Roma Termini 도착</li>
     <li>14:00 Frecciarossa 9527 출발 → <strong>15:13 Napoli Centrale 도착</strong> · 예약 완료</li>
@@ -113,6 +115,17 @@
     <li data-place-ids="155" data-priority="optional">20:00 전후 체력이 충분하면 Piazza Municipio 대형 크리스마스트리와 예수 탄생 장식 구경 · 조명·접근은 현장 상황에 따라</li>
     <li data-place-ids="6">20:30~21:00 전후 숙소 복귀 · 무니치피오 광장을 생략하면 일찍 복귀 · 다음 날 07:05 아말피 출발 준비</li>
   </ul>
+  <details class="day-details">
+    <summary>로마 오전 산책 · 두 가지 코스</summary>
+    <h4>짧게 · 20~40분</h4>
+    <p>숙소 → 레푸블리카 광장 → 산타 마리아 델리 안젤리 성당 → 숙소. 성당은 08:00부터 개방해요. 광장만 다녀와도 충분해요.</p>
+    <p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=The+RomeHello+Roma&amp;destination=Basilica+di+Santa+Maria+degli+Angeli+e+dei+Martiri+Roma&amp;waypoints=Piazza+della+Repubblica+Roma&amp;travelmode=walking" target="_blank" rel="noopener">짧은 코스 도보 길찾기(편도) ↗</a></p>
+    <h4>여유 있게 · 60~90분</h4>
+    <p>짧은 코스에 산타 마리아 마조레 대성당을 더해요. 두 성당과 광장을 둘러보고 숙소로 돌아오는 순환 산책이에요. 대성당은 일반 안내상 07:00부터 개방하고 입장은 무료예요.</p>
+    <p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=The+RomeHello+Roma&amp;destination=The+RomeHello+Roma&amp;waypoints=Piazza+della+Repubblica+Roma%7CBasilica+di+Santa+Maria+degli+Angeli+e+dei+Martiri+Roma%7CBasilica+di+Santa+Maria+Maggiore+Roma&amp;travelmode=walking" target="_blank" rel="noopener">긴 코스 도보 길찾기 ↗</a></p>
+    <p>아침 컨디션에 맞춰 선택하고 10:30 전후 숙소로 돌아와 짐을 정리해요. 11:00 체크아웃은 그대로예요.</p>
+    <p>시간은 관람을 포함한 계획용 추정이에요. <a href="https://www.santamariadegliangeliroma.com/en/orari/" target="_blank" rel="noopener">안젤리 성당 공식 안내</a> · <a href="https://www.basilicasantamariamaggiore.va/en/visite-old.html" target="_blank" rel="noopener">마조레 대성당 공식 안내</a> (12/15 확인)</p>
+  </details>
   <details class="day-details">
     <summary>이동·크리스마스이브 안내 더보기</summary>
     <ul>
