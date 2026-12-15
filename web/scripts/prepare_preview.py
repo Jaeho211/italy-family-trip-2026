@@ -80,6 +80,16 @@ PHOTOS = {
     "palazzo-reale": "Facciata del Palazzo Reale, Napoli.jpg",
 }
 
+MEAL_PHOTO_REGISTRY = json.loads((WEB / 'src/meal-photos.json').read_text(encoding='utf-8'))
+for key, entry in MEAL_PHOTO_REGISTRY['photos'].items():
+    if entry.get('existing'):
+        if PHOTOS.get(key) != entry['filename']:
+            raise ValueError(f'Existing meal photo mismatch: {key}')
+    else:
+        if key in PHOTOS:
+            raise ValueError(f'Duplicate meal photo key: {key}')
+        PHOTOS[key] = entry['filename']
+
 FULL_WIDTH = 1600   # hero/feature photographs
 SMALL_BOX = 640     # thumbnails in step strips, map popups and the place list
 
@@ -194,6 +204,24 @@ def validate_day_photos(data):
     print(f"Validated {len(index)} date-specific overview photo mappings")
 
 
+def validate_meal_photos(data):
+    catalog = MEAL_PHOTO_REGISTRY['photos']
+    assignments = MEAL_PHOTO_REGISTRY['restaurants']
+    ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
+    if set(assignments) != ids or set(assignments.values()) != set(catalog):
+        raise SystemExit('Meal photo coverage mismatch')
+    for key, photo in catalog.items():
+        if PHOTOS.get(key) != photo['filename'] or photo['kind'] not in {'restaurant', 'menu', 'area'}:
+            raise SystemExit(f'Invalid meal photo: {key}')
+        if not all(photo.get(field) for field in ('author', 'license', 'licenseUrl', 'source', 'caption')):
+            raise SystemExit(f'Missing meal photo credits: {key}')
+        if not photo['source'].startswith('https://commons.wikimedia.org/wiki/File:'):
+            raise SystemExit(f'Invalid meal photo source: {key}')
+        if photo['kind'] == 'restaurant' and list(assignments.values()).count(key) != 1:
+            raise SystemExit(f'Restaurant-specific photo shared across candidates: {key}')
+    print(f'Validated {len(assignments)} restaurant photo mappings')
+
+
 def render_reservation_markdown(value):
     """Render authoritative, repository-maintained Markdown (not user input)."""
     return markdown.markdown(value.strip(), extensions=["attr_list"]).strip()
@@ -274,6 +302,7 @@ def main():
     print(f"Trip data: {len(data['days'])} days; {len(data.get('places', []))} locations")
     validate_place_photos(data)
     validate_day_photos(data)
+    validate_meal_photos(data)
     reservations = build_reservations()
     reservations_target = WEB / "public/data/reservations.json"
     reservations_target.write_text(

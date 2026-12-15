@@ -1,0 +1,155 @@
+{
+  "photos": {
+    "meal-sorbillo": {
+      "filename": "Via dei Tribunali - Pizzeria Gino Sorbillo - panoramio.jpg",
+      "author": "Mister No",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Via_dei_Tribunali_-_Pizzeria_Gino_Sorbillo_-_panoramio.jpg",
+      "caption": "소르빌로 본점 외관 (2015년)",
+      "kind": "restaurant"
+    },
+    "meal-michele": {
+      "filename": "La vera pizza Napolitana (319020748).jpg",
+      "author": "Leandro Neumann Ciuffo",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:La_vera_pizza_Napolitana_(319020748).jpg",
+      "caption": "다 미켈레 나폴리 본점 피자 (2006년)",
+      "kind": "restaurant"
+    },
+    "meal-margherita": {
+      "filename": "PizzaMargherita.jpg",
+      "author": "SIG SG 510",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:PizzaMargherita.jpg",
+      "caption": "마르게리타 피자",
+      "kind": "menu"
+    },
+    "meal-carbonara": {
+      "filename": "Carbonara romana made with short pasta.jpg",
+      "author": "LuKePicci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Carbonara_romana_made_with_short_pasta.jpg",
+      "caption": "로마식 까르보나라",
+      "kind": "menu"
+    },
+    "meal-fritta": {
+      "filename": "Pizza fritta.jpg",
+      "author": "Luca Sartoni",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pizza_fritta.jpg",
+      "caption": "피자 프리타",
+      "kind": "menu"
+    },
+    "meal-cuoppo": {
+      "filename": "Cuoppo 3.jpg",
+      "author": "Nicholas Gemini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuoppo_3.jpg",
+      "caption": "쿠오포 (모둠 튀김)",
+      "kind": "menu"
+    },
+    "meal-trapizzino": {
+      "filename": "Trapizzino - Pollo alla Cacciatora.jpg",
+      "author": "Diego Zitelli",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Trapizzino_-_Pollo_alla_Cacciatora.jpg",
+      "caption": "닭고기 트라피치노",
+      "kind": "menu"
+    },
+    "meal-amatriciana": {
+      "filename": "Bucatini allamatriciana.jpg",
+      "author": "Popo le Chien",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg",
+      "caption": "아마트리치아나",
+      "kind": "menu"
+    },
+    "meal-cacio": {
+      "filename": "Cacio e pepe.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg",
+      "caption": "카초 에 페페",
+      "kind": "menu"
+    },
+    "meal-pinsa": {
+      "filename": "Pinsa Ortolana.jpg",
+      "author": "Elmschrat",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinsa_Ortolana.jpg",
+      "caption": "채소 핀사",
+      "kind": "menu"
+    },
+    "meal-taglio": {
+      "filename": "Pizza à la coupe Romaine.jpg",
+      "author": "Nicoleon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pizza_%C3%A0_la_coupe_Romaine.jpg",
+      "caption": "로마식 조각 피자",
+      "kind": "menu"
+    },
+    "pompeii": {
+      "filename": "Composition ruins Pompeii.jpg",
+      "author": "Wikimedia Commons 원본 페이지",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Composition_ruins_Pompeii.jpg",
+      "caption": "폼페이 유적지 주변",
+      "kind": "area",
+      "existing": true
+    },
+    "orvieto-duomo": {
+      "filename": "Facade of Duomo di Orvieto7474.jpg",
+      "author": "Cruz.croce",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Duomo_di_Orvieto7474.jpg",
+      "caption": "오르비에토 두오모 주변",
+      "kind": "area",
+      "existing": true
+    }
+  },
+  "restaurants": {
+    "mercato": "meal-taglio",
+    "lupa": "meal-amatriciana",
+    "alfredo": "meal-margherita",
+    "donna": "meal-margherita",
+    "sofi": "meal-cuoppo",
+    "esterina": "meal-fritta",
+    "sorbillo": "meal-sorbillo",
+    "dimatteo": "meal-margherita",
+    "michele": "meal-michele",
+    "hortus": "meal-margherita",
+    "suisse": "pompeii",
+    "tiberius": "meal-taglio",
+    "cantina": "meal-margherita",
+    "mimi": "meal-pinsa",
+    "virginiae": "meal-cacio",
+    "fiumi": "meal-carbonara",
+    "marcello": "meal-margherita",
+    "marcantonio": "meal-carbonara",
+    "satiricus": "meal-amatriciana",
+    "etrusca": "orvieto-duomo",
+    "taverna": "meal-margherita",
+    "croce": "meal-pinsa",
+    "belsiana": "meal-cacio",
+    "guerra": "meal-amatriciana",
+    "tonnarello": "meal-carbonara",
+    "nannarella": "meal-amatriciana",
+    "trapizzino": "meal-trapizzino",
+    "piazzetta": "meal-carbonara",
+    "ristoro": "meal-margherita",
+    "suburra": "meal-amatriciana"
+  }
+}

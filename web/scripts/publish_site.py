@@ -58,6 +58,11 @@ def check_before_publish():
     trip = json.loads((REACT / "data/trip-data.json").read_text(encoding="utf-8"))
     if trip != build_data(ROOT) or len(trip["days"]) != 11:
         raise SystemExit("Trip data is stale or incomplete")
+    meal_photos = json.loads((ROOT / 'web/src/meal-photos.json').read_text(encoding='utf-8'))
+    for key in meal_photos['photos']:
+        thumbnail = REACT / 'photos' / 'sm' / (key + '.jpg')
+        if not thumbnail.is_file() or not thumbnail.stat().st_size:
+            raise SystemExit(f'Missing restaurant thumbnail: {key}')
     docs = json.loads((REACT / "data/documents.json").read_text(encoding="utf-8"))
     if docs != build_documents(ROOT):
         raise SystemExit("Document data is stale")

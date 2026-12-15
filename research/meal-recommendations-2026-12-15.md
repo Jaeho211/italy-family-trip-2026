@@ -46,3 +46,7 @@
 - Suburra 1930 — 공식: [안내](https://suburra1930.it/?lang=en)
 
 추가 참고: [Mercato Centrale 공식 위치](https://www.mercatocentrale.com/rome/), [Mimì & Cocò 공식 영업시간](https://www.mimiecoco.com/en/mimi-coco-original-2/), [Cantina e Cucina 공식 영업·무예약 방침](https://cantinaecucina.it/en/homepage-english/). 재확인 시점: 식사 당일.
+
+## 2026-12-15 · 사진 추가
+
+초기에는 사진을 사용하지 않았으나 사용자 요청에 따라 30개 카드에 Commons 사진을 배치한다. 실제 식당에서 찍은 사진 2종(소르빌로 본점 외관, 다 미켈레 본점 피자), 메뉴 참고 사진 9종, 기존 주변 풍경 2종을 사용한다. `web/src/meal-photos.json`에서 배치와 라이선스를 관리하고 `web/PHOTO_CREDITS.md`에 상세 출처를 기록한다. 메뉴 참고는 해당 식당의 실제 음식이 아님을 구분하며, Google Maps 사진·리뷰 링크로 개별 식당의 실제 사진을 확인할 수 있다. 사진은 로컬 다운로드 후 썸네일을 표시하며 외부 핫링크는 없다. 사진 데이터만 추가하며 기존 후보·가격·예약 계획은 그대로다.

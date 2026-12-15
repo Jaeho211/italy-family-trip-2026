@@ -56,6 +56,22 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(len(meals['1230-lunch']['candidates']), 2)
         self.assertIn('예약 없음', meals['1231-dinner']['context'])
 
+    def test_meal_photo_registry(self):
+        data = build_data(ROOT)
+        registry = json.loads((ROOT / 'web/src/meal-photos.json').read_text(encoding='utf-8'))
+        photos, assignments = registry['photos'], registry['restaurants']
+        self.assertEqual(set(assignments), {r['id'] for m in data['meals'] for r in m['candidates']})
+        self.assertEqual(set(assignments.values()), set(photos))
+        for photo in photos.values():
+            self.assertIn(photo['kind'], ('restaurant', 'menu', 'area'))
+            self.assertTrue(photo['author'] and photo['license'] and photo['caption'])
+            self.assertTrue(photo['source'].startswith('https://commons.wikimedia.org/wiki/File:'))
+        for key, photo in photos.items():
+            if photo['kind'] == 'restaurant':
+                self.assertEqual(list(assignments.values()).count(key), 1)
+        self.assertEqual(photos[assignments['sorbillo']]['kind'], 'restaurant')
+        self.assertEqual(photos[assignments['michele']]['kind'], 'restaurant')
+
     def test_arrival_guide(self):
         day = build_data(ROOT)["days"][0]
         html = day["details"]
