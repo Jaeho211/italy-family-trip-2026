@@ -371,6 +371,15 @@ p, li { line-height: 1.7; }
   padding: 4px 10px 4px 8px; border-radius: 999px;
 }
 .step-links a:hover { background: color-mix(in srgb, var(--region, var(--accent)) 10%, transparent); }
+/* Driving destinations for a step; the first one is the default choice. */
+.step-nav-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.step-nav-links a {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px; font-size: 14px; font-weight: 700;
+  text-decoration: none; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--bg); color: var(--ink);
+}
+.step-nav-links a:first-child { border-color: var(--region, var(--accent)); }
+.step-nav-links .icon { flex-shrink: 0; color: var(--region, var(--accent)); }
+.document-content .step-nav { display: inline-block; margin-right: 10px; }
 /* Small photographs for the sights a step names (multi-place walks, optional stops). */
 .step-photos {
   list-style: none; margin: 12px 0 0; padding: 0 0 4px; display: grid;

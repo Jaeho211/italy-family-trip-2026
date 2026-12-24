@@ -142,3 +142,35 @@ Avis가 게시한 2026년 특별 영업시간:
 
 - Noleggiare 나폴리 중앙역점이 지점 메일로 12월 25일 08:00 개점을 확정했다(가족 메일, 예약정보는 기록하지 않음).
 - 조기 반납 허용 여부는 지점에 따로 묻지 않기로 했다(2026-12-13 사용자 결정). 10/10 지점 회신의 주차장 01:00 운영·Key-box 반납 안내는 유지한다.
+
+## 2026-12-24 · 역 안 사무실 동선과 내비 목적지
+
+확인일: 2026-12-24 · 재확인: 도로 상황은 12/25 출발 직전, 주차 요금은 현장 게시판.
+
+### 공식 사실
+
+- **사무실 위치:** Noleggiare는 중앙역 지상층에 있으며 Binario Calmo 방향으로 가서 `Car Rental` 표지를 따라가도록 안내한다. 열쇠는 사무실에서 받고 차량은 Parkinstation(Corso Meridionale) 2층에서 인수·반납한다. [Noleggiare 나폴리 중앙역점](https://www.noleggiare.it/en/car-rental-service-at-napoli-centrale-railway-station/) · [이탈리아어 안내](https://www.noleggiare.it/it/noleggio-auto-napoli-stazione/)
+- **지하철에서 오는 방향:** 같은 역 렌터카 구역의 Locauto는 지하철·역 외부에서 올 때 지상층으로 올라와 왼쪽, 열차에서 내릴 때 개찰구를 나와 오른쪽으로 안내한다. [Locauto 나폴리 중앙역점](https://www.locautorent.com/en/car-rental/locations/campania/naples/station/)
+- **Luna Rossa 주차장:** 2026-12-01~12-26 비거주자 승용차는 24시간 시간당 €3이며 첫 1시간은 €1 추가. 높이 2m 초과와 가스·메탄 차량은 들어갈 수 없다. [Sistema Amalfi](https://sistema-amalfi.it/pagina.asp?a=1575)
+
+### 보도·민간 안내
+
+- **SS163 피아노 디 소렌토–포지타노:** 11/15 산사태 뒤 11/18 도로 운영위원회 결정에 따라, 비코 에쿠엔세가 속한 3구역에 황색 이상 수문지질·뇌우 경보가 없을 때만 개방한다. [Salernonotizie 2026-12-11](https://www.salernonotizie.it/2026/12/11/ss163-amalfitana-chiusa-tra-piano-di-sorrento-e-positano-fino-alle-21-dell11-dicembre/)
+- 12/24 보도 기준 경보 시 예방 통제 명령은 계속 유효하고, 공사 시간대 통제는 12/28~30으로 예고됐다. 12/25 통제 예고는 없지만 개방을 확정한 공지도 찾지 못했다. [Positanonews 2026-12-24](https://www.positanonews.it/2026/12/ss-163-nuove-chiusure-per-i-lavori-a-tordigliano-stop-al-traffico-a-fasce-orarie-il-28-29-e-30-dicembre-ecco-gli-orari/3871373)
+- 12/25 전국 위험 예보의 황색경보 지역은 볼차노 자치도뿐이라고 보도됐다. [MeteoWeb 2026-12-24](https://www.meteoweb.eu/2026/12/allerta-meteo-il-bollettino-della-protezione-civile-per-natale-rischio-idrogeologico-venerdi-25-dicembre-la-zona-a-rischio/1002019734/)
+- **포지타노 ZTL:** Via Pasitea–Piazza dei Mulini–Via C. Colombo에서 연중 운영하며 운전자 포함 6인승 이상만 요금 대상이다. 공식 포털 ztlpositano.it 원문은 직접 열람하지 못했다. [Positano.com](https://www.positano.com/en/e/useful-info-amalfi-coast)
+
+### Google 지도 확인
+
+- 나폴리 중앙역 주차장 → Parcheggio Mandara는 12/24 21:40경 SS145·SS163 경유 약 1시간 10분, Luna Rossa → Vietri sul Mare → 중앙역 주차장은 약 1시간 15분으로 표시됐다.
+- Parcheggio Russo는 24시간 영업으로 표시되고, Parcheggio Mandara에는 영업시간 표시가 없다.
+
+### 추론
+
+- 사무실의 Google 지도 핀은 역사 중앙에 있으나 공식 안내의 Binario Calmo는 Corso Meridionale 쪽이므로 핀보다 표지판을 우선한다.
+- 포지타노 안쪽 도로는 일방통행이라 Mandara가 닫혀 있으면 같은 방향으로 더 내려가 Russo를 이용할 수 있다.
+
+### 미확인
+
+- Parcheggio Mandara와 Russo의 성탄절 실제 영업과 요금.
+- 역 안 렌터카 구역의 정확한 호실·출입문 위치.

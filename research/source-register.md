@@ -57,3 +57,4 @@
 | EAV-003 | EAV 철도 공지 | Infomobilità Ferrovia | EAV | 공식 공지 목록 | 연말 특별 운행 공지 없음 · 12/16 파업만 | 2026-12-15 | 2026-12-26 | [원문](https://www.eavsrl.it/infomobilita-ferrovia/) |
 | ACC-006 | 테르미니 숙소 서비스 | Services | The RomeHello | 공식 안내 | 24시간 프런트·체크아웃 후 무료 짐 보관 | 2026-12-15 | 숙소 변경 시 | [원문](https://theromehello.com/services) |
 | ROM-MOB-001 | 로마 연말 교통계획 | Festività 2026 - il piano della mobilità | Turismo Roma (Roma Capitale) | 공식 교통 안내 | 12/31 지하철 02:30까지 · 버스 대부분 21:00 종료 | 2026-12-15 | 2026-12-30 | [원문](https://turismoroma.it/it/node/180612) |
+| CAR-006 | 아말피 주차장 요금 | Parcheggio Luna Rossa | Sistema Amalfi | 공식 요금 안내 | 12/25 시간당 €3·첫 1시간 €1 추가 확인 | 2026-12-24 | 현장 | [원문](https://sistema-amalfi.it/pagina.asp?a=1575) |

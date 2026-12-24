@@ -67,6 +67,12 @@ CONTEXT = {
 }
 
 
+def step_text(li):
+    """Step wording without its navigation links, which the UI shows as buttons."""
+    return ''.join(c.text() if isinstance(c, Element) else c for c in li.children
+                   if not (isinstance(c, Element) and 'step-nav' in c.attrs.get('class', '').split())).strip()
+
+
 def build_data(root):
     places = json.loads((root / 'docs/assets/map/places.geojson').read_text(encoding="utf-8"))['features']
     guides = json.loads((root / 'docs/assets/journey/guides.json').read_text(encoding="utf-8"))
@@ -89,7 +95,12 @@ def build_data(root):
                     place_ids = [int(value) for value in c.attrs.get('data-place-ids', '').split(',') if value]
                     if not set(place_ids) <= {p['properties']['sort'] for p in places}:
                         raise ValueError(f'Unknown place reference in {key}: {place_ids}')
-                    step = dict(text=c.text(), places=place_ids, priority=c.attrs.get('data-priority', 'main'))
+                    step = dict(text=step_text(c), places=place_ids, priority=c.attrs.get('data-priority', 'main'))
+                    nav = [dict(label=a.text(), url=a.attrs.get('href', '')) for a in c.find('a', 'step-nav')]
+                    if any(not n['label'] or not n['url'].startswith('https://') for n in nav):
+                        raise ValueError(f'Invalid navigation link in {key}: {nav}')
+                    if nav:
+                        step['nav'] = nav
                     if c.attrs.get('data-meal-id'):
                         step['mealId'] = c.attrs['data-meal-id']
                     steps.append(step)

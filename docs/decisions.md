@@ -1070,3 +1070,11 @@
 - 바티칸·폼페이 투어 최종 집합 안내는 마이리얼트립 앱 예약 상세에서 확인한다. 일정·예약은 변경하지 않는다.
 
 근거: `research/leonardo-express-2026-12-23.md`, `research/fco-termini-arrival-2026-12-23.md`, `research/eav-sunday-2026-12-27.md`, `research/rome-new-year-eve-2026-12-31.md`, `research/colosseum-2027-01-02.md`, `research/amalfi-christmas-2026-12-25.md`.
+
+### 2026-12-24 · 12/25 렌터카 사무실 찾기와 내비 목적지 추가
+
+- 사용자 요청으로 나폴리 중앙역 안에서 렌터카 사무실을 찾는 순서와, 포지타노·아말피·반납 주차장의 내비 목적지를 12/25 일정에 추가한다. 방문 순서와 예약은 변경하지 않는다.
+- 내비에는 마을 이름 대신 주차장을 순서대로 입력한다. 아말피만 입력하면 산길로 안내되어 포지타노를 건너뛸 수 있기 때문이다. SS163 피아노 디 소렌토–포지타노 구간이 통제되면 Vietri sul Mare 경유로 아말피부터 방문한다.
+- 일정 항목 원문의 `step-nav` 링크를 날짜 화면의 내비 버튼으로 표시한다. 링크는 `docs/itinerary.md`에서만 관리한다.
+
+근거: `research/amalfi-christmas-2026-12-25.md`.

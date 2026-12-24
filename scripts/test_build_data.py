@@ -122,6 +122,18 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
         self.assertIn('택시', days['2026-12-28']['steps'][0]['text'])
 
+    def test_amalfi_navigation(self):
+        day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-25')
+        nav = {step['places'][0] if step['places'] else None: step['nav'] for step in day['steps'] if 'nav' in step}
+        self.assertEqual([n['label'] for n in nav[180]], ['내비: Parcheggio Mandara', '대안: Parcheggio Russo', '도로 통제 시: Vietri 경유 아말피'])
+        self.assertIn('Parcheggio+Luna+Rossa+Amalfi&travelmode', nav[190][0]['url'])
+        self.assertIn('waypoints=Vietri+sul+Mare', nav[None][0]['url'])
+        for step in day['steps']:
+            self.assertNotIn('내비:', step['text'])
+        self.assertIn('Binario Calmo', day['steps'][1]['text'])
+        self.assertIn('렌터카 사무실 찾기·내비 목적지', day['details'])
+        self.assertIn('class="step-nav"', build_documents(ROOT)['itinerary']['html'])
+
     def test_pompeii_day_cover(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-27")

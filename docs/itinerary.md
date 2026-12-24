@@ -154,16 +154,37 @@
   </ul>
   <ul>
     <li data-place-ids="90">07:00 전후 숙소 출발 → Piazza Amedeo역에서 Linea 2 탑승</li>
-    <li data-place-ids="92">Piazza Garibaldi 하차 → Napoli Centrale 연결 통로 → 07:45 전후 렌터카 사무실 도착 목표</li>
-    <li>08:00 Noleggiare 나폴리 중앙역점에서 차량 수령 · 예약 반납은 22:00이지만 돌아오는 즉시 조기 반납 목표</li>
-    <li data-place-ids="180">포지타노 전망과 짧은 산책을 우선</li>
-    <li data-place-ids="190">아말피에서 준비한 간편식 점심과 중심부 산책</li>
+    <li data-place-ids="92">Piazza Garibaldi 하차 → ‘Napoli Centrale’ 표지를 따라 기차 선로가 있는 지상층으로 → 왼쪽 Binario Calmo 방향 → ‘Car Rental’ 표지의 렌터카 사무실 · 07:45 전후 도착 목표</li>
+    <li>08:00 Noleggiare 나폴리 중앙역점에서 열쇠 수령 → Corso Meridionale의 Parkinstation 2층에서 차량 인수 · 예약 반납은 22:00이지만 돌아오는 즉시 조기 반납 목표</li>
+    <li data-place-ids="180">포지타노 전망과 짧은 산책을 우선 · 내비에는 마을 이름 대신 주차장을 입력 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Mandara+Positano&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Mandara</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Russo+Positano&amp;travelmode=driving" target="_blank" rel="noopener">대안: Parcheggio Russo</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Luna+Rossa+Amalfi&amp;waypoints=Vietri+sul+Mare&amp;travelmode=driving" target="_blank" rel="noopener">도로 통제 시: Vietri 경유 아말피</a></li>
+    <li data-place-ids="190">아말피에서 준비한 간편식 점심과 중심부 산책 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Luna+Rossa+Amalfi&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Luna Rossa</a></li>
     <li data-place-ids="200" data-priority="optional">라벨로는 날씨·주차·시간이 충분할 때만 추가</li>
-    <li>15:30~16:00 해안 출발 · 일몰(16:40 전후 추정) 전 SS163 핵심 구간을 마치고 살레르노–나폴리 고속도로로 복귀</li>
+    <li>15:30~16:00 해안 출발 · 일몰(16:40 전후 추정) 전 SS163 핵심 구간을 마치고 살레르노–나폴리 고속도로로 복귀 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parkinstation+Corso+Meridionale+Napoli&amp;waypoints=Vietri+sul+Mare&amp;travelmode=driving" target="_blank" rel="noopener">내비: Vietri 경유 Parkinstation</a></li>
     <li>17:30~18:30 전후 Corso Meridionale Parkinstation 2층 지정 주차면·Key-box에 조기 반납 · 차를 키아이아 숙소 쪽으로 가져가지 않음 · 예약 시각 전 반납 가능 여부는 지점 확인 필요</li>
     <li data-place-ids="6">18:30 전후 Piazza Garibaldi에서 Linea 2 탑승 → Piazza Amedeo 하차 → 숙소 도보 복귀</li>
     <li data-place-ids="6">저녁은 12/24에 사 둔 음식으로 숙소에서 해결하고 휴식 · 문 연 피자집이 보이면 현장 선택(예약 없음) · 다음 날 09:30 출발</li>
   </ul>
+  <details class="day-details" open>
+    <summary>렌터카 사무실 찾기·내비 목적지</summary>
+    <p><strong>역 안에서 사무실 찾기</strong></p>
+    <ol>
+      <li>지하철에서 내려 ‘Napoli Centrale’ 표지를 따라 기차 선로가 있는 지상층까지 올라가기</li>
+      <li>올라와서 왼쪽으로 이동 · 선로를 마주 봤을 때 왼쪽, 번호가 작은 승강장 쪽</li>
+      <li>Binario Calmo 방향으로 가며 ‘Car Rental’ 표지 찾기</li>
+      <li>열쇠를 받은 뒤 Corso Meridionale의 Parkinstation 2층으로 이동 · 저녁 반납도 같은 주차장(16~32번 자리)</li>
+    </ol>
+    <p>Google 지도 핀은 역 한가운데에 있어 실제 위치와 다를 수 있으니 표지판을 우선해요. 못 찾으면 지점 <a href="tel:+393490891630">+39 349 089 1630</a></p>
+    <p><strong>내비 목적지 · 순서대로 입력</strong></p>
+    <ul>
+      <li>포지타노 · Parcheggio Mandara, Viale Pasitea 82 · 성탄절 영업 미확인, 전화 <a href="tel:+39089875646">+39 089 875646</a></li>
+      <li>닫혀 있으면 · Parcheggio Russo, Via Cristoforo Colombo 2 · Google 지도에 24시간 영업으로 표시</li>
+      <li>아말피 · Parcheggio Luna Rossa, Via Pantaleone Comite 35 · 12/25 시간당 €3, 첫 1시간은 €1 추가 · 높이 2m 초과, 가스 차량 불가</li>
+      <li>반납 · Vietri sul Mare를 경유지로 넣고 Parkinstation, Corso Meridionale</li>
+      <li>포지타노 ZTL은 5인승 이하 승용차 요금 없음(민간 안내 기준) · 6인승 이상으로 바뀌면 온라인 등록·결제 필요</li>
+      <li>SS163 피아노 디 소렌토–포지타노 구간은 황색 이상 기상경보 때 통제 · 출발 직전 확인하고, 막혔으면 Vietri 경유로 아말피부터 방문</li>
+    </ul>
+    <p>확인일 2026-12-24 · 도로 상황은 12/25 출발 직전 재확인 · <a href="https://www.noleggiare.it/en/car-rental-service-at-napoli-centrale-railway-station/" target="_blank" rel="noopener">Noleggiare 사무실·주차장 안내</a> · <a href="https://sistema-amalfi.it/pagina.asp?a=1575" target="_blank" rel="noopener">Luna Rossa 공식 요금</a></p>
+  </details>
   <details class="day-details">
     <summary>렌터카·성탄절 운영 확인 더보기</summary>
     <ul>

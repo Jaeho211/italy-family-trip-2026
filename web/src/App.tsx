@@ -11,7 +11,7 @@ import type { Meal } from './MealPage';
 import type { Walk } from './MapPage';
 import './styles.css';
 
-type TripStep = { text: string; places: number[]; priority: string; mealId?: string };
+type TripStep = { text: string; places: number[]; priority: string; mealId?: string; nav?: { label: string; url: string }[] };
 type TripDay = {
   id: string; date: string; title: string; subtitle: string; city: string;
   region: string; meta: string; route: string; steps: TripStep[];
@@ -372,6 +372,11 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
     return meal ? <a className="meal-step-link" href={'#/meal/' + meal.id}><Icon name="food" size={20} /><span><strong>{meal.meal} 식당 추천</strong><small>{meal.area} · {meal.candidates.length}곳</small></span><Icon name="arrow" size={18} /></a> : null;
   };
 
+  const navLinks = (step: TripStep) => step.nav?.length ? <div className="step-nav-links">
+    {step.nav.map(link => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">
+      <Icon name="car" size={18} />{link.label}</a>)}
+  </div> : null;
+
   // Feature photography belongs to the actual sightseeing stop, not a preceding
   // transfer. Only verified, single-place steps receive a photograph.
   const lastPhotoStep = new Map<number, number>();
@@ -452,6 +457,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
                 <h3>{preview.heading ?? place?.name ?? '관광지'}</h3>
                 {placeId !== null && introIds(step.places, index).includes(placeId) && <p className="feature-place-intro">{place?.description}</p>}
                 <p>{rest}</p>
+                {navLinks(step)}
                 {placeLinks(step.places)}
                 {mealLink(step)}
               </div>
@@ -466,6 +472,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
             <p className="step-text">{rest}</p>
             {stripPhotos.has(index) && photoStrip(stripPhotos.get(index)!)}
             {placeIntros(introIds(step.places, index))}
+            {navLinks(step)}
             {placeLinks(step.places.filter(id => !stripPhotos.get(index)?.includes(id)))}
             {mealLink(step)}
           </div>
