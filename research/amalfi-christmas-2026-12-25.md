@@ -174,3 +174,12 @@ Avis가 게시한 2026년 특별 영업시간:
 
 - Parcheggio Mandara와 Russo의 성탄절 실제 영업과 요금.
 - 역 안 렌터카 구역의 정확한 호실·출입문 위치.
+
+## 2026-12-24 · A3 통행료와 결제 수단
+
+- **공식 사실:** 운영사 요금표의 승용차(Classe A) 통행료는 €2.30이며, 전자 단말기가 없으면 이동 거리와 관계없이 전액을 낸다. [Salerno Pompei Napoli S.p.A. 요금](https://salernopompeinapolispa.it/calcolatore-pedaggi2/)
+- **민간 안내:** 북쪽에서 오면 Napoli Barra, 남쪽에서 오면 Nocera Inferiore 요금소에서 낸다. [Telepass](https://www.telepass.com/it/privati/servizi/telepedaggio/a3-napoli-salerno)
+- **보도:** 2024-05-01부터 Visa·Mastercard 결제가 중단됐고 2026-03-25에도 받지 않는다고 보도됐다. 이후 재개 소식은 찾지 못했다. [Salernonotizie 2024-05-26](https://www.salernonotizie.it/2024/05/26/pedaggi-sulla3-napoli-salerno-non-si-accettano-piu-carte-visa-e-mastercard-per-pagare/) · [In Prima News 2026-03-25](https://www.inprimanews.it/fatti/a3-salerno-napoli-al-casello-la-carta-non-vale-63196.html)
+- **실행 판단:** 왕복 €4.60을 현금으로 준비한다.
+- **미확인:** 12/25 현재 카드 결제 재개 여부. 현금이 있으면 일정에 영향이 없다.
+- 확인일: 2026-12-24 · 재확인: 현장 요금소 표지.

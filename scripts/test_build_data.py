@@ -119,6 +119,9 @@ class BuildDataTest(unittest.TestCase):
             self.assertNotIn('택시', ' '.join(s['text'] for s in days[date]['steps']))
         self.assertIn('Piazza Amedeo', days['2026-12-25']['steps'][0]['text'])
         self.assertIn('08:00 Noleggiare', days['2026-12-25']['steps'][2]['text'])
+        self.assertIn('07:18', days['2026-12-25']['steps'][0]['text'])
+        self.assertIn('07:35', days['2026-12-25']['steps'][0]['text'])
+        self.assertNotIn('recheck', [s['kind'] for s in days['2026-12-25']['statuses']])
         self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
         self.assertIn('택시', days['2026-12-28']['steps'][0]['text'])
 

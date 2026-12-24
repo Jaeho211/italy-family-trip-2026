@@ -26,7 +26,7 @@
 
 ### 잠정 시간표
 
-1. 07:00 전후 숙소 출발 → Piazza Amedeo–Piazza Garibaldi Linea 2 → 08:00 Noleggiare 중앙역점 수령
+1. 07:00 전후 숙소 출발 → Piazza Amedeo 07:18 Linea 2(놓치면 07:35) → Piazza Garibaldi 07:31 → 08:00 Noleggiare 중앙역점 수령
 2. 10:00~11:15 포지타노 전망·산책
 3. 12:15~15:00 아말피 산책·간편식 점심
 4. 15:00 이후 라벨로 추가 여부 판단

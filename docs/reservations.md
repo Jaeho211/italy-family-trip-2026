@@ -18,7 +18,7 @@
 
 - **숙소 3곳:** 12/23 The RomeHello 1박, 12/24 Una terrazza a Chiaia 4박, 12/28 iFlat Luxury Navona Apartment 5박.
 - **고속열차 2편:** 12/24 Frecciarossa 9527 Roma Termini 14:00 → Napoli Centrale 15:13, 12/28 Frecciarossa 9532 Napoli Centrale 10:40 → Roma Termini 11:55. 시각은 가족 예약 확인 기준이며 출발 전 운행 변경을 확인합니다.
-- **렌터카 2건:** 12/25 Noleggiare 나폴리 중앙역점 08:00 수령·22:00 반납(복귀 후 Key-box 조기 반납 계획, 허용 여부 확인 필요), 12/30 Noleggiare Roma Termini 08:00 수령·20:00 반납. 12/25 운전은 날씨 조건부입니다.
+- **렌터카 2건:** 12/25 Noleggiare 나폴리 중앙역점 08:00 수령·22:00 반납(복귀 후 Key-box 조기 반납 계획), 12/30 Noleggiare Roma Termini 08:00 수령·20:00 반납. 12/25 운전은 날씨 조건부입니다.
 
 ## 남은 예매 · 날짜순
 
