@@ -34,6 +34,7 @@
 - **커피·젤라토 (Google Maps, 12/25 확인):** Caffetteria San Gennaro(Via Duomo 175) 토요일 06:00~23:30, Mennella Il Gelato(Via Toledo 110) 토요일 10:00~다음 날 02:00. 두 곳 모두 공휴일 특별 영업시간 표시가 없다. 표시용 좌표도 Google Maps 값이다.
 - **보메로 카페 12/26 특별 영업시간 (Google Maps):** Bellavia·Guatemala Cafe' 14:30 종료, Stairs Coffee Shop 14:00~18:00 휴점.
 - **Via dei Mille 조명:** 12/6부터 켜는 크리스마스 조명 거리에 포함된다는 [현지 매체 안내](https://www.napolike.it/luci-natale-napoli-accensione-6-dicembre-2026)가 있다. 숙소 → Via dei Mille 40 → Pizza 3.0 Ciro Cascella는 도보 700m, 10분(Google Maps).
+- **저녁 식당 (Google Maps, 12/25 확인):** Don Vincè(Via Principessa Rosina Pignatelli 205) 토요일 12:00~24:00, Pizza 3.0 Ciro Cascella(Via S. Pasquale 68) 매일 12:30~15:30·19:30~24:00. 공휴일 특별 영업시간 표시는 없다. 표시용 좌표도 Google Maps 값이다.
 - **대성당 공휴일 미사:** 09:00, 11:00, 12:30, 18:30이라는 관광 안내가 있다. 공식 공지로는 확인하지 못했다.
 
 ## 추론

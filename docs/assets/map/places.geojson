@@ -37,7 +37,8 @@
           "rome"
         ],
         "dates": [
-          "12/23 Leonardo Express 도착"
+          "12/23 Leonardo Express 도착",
+          "12/28 11:55 나폴리에서 도착 · 역에서 커피"
         ],
         "note": "공항에서 열차로 도착 후 The RomeHello 숙소로 이동",
         "googleQuery": "Roma Termini railway station",
@@ -358,6 +359,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Giolitti",
+        "description": "판테온에서 걸어갈 수 있는 로마의 오래된 젤라토 가게예요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/28 16:45 전후 젤라토"
+        ],
+        "note": "Google Maps 월요일 영업시간 07:30~24:00(12/25 확인)",
+        "googleQuery": "Giolitti Via degli Uffici del Vicario 40 Roma",
+        "sort": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.477203,
+          41.901025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "나보나 광장",
         "description": "고대 경기장 터에 조성된 바로크 광장으로, 베르니니의 분수와 연말 마켓이 어우러져요.",
         "group": "rome",
@@ -366,7 +392,7 @@
           "rome"
         ],
         "dates": [
-          "12/28 17:00 이후 · 크리스마스 마켓 운영 시",
+          "12/28 17:15 전후 · 크리스마스 마켓 운영 시",
           "12/29 19:00 전후 공연 시간 자유 산책 · 크리스마스 마켓 운영 기간",
           "12/31 19:00 전후 마켓 · 23:30 가족 새해맞이"
         ],
@@ -393,9 +419,9 @@
           "rome"
         ],
         "dates": [
-          "12/28 판테온·나보나 이후 여유 시 산책"
+          "가족 방문 일정에서 제외 (2026-12-25)"
         ],
-        "note": "나보나 숙소 남쪽 광장 · 아침 시장은 저녁에 열리지 않음",
+        "note": "다음 날 이른 바티칸 투어를 고려해 12월 28일 저녁 산책 제외",
         "googleQuery": "Campo de' Fiori Roma",
         "sort": 42
       },
@@ -571,7 +597,8 @@
         "dates": [
           "12/25 렌터카 왕복",
           "12/26 구시가지 출발",
-          "12/27 폼페이 왕복"
+          "12/27 폼페이 왕복",
+          "12/28 중앙역으로 출발"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Napoli Piazza Amedeo station"
@@ -1034,6 +1061,56 @@
         "coordinates": [
           14.238687,
           40.836877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Don Vincè",
+        "description": "숙소에서 걸어갈 수 있는 키아이아의 식당으로, 피자와 파스타를 먹을 수 있어요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 19:00 전후 저녁"
+        ],
+        "note": "예약 없이 방문 · 자리가 없으면 포장",
+        "googleQuery": "Don Vince Via Principessa Rosina Pignatelli 205 Napoli",
+        "sort": 148
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.234737,
+          40.833914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pizza 3.0 Ciro Cascella",
+        "description": "숙소에서 걸어갈 수 있는 키아이아의 피자 가게예요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/27 19:30 저녁"
+        ],
+        "note": "저녁 영업은 19:30 시작(Google Maps, 12/25 확인) · 예약 없이 방문",
+        "googleQuery": "Pizza 3.0 Ciro Cascella Via San Pasquale 68 Napoli",
+        "sort": 149
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.236312,
+          40.83591
         ]
       }
     },

@@ -123,7 +123,8 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('07:35', days['2026-12-25']['steps'][0]['text'])
         self.assertNotIn('recheck', [s['kind'] for s in days['2026-12-25']['statuses']])
         self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
-        self.assertIn('택시', days['2026-12-28']['steps'][0]['text'])
+        self.assertIn('Linea 2', days['2026-12-28']['steps'][0]['text'])
+        self.assertNotIn('택시', days['2026-12-28']['steps'][0]['text'])
 
     def test_amalfi_navigation(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-25')

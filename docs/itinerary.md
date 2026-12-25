@@ -106,7 +106,7 @@
     <li data-meal-id="1224-lunch" data-place-ids="5">11:00 The RomeHello 체크아웃 → 숙소 무료 짐 보관 후 테르미니 근처에서 점심</li>
     <li>13:10 전후 짐 수령 → 13:30까지 Roma Termini 도착</li>
     <li>14:00 Frecciarossa 9527 출발 → <strong>15:13 Napoli Centrale 도착</strong> · 예약 완료</li>
-    <li data-place-ids="6">15:15 이후 캐리어를 싣는 큰 택시로 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 이동 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
+    <li data-place-ids="6">15:15 이후 캐리어를 들고 Linea 2로 Piazza Amedeo까지 이동 → 걸어서 Una terrazza a Chiaia(Via Santa Teresa a Chiaia 39) 도착 → 16:00~16:45 전후 체크인·휴식 · 교통에 따라 변동 가능</li>
     <li>17:00 전후 숙소 근처 슈퍼마켓에서 12/25 저녁거리(빵·치즈·과일·간편식 등) 구매 · 이브 조기 종료 대비 · 문을 닫았으면 저녁 식사 때 포장으로 대체</li>
     <li data-meal-id="1224-dinner">17:30~18:30 전후 가족 크리스마스이브 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 가능하면 봉골레 파스타나 해산물 요리, 스트루폴리(Struffoli) 전통 디저트 맛보기</li>
     <li data-place-ids="160">19:00~20:00 전후 Via Chiaia 거리·Piazza del Plebiscito에서 크리스마스이브 조명 산책 · 열려 있는 키아이아 마켓을 만나면 아이들과 작은 기념품 구경 · 피곤하면 짧게</li>
@@ -224,7 +224,7 @@
     <li data-place-ids="143">14:23 톨레도역에서 Linea 1로 Vanvitelli 이동(약 11분)</li>
     <li data-place-ids="144,146,6">14:40 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 15:00 전후 숙소에서 2시간 휴식</li>
     <li data-place-ids="147">17:00~18:30 Via dei Mille 크리스마스 조명 산책 · 숙소에서 걸어서 다녀오고 저녁 식당으로 이동</li>
-    <li>19:00 전후 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
+    <li data-place-ids="148">19:00 전후 저녁 · Don Vincè(Via Principessa Rosina Pignatelli 205) · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
     <summary>강풍 주의보·교통·제외한 곳 더보기</summary>
@@ -252,12 +252,12 @@
     <li>오늘 · 입장권 4장·여권·30×30×15cm 이하 작은 가방을 챙겨요.</li>
   </ul>
   <ul>
-    <li data-place-ids="90,92">07:00 전후 숙소 출발 → Piazza Amedeo에서 Linea 2 → Piazza Garibaldi 하차 후 EAV 소렌토선 승강장 이동</li>
-    <li>Napoli Garibaldi에서 08:03 전후 EAV 소렌토선 탑승 목표(Porta Nolana 08:00 출발편) → 08:39 Pompei Scavi–Villa dei Misteri 도착 예정 · 다음 편은 08:33 전후 → 09:09 예정</li>
-    <li data-place-ids="110">09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → 부오나투어 한국어 해설 약 2시간 → 자유 관람</li>
-    <li data-meal-id="1227-lunch">점심·휴식 후 Pompei Scavi 14:35·15:05·15:35 출발 EAV로 나폴리 복귀(Napoli Garibaldi 15:13·15:43·16:13 도착)</li>
-    <li data-place-ids="6">Napoli Garibaldi에서 Linea 2로 환승 → Piazza Amedeo → 숙소 도보 복귀, 다음 날 로마 이동을 위해 휴식</li>
-    <li>렌터카 미사용, 에르콜라노 제외</li>
+    <li data-place-ids="90,92">07:20 숙소 출발 → Piazza Amedeo에서 07:35 Linea 2 → 07:48 전후 Piazza Garibaldi 하차 후 EAV 소렌토선 승강장 이동</li>
+    <li>08:03 전후 Napoli Garibaldi에서 EAV 소렌토선 탑승(Porta Nolana 08:00 출발편) → 08:39 Pompei Scavi–Villa dei Misteri 도착 예정 · 다음 편은 08:33 전후 → 09:09 예정</li>
+    <li data-place-ids="110">09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → 부오나투어 한국어 해설 약 2시간 → 11:30 전후부터 자유 관람</li>
+    <li data-meal-id="1227-lunch">13:00 전후 유적지 앞에서 점심과 커피</li>
+    <li data-place-ids="6">14:35 Pompei Scavi 출발 EAV → 15:13 Napoli Garibaldi에서 Linea 2로 환승 → 15:37 Piazza Amedeo → 15:45 전후 숙소에서 쉬고 로마로 갈 짐 싸기</li>
+    <li data-place-ids="149">19:30 저녁 · Pizza 3.0 Ciro Cascella(Via S. Pasquale 68) · 문 여는 시간에 맞춰 예약 없이 가고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
     <summary>운영·티켓·교통 확인 더보기</summary>
@@ -265,7 +265,9 @@
       <li>폼페이 겨울 일반 운영 09:00~17:00, 마지막 입장 15:30 · 12/27 특별 운영 여부는 재확인</li>
       <li>정기 휴관일은 12월 25일과 1월 1일이므로 12월 27일은 일반 개관 대상이나 특별 공지는 별개</li>
       <li>Pompeii Express 가족 4인(성인 2 · 어린이 무료 2) 09:00 시간대 발권 완료(2026-12-13) · 기명표라 이름 대조·신분증 확인 가능 · 같은 표로 재입장 불가</li>
-      <li>EAV 나폴리–소렌토선 2026-10-17 시행 시간표 기준 · 소렌토선은 일요일에도 평일과 같은 30분 간격 운행 · 연말 특별 운행·파업 공지는 출발 전 재확인</li>
+      <li>EAV 나폴리–소렌토선 2026-10-17 시행 시간표 기준 · 소렌토선은 일요일에도 평일과 같은 30분 간격 운행</li>
+      <li>EAV 연말 공지에는 12/27 변경 안내가 없고 Google Maps 일요일 시간표와도 일치(12/25 확인) · 지연·취소가 있을 수 있으니 출발 직전 다시 확인</li>
+      <li>Linea 2 시각은 12/25 Google Maps 시간표 기준 · 렌터카는 쓰지 않고 에르콜라노는 제외</li>
       <li>한국어 투어는 확정, 유적지 입장권은 가족이 별도 발권 완료 · 미성년 동반을 가이드에게 미리 알리고 최종 집합 안내를 확인</li>
     </ul>
     <p><a href="https://pompeiisites.org/en/visiting-info/timetables-and-tickets/" target="_blank" rel="noopener">폼페이 공식 운영·티켓 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-family-walk-2026-11-22.md" target="_blank" rel="noopener">일정 변경·재확인 기록</a></p>
@@ -276,18 +278,21 @@
   <h3>12월 28일 월요일 · 로마 이동과 판테온</h3>
   <p class="day-card__meta">6일차 · 로마 1/5박</p>
   <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status confirmed">판테온 예매 완료</span><span class="status confirmed">13:00 짐 맡기기 가능</span><span class="status recheck">종교행사 재확인</span>
-  <p class="route">Napoli Centrale → Roma Termini → Navona 숙소 → Pantheon → Piazza Navona → Campo de' Fiori → 숙소</p>
+  <p class="route">Piazza Amedeo → Napoli Centrale → Roma Termini → Navona 숙소 → Pantheon → 젤라토 → Piazza Navona → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · 도착 시각이 바뀌면 에어비앤비 메시지로 호스트에게 알려요.</li>
   </ul>
   <ul>
-    <li data-place-ids="92">09:15 전후 키아이아 숙소 출발 → 캐리어와 함께 큰 택시로 Napoli Centrale 이동</li>
+    <li data-place-ids="90,92">09:20 키아이아 숙소 출발 → Piazza Amedeo에서 09:35 Linea 2 → 09:48 Napoli Centrale 도착 · 캐리어를 들고 지하철로 이동</li>
     <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
-    <li data-place-ids="7">12:30~13:00 전후 숙소 도착 예상 · Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량 이용(교통·대기 상황에 따라 변동)</li>
-    <li data-meal-id="1228-lunch">13:00 이후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인) · 청소 중이면 짐만 두고 점심</li>
-    <li data-place-ids="7">청소가 끝나면 숙소에서 짐 정리·휴식 → 판테온으로 도보 이동</li>
+    <li data-place-ids="4">11:55~12:35 Roma Termini 안 Mercato Centrale에서 커피와 간식</li>
+    <li data-place-ids="7">12:35 전후 Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량으로 출발 → 13:00 전후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인)</li>
+    <li data-meal-id="1228-lunch">13:15 전후 점심 · Cantina e Cucina</li>
+    <li data-place-ids="7">14:30 전후 숙소에서 짐 정리·휴식 → 15:45 판테온으로 걸어서 출발</li>
     <li data-place-ids="30"><strong>16:00~17:00 판테온 입장 시간대 · 예약 완료</strong> · 가능하면 16:00 전후 도착</li>
-    <li data-meal-id="1228-dinner" data-place-ids="40,42,7">17:00 이후 나보나 광장·크리스마스 마켓(운영 시), 여유가 있으면 캄포 데 피오리 산책 → 저녁·숙소 복귀</li>
+    <li data-place-ids="31">16:45 전후 젤라토 · Giolitti(Via degli Uffici del Vicario 40)</li>
+    <li data-place-ids="40">17:15 전후 나보나 광장·크리스마스 마켓(운영 시)</li>
+    <li data-meal-id="1228-dinner" data-place-ids="7">18:30 전후 저녁 · Mimì e Cocò → 20:00 전후 숙소에서 휴식 · 다음 날 바티칸 투어 09:00</li>
   </ul>
   <details class="day-details">
     <summary>운영·티켓 확인 더보기</summary>
@@ -296,6 +301,8 @@
       <li>12월 25일과 1월 1일 휴관이며 12월 28일은 현재 일반 규정상 운영일</li>
       <li>공식 Musei Italiani 입장권 예약 완료(2026-12-14 사용자 확인) · 어린이 무료표 포함 전원 티켓과 여권 준비</li>
       <li>종교행사에 따른 시간 변경은 2026년 12월 공지에서 재확인</li>
+      <li>Linea 2 시각은 12/25 Google Maps 월요일 시간표 기준 · 출발 직전 다시 확인</li>
+      <li>Giolitti·Mercato Centrale·식당 시간은 Google Maps 월요일 영업시간 기준(12/25 확인)</li>
       <li>숙소 정규 체크인은 15:00 이후 · 13:00 이후 짐 맡기기와 열쇠 수령 가능(2026-12-14 호스트 답변) · 그 시각엔 청소 중일 수 있음</li>
     </ul>
     <p><a href="https://direzionemuseiroma.cultura.gov.it/en/pantheon/" target="_blank" rel="noopener">판테온 공식 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md" target="_blank" rel="noopener">상세 조사 보기</a></p>

@@ -21,3 +21,10 @@
 - 유일한 관련 공지는 [Linee Vesuviane 4시간 파업](https://www.eavsrl.it/linee-vesuviane-avviso-di-sciopero-di-4-ore-del-16-dicembre-2026/) 2026-12-16 19:45~23:45(기관사)로 여행 전이다.
 - 지역 대중교통 파업 금지 기간은 2026-12-17~2027-01-07(보도 기준, [`leonardo-express-2026-12-23.md`](leonardo-express-2026-12-23.md) 참고).
 - **확인일:** 2026-12-15 · **재확인:** 12/26 EAV 공지
+
+## 2026-12-25 · 연말 공지와 연결편 재확인
+
+- [EAV 연말 운행 공지](https://www.eavsrl.it/festivita-natale-2026/)에 12/27 변경 안내는 없다.
+- Google Maps 12/27 시간표: Piazza Amedeo 07:35 → Pompei Scavi 08:38, 복귀 Pompei Scavi 14:35 → Piazza Amedeo 15:37. 기존 공식 시간표 기록과 맞는다.
+- 현지 안내에 이 노선은 지연·취소가 드물지 않다는 설명이 있다. 08:03편을 놓쳐도 08:33편이 09:09에 도착한다.
+- **확인일:** 2026-12-25 · **재확인:** 12/27 출발 직전

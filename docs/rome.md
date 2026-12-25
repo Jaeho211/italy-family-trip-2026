@@ -12,15 +12,15 @@
 
 <span class="status confirmed">판테온 예매 완료</span><span class="status verified">일반 운영 확인</span><span class="status recheck">특별 운영 확인</span>
 
-나폴리 출발 → 로마 도착·택시 이동 → 짐 보관/점심 → 체크인 → [Pantheon](https://www.google.com/maps/search/?api=1&query=Pantheon+Rome){ target="_blank" rel="noopener" } → Piazza Navona → Campo de' Fiori → 숙소
+나폴리 출발 → 로마 도착·역에서 커피 → 택시로 숙소 → 짐 보관·점심 → 휴식 → [Pantheon](https://www.google.com/maps/search/?api=1&query=Pantheon+Rome){ target="_blank" rel="noopener" } → [Giolitti](https://www.google.com/maps/search/?api=1&query=Giolitti+Via+degli+Uffici+del+Vicario+40+Roma){ target="_blank" rel="noopener" } 젤라토 → Piazza Navona → 저녁 → 숙소
 
 - 예약한 Frecciarossa 9532로 Napoli Centrale 10:40 출발, Roma Termini 11:55 도착 예정입니다.
 - 판테온 **16:00~17:00 입장 시간대 예약 완료**(2026-12-14 사용자 확인)입니다. 16:00 전후 도착을 목표로 합니다.
 - 일반 운영은 09:00~19:00, 개인 마지막 입장은 18:30입니다.
 - 12월 25일과 1월 1일은 휴관이므로 28일은 현재 규정상 운영일입니다.
 - 어린이 무료 입장권을 포함한 전원 입장권을 오프라인으로 저장하고 여권을 준비합니다.
-- Roma Termini 공식 택시 승강장에서 큰 차량을 이용해 12:30~13:00 전후 숙소 도착을 예상합니다. 13:00 이후 숙소에 짐을 맡기고 열쇠를 받을 수 있습니다(2026-12-14 호스트 답변). 그 시각엔 청소 중일 수 있어 짐만 두고 점심을 먹은 뒤, 청소가 끝나면 짐 정리 후 판테온으로 도보 이동합니다.
-- 17:00 이후 나보나 광장과 크리스마스 마켓(운영 시)을 둘러보고, 여유가 있으면 캄포 데 피오리까지 짧게 산책한 뒤 저녁·휴식으로 마무리합니다.
+- Roma Termini 안 Mercato Centrale에서 커피를 마신 뒤 12:35 전후 공식 택시 승강장에서 큰 차량으로 출발해 13:00 전후 숙소에 도착합니다. 13:00 이후 숙소에 짐을 맡기고 열쇠를 받을 수 있습니다(2026-12-14 호스트 답변). 그 시각엔 청소 중일 수 있어 짐만 두고 점심을 먹은 뒤, 청소가 끝나면 짐 정리 후 판테온으로 도보 이동합니다.
+- 16:45 전후 Giolitti에서 젤라토를 먹고, 17:15 전후 나보나 광장과 크리스마스 마켓(운영 시)을 둘러본 뒤 18:30 전후 저녁을 먹습니다. 다음 날 바티칸 투어가 09:00이라 20:00 전후 숙소에서 쉽니다.
 
 [판테온 공식 안내](https://direzionemuseiroma.cultura.gov.it/en/pantheon/){ target="_blank" rel="noopener" } · [상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md){ target="_blank" rel="noopener" }
 
