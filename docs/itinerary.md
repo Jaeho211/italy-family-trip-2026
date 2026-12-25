@@ -146,22 +146,23 @@
   <h3>12월 25일 금요일 · 아말피 해안 드라이브</h3>
   <p class="day-card__meta">3일차 · 나폴리 2/4박</p>
   <span class="status weather">날씨 조건부</span><span class="status confirmed">Noleggiare 차량 예약 완료</span><span class="status confirmed">간편식 지참</span><span class="status confirmed">성탄절 08:00 개점 확정</span>
-  <p class="route">숙소 → Linea 2 → 나폴리 중앙역 → 포지타노 → 아말피 → 라벨로 선택 → 살레르노 방향 → 나폴리 중앙역 조기 반납 → Linea 2 → 숙소 저녁·휴식</p>
+  <p class="route">숙소 → Linea 2 → 나폴리 중앙역 → 포지타노 → 라벨로 → 아말피 → 소렌토 선택 → 나폴리 중앙역 반납 → Linea 2 → 숙소 저녁·휴식</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>출발 전 · A3 고속도로 통행료 €4.60(€2.30씩 2번)을 동전·소액 지폐로 챙겨요. Visa·Mastercard가 안 될 수 있어요.</li>
-    <li>전날 저녁 · 날씨·SS163 도로 통제를 확인하고 출발 여부를 결정해요.</li>
+    <li>출발 직전 · 날씨·SS163 도로 통제를 확인하고, 아말피를 떠날 때 한 번 더 확인해요.</li>
     <li>반납할 때 · 무인 반납 시 차량·연료·주차면·열쇠 투입을 사진과 영상으로 남겨요.</li>
   </ul>
   <ul>
     <li data-place-ids="90">07:00 전후 숙소 출발 → Piazza Amedeo역에서 07:18 Linea 2 탑승(San Giovanni-Barra 방면) · 놓치면 07:35</li>
     <li data-place-ids="92">07:31 Piazza Garibaldi 하차 → ‘Napoli Centrale’ 표지를 따라 기차 선로가 있는 지상층으로 → 왼쪽 Binario Calmo 방향 → ‘Car Rental’ 표지의 렌터카 사무실 · 07:45 전후 도착 목표</li>
-    <li>08:00 Noleggiare 나폴리 중앙역점에서 열쇠 수령 → Corso Meridionale의 Parkinstation 2층에서 차량 인수 · 예약 반납은 22:00이지만 돌아오는 즉시 조기 반납 목표</li>
-    <li data-place-ids="180">포지타노 전망과 짧은 산책을 우선 · 내비에는 마을 이름 대신 주차장을 입력 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Mandara+Positano&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Mandara</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Russo+Positano&amp;travelmode=driving" target="_blank" rel="noopener">대안: Parcheggio Russo</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Luna+Rossa+Amalfi&amp;waypoints=Vietri+sul+Mare&amp;travelmode=driving" target="_blank" rel="noopener">도로 통제 시: Vietri 경유 아말피</a></li>
-    <li data-place-ids="190">아말피에서 준비한 간편식 점심과 중심부 산책 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Luna+Rossa+Amalfi&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Luna Rossa</a></li>
-    <li data-place-ids="200" data-priority="optional">라벨로는 날씨·주차·시간이 충분할 때만 추가</li>
-    <li>15:30~16:00 해안 출발 · 일몰(16:40 전후 추정) 전 SS163 핵심 구간을 마치고 살레르노–나폴리 고속도로로 복귀 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parkinstation+Corso+Meridionale+Napoli&amp;waypoints=Vietri+sul+Mare&amp;travelmode=driving" target="_blank" rel="noopener">내비: Vietri 경유 Parkinstation</a></li>
-    <li>17:30~18:30 전후 Corso Meridionale Parkinstation 2층 지정 주차면·Key-box에 조기 반납 · 차를 키아이아 숙소 쪽으로 가져가지 않음</li>
-    <li data-place-ids="6">18:30 전후 Piazza Garibaldi에서 Linea 2 탑승 → Piazza Amedeo 하차 → 숙소 도보 복귀</li>
+    <li>08:00 Noleggiare 나폴리 중앙역점에서 열쇠 수령 → Corso Meridionale의 Parkinstation 2층에서 차량 인수 → 08:40 전후 나폴리 출발 · 예약 반납은 22:00이지만 돌아오는 즉시 반납</li>
+    <li data-place-ids="180">09:50~10:50 포지타노 전망과 짧은 산책 · 늦어도 11:30 출발 · 내비에는 마을 이름 대신 주차장을 입력 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Mandara+Positano&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Mandara</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Russo+Positano&amp;travelmode=driving" target="_blank" rel="noopener">대안: Parcheggio Russo</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Luna+Rossa+Amalfi&amp;waypoints=Vietri+sul+Mare&amp;travelmode=driving" target="_blank" rel="noopener">도로 통제 시: Vietri 경유 아말피</a></li>
+    <li data-place-ids="200">11:40~13:15 라벨로 빌라 루폴로 정원과 광장 · 성탄절은 13:00 입장 마감, 13:30 종료 · 11:30까지 포지타노를 떠나지 못하면 생략 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=40.6492444,14.6105417&amp;travelmode=driving" target="_blank" rel="noopener">내비: 라벨로 광장 주차장</a></li>
+    <li data-place-ids="190">13:30~15:15 아말피에서 준비한 간편식 점심과 중심부 산책 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Luna+Rossa+Amalfi&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Luna Rossa</a></li>
+    <li>15:15 아말피에서 다음 목적지 결정 · 15:30 전에 출발할 수 있고 SS163이 열려 있으면 소렌토 · 늦거나 피곤하면 늦어도 16:00에 출발해 나폴리로 바로 복귀 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parkinstation+Corso+Meridionale+Napoli&amp;waypoints=Vietri+sul+Mare&amp;travelmode=driving" target="_blank" rel="noopener">바로 복귀: Vietri 경유 Parkinstation</a></li>
+    <li data-place-ids="205" data-priority="optional">16:15~18:15 소렌토 타소 광장 트리와 크리스마스 조명 산책 · 늦어도 19:30 ZTL 시작 전에 출발 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Comunale+Achille+Lauro+Sorrento&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parcheggio Achille Lauro</a> <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Stinga+Sorrento&amp;travelmode=driving" target="_blank" rel="noopener">대안: Parcheggio Stinga</a></li>
+    <li>19:05 전후 Corso Meridionale Parkinstation 2층 지정 주차면·Key-box에 반납 · 소렌토를 생략하면 17:00 전후 · 차를 키아이아 숙소 쪽으로 가져가지 않음 <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parkinstation+Corso+Meridionale+Napoli&amp;travelmode=driving" target="_blank" rel="noopener">내비: Parkinstation</a></li>
+    <li data-place-ids="6">19:26 전후 Piazza Garibaldi에서 Linea 2 탑승(다음 편 19:41) → Piazza Amedeo 하차 → 숙소 도보 복귀</li>
     <li data-place-ids="6">저녁은 12/24에 사 둔 음식으로 숙소에서 해결하고 휴식 · 문 연 피자집이 보이면 현장 선택(예약 없음) · 다음 날 09:30 출발</li>
   </ul>
   <details class="day-details" open>
@@ -178,12 +179,15 @@
     <ul>
       <li>포지타노 · Parcheggio Mandara, Viale Pasitea 82 · 성탄절 영업 미확인, 전화 <a href="tel:+39089875646">+39 089 875646</a></li>
       <li>닫혀 있으면 · Parcheggio Russo, Via Cristoforo Colombo 2 · Google 지도에 24시간 영업으로 표시</li>
+      <li>라벨로 · 광장 바로 아래 주차장, Rampa Gambardella · 빌라 루폴로 어른 €8, 5~12세 €6, 현장 구매</li>
       <li>아말피 · Parcheggio Luna Rossa, Via Pantaleone Comite 35 · 12/25 시간당 €3, 첫 1시간은 €1 추가 · 높이 2m 초과, 가스 차량 불가</li>
-      <li>반납 · Vietri sul Mare를 경유지로 넣고 Parkinstation, Corso Meridionale</li>
+      <li>소렌토 · Parcheggio Comunale Achille Lauro, Via Correale 25 · 성탄절 영업 미확인, 전화 <a href="tel:+390818773022">+39 081 877 3022</a> · 대안 Parcheggio Stinga, Via degli Aranci 25는 Google 지도에 24시간 영업으로 표시</li>
+      <li>소렌토 중심부 ZTL은 휴일 10:00~13:00, 19:30~다음 날 04:00(현지 보도 기준)</li>
+      <li>반납 · Parkinstation, Corso Meridionale · 아말피에서 바로 돌아올 때만 Vietri sul Mare를 경유지로 입력</li>
       <li>포지타노 ZTL은 5인승 이하 승용차 요금 없음(민간 안내 기준) · 6인승 이상으로 바뀌면 온라인 등록·결제 필요</li>
-      <li>SS163 피아노 디 소렌토–포지타노 구간은 황색 이상 기상경보 때 통제 · 출발 직전 확인하고, 막혔으면 Vietri 경유로 아말피부터 방문</li>
+      <li>SS163 피아노 디 소렌토–포지타노 구간은 황색 이상 기상경보 때 통제 · 출발 직전 확인하고, 막혔으면 Vietri 경유로 라벨로·아말피부터 방문하고 소렌토는 생략</li>
     </ul>
-    <p>확인일 2026-12-24 · 도로 상황은 12/25 출발 직전 재확인 · <a href="https://www.noleggiare.it/en/car-rental-service-at-napoli-centrale-railway-station/" target="_blank" rel="noopener">Noleggiare 사무실·주차장 안내</a> · <a href="https://sistema-amalfi.it/pagina.asp?a=1575" target="_blank" rel="noopener">Luna Rossa 공식 요금</a></p>
+    <p>확인일 2026-12-24~25 · 도로 상황은 12/25 출발 직전과 아말피 출발 전 재확인 · <a href="https://www.fondazioneravello.com/villa-rufolo/" target="_blank" rel="noopener">빌라 루폴로 성탄절 운영</a> · <a href="https://www.noleggiare.it/en/car-rental-service-at-napoli-centrale-railway-station/" target="_blank" rel="noopener">Noleggiare 사무실·주차장 안내</a> · <a href="https://sistema-amalfi.it/pagina.asp?a=1575" target="_blank" rel="noopener">Luna Rossa 공식 요금</a></p>
   </details>
   <details class="day-details">
     <summary>렌터카·성탄절 운영 확인 더보기</summary>
@@ -191,8 +195,8 @@
       <li>Noleggiare 중앙역점의 성탄절 08:00 개점은 지점 메일로 확정(12/13)</li>
       <li>Linea 2 승차권은 역에서 가족 4장 구매 후 종이 승차권 인증. 왕복 모두 지하철 이용</li>
       <li>가는 방향 San Giovanni-Barra 방면, 돌아오는 방향 Campi Flegrei·Pozzuoli 방면</li>
-      <li>12/25 Linea 2 시각(12/24 Trenitalia 예매 화면 확인) · 가는 편 07:03·07:11·07:18·07:35 출발, 13분 소요 · 오는 편 17:04~18:34 사이 7~23분 간격, 11분 소요 · 당일 지연·취소는 출발 전 Trenitalia 앱에서 확인</li>
-      <li>A3 통행료는 거리와 관계없이 1회 €2.30 · 갈 때 나폴리 쪽 Barra, 올 때 Nocera Inferiore 요금소 · 현금 차로 이용, 노란색 Telepass 전용 차로는 진입 금지(12/24 확인)</li>
+      <li>12/25 Linea 2 시각(12/24~25 Trenitalia 예매 화면 확인) · 가는 편 07:03·07:11·07:18·07:35 출발, 13분 소요 · 오는 편 17:04~18:34 사이 7~23분 간격, 19:11·19:26·19:41·19:56·20:11 이후 20:49까지 7~8분 간격, 11분 소요 · 당일 지연·취소는 출발 전 Trenitalia 앱에서 확인</li>
+      <li>A3 통행료는 거리와 관계없이 1회 €2.30 · 갈 때 나폴리 쪽 Barra, Vietri 쪽에서 올 때 Nocera Inferiore 요금소 · 소렌토에서 오면 Castellammare 쪽에서 A3 진입 · 현금 차로 이용, 노란색 Telepass 전용 차로는 진입 금지(12/24 확인)</li>
       <li>반납은 Corso Meridionale의 Parkinstation 2층 지정 주차면과 Key-box 이용 · 주차장은 01:00까지 운영(10/11 지점 회신)</li>
       <li>2025년 성탄절에는 이탈리아 주요 슈퍼마켓 체인 대부분이 휴무였고 일부 Conad·Carrefour Express 매장만 영업했다는 보도가 있음 · 25일 저녁거리는 24일에 구매</li>
       <li>무인 반납 시 차량 외관·휠·실내·연료·주차면·열쇠 투입을 사진과 영상으로 기록</li>

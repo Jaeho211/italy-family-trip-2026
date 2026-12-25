@@ -60,3 +60,4 @@
 | CAR-006 | 아말피 주차장 요금 | Parcheggio Luna Rossa | Sistema Amalfi | 공식 요금 안내 | 12/25 시간당 €3·첫 1시간 €1 추가 확인 | 2026-12-24 | 현장 | [원문](https://sistema-amalfi.it/pagina.asp?a=1575) |
 | CAR-007 | A3 고속도로 통행료 | Calcolatore Pedaggi | Salerno Pompei Napoli S.p.A. | 운영사 공식 요금 | 승용차 1회 €2.30 확인 | 2026-12-24 | 현장 | [원문](https://salernopompeinapolispa.it/calcolatore-pedaggi2/) |
 | TRN-004 | 12/25 Linea 2 시각 | Acquista biglietto | Trenitalia | 공식 예매 화면 | Piazza Amedeo 07:18·07:35 출발 확인 | 2026-12-24 | 12/25 출발 직전 | [원문](https://www.lefrecce.it/) |
+| RAV-001 | 빌라 루폴로 성탄절 운영 | Villa Rufolo | Fondazione Ravello | 공식 안내 | 12/25 마지막 입장 13:00·13:30 종료 확인 | 2026-12-25 | — | [원문](https://www.fondazioneravello.com/villa-rufolo/) |

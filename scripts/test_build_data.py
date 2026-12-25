@@ -127,10 +127,17 @@ class BuildDataTest(unittest.TestCase):
 
     def test_amalfi_navigation(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-25')
-        nav = {step['places'][0] if step['places'] else None: step['nav'] for step in day['steps'] if 'nav' in step}
+        nav = {step['places'][0]: step['nav'] for step in day['steps'] if 'nav' in step and step['places']}
+        order = [pid for step in day['steps'] for pid in step['places'] if pid in (180, 190, 200, 205)]
+        self.assertEqual(order, [180, 200, 190, 205])
+        self.assertEqual(day['placePriorities']['205'], 'optional')
+        self.assertEqual(day['placePriorities']['200'], 'main')
         self.assertEqual([n['label'] for n in nav[180]], ['내비: Parcheggio Mandara', '대안: Parcheggio Russo', '도로 통제 시: Vietri 경유 아말피'])
         self.assertIn('Parcheggio+Luna+Rossa+Amalfi&travelmode', nav[190][0]['url'])
-        self.assertIn('waypoints=Vietri+sul+Mare', nav[None][0]['url'])
+        self.assertIn('Achille+Lauro', nav[205][0]['url'])
+        returns = [n['url'] for step in day['steps'] if not step['places'] for n in step.get('nav', [])]
+        self.assertIn('waypoints=Vietri+sul+Mare', returns[0])
+        self.assertNotIn('waypoints', returns[1])
         for step in day['steps']:
             self.assertNotIn('내비:', step['text'])
         self.assertIn('Binario Calmo', day['steps'][1]['text'])

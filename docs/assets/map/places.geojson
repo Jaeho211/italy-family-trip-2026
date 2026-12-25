@@ -1176,9 +1176,9 @@
           "amalfi"
         ],
         "dates": [
-          "12/25 조건부"
+          "12/25 포지타노 다음"
         ],
-        "note": "날씨·주차·남은 시간이 모두 충분할 때만 추가",
+        "note": "빌라 루폴로 성탄절 13:00 입장 마감, 13:30 종료",
         "googleQuery": "Villa Rufolo Ravello",
         "sort": 200
       },
@@ -1187,6 +1187,31 @@
         "coordinates": [
           14.61153,
           40.64912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "소렌토·타소 광장",
+        "description": "나폴리만을 바라보는 절벽 위 도시의 중심 광장으로, 겨울에는 대형 트리와 거리 조명이 켜져요.",
+        "group": "amalfi",
+        "region": "amalfi",
+        "groups": [
+          "amalfi"
+        ],
+        "dates": [
+          "12/25 선택"
+        ],
+        "note": "아말피를 15:30 전에 떠나고 SS163이 열려 있을 때만 추가",
+        "googleQuery": "Piazza Tasso Sorrento",
+        "sort": 205
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.37565,
+          40.62623
         ]
       }
     },
