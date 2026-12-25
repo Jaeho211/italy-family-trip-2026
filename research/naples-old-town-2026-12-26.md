@@ -8,6 +8,7 @@
 
 - 산텔모 성을 제외한다.
 - 톨레도역에서 Linea 1로 Vanvitelli에 올라가 키아이아 푸니쿨라로 내려온다. Montesanto–Linea 2 복귀는 근거로만 남기고 일정에는 적지 않는다.
+- 구경 사이에 커피와 젤라토를 넣고, 오후에 숙소에서 쉰 뒤 17:00 Via dei Mille를 산책한다.
 - Galleria Umberto I와 Piazza del Plebiscito는 12/24에 다녀와서 제외한다.
 - 성당 관람이 매일 두세 곳씩 이어져 12/26에는 나폴리 대성당 한 곳만 들른다. Santa Chiara·Gesù Nuovo 내부는 제외한다.
 - 저녁은 예약하지 않는다. 숙소 근처 식당에 가 보고 자리가 없으면 포장한다.
@@ -30,6 +31,9 @@
 - **도보(Google Maps):** Vanvitelli → Cimarosa 100m·1분, Parco Margherita → 숙소 350m·4분, Toledo → Montesanto 650m·9분.
 - **푸니쿨라·Vanvitelli역 표시용 좌표:** Google Maps 길찾기 주소의 좌표를 사용한다.
 - **Montesanto역 표시용 좌표:** Google Maps Plus Code `8FHVR6WW+V7` 환산값(lat 40.8472, lon 14.2457). 실제 출입구는 길찾기로 확인한다.
+- **커피·젤라토 (Google Maps, 12/25 확인):** Caffetteria San Gennaro(Via Duomo 175) 토요일 06:00~23:30, Mennella Il Gelato(Via Toledo 110) 토요일 10:00~다음 날 02:00. 두 곳 모두 공휴일 특별 영업시간 표시가 없다. 표시용 좌표도 Google Maps 값이다.
+- **보메로 카페 12/26 특별 영업시간 (Google Maps):** Bellavia·Guatemala Cafe' 14:30 종료, Stairs Coffee Shop 14:00~18:00 휴점.
+- **Via dei Mille 조명:** 12/6부터 켜는 크리스마스 조명 거리에 포함된다는 [현지 매체 안내](https://www.napolike.it/luci-natale-napoli-accensione-6-dicembre-2026)가 있다. 숙소 → Via dei Mille 40 → Pizza 3.0 Ciro Cascella는 도보 700m, 10분(Google Maps).
 - **대성당 공휴일 미사:** 09:00, 11:00, 12:30, 18:30이라는 관광 안내가 있다. 공식 공지로는 확인하지 못했다.
 
 ## 추론
@@ -39,5 +43,5 @@
 
 ## 미확인
 
-- 산 그레고리오 아르메노 공방과 피자 가게(Sorbillo·Di Matteo), 저녁 후보 식당의 12/26 실제 영업
+- 산 그레고리오 아르메노 공방과 피자 가게(Sorbillo·Di Matteo), 커피·젤라토 가게, 저녁 후보 식당의 12/26 실제 영업
 - 산 젠나로 예배당 입장료: 무료라는 안내와 유료 예약이라는 안내가 엇갈린다.

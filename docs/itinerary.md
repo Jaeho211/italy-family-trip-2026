@@ -211,16 +211,19 @@
   <h3>12월 26일 토요일 · 나폴리 구시가지와 톨레도역</h3>
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
   <span class="status tentative">가족 자유관광</span><span class="status recheck">강풍 주의보 · 26일 20:00까지</span><span class="status recheck">지하철·푸니쿨라·식당 당일 확인</span>
-  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → Via Toledo·톨레도 지하철역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소</p>
+  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 커피 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → 젤라토 → Via Toledo·톨레도 지하철역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소 휴식 → Via dei Mille 저녁 산책</p>
   <ul>
     <li data-place-ids="90,94">09:30 키아이아 숙소 출발 → Piazza Amedeo역에서 09:50 Linea 2로 Piazza Cavour 이동(09:57 도착) · 놓치면 10:05 · 출발 전 Trenitalia 앱에서 운행 확인</li>
     <li data-place-ids="122">10:10~10:40 나폴리 대성당 · 산 젠나로 예배당 위주로 짧게 관람하고 11시 미사 전에 나오기 · 오늘 들르는 성당은 이곳뿐이에요</li>
-    <li data-place-ids="124">10:50~11:40 산 그레고리오 아르메노 크리스마스 거리 · 많이 붐비니 아이들 손 잡기 · 공방 개별 영업 미확인</li>
-    <li data-meal-id="1226-lunch">11:45 전후 점심 피자 · Sorbillo가 여는 12:00 전에 줄 서기 · 닫혔거나 대기가 길면 Di Matteo</li>
-    <li data-place-ids="130">13:00 전후 Spaccanapoli 산책과 간식 → 톨레도역까지 천천히 걷기</li>
-    <li data-place-ids="140,142">13:45 전후 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상</li>
-    <li data-place-ids="143">14:14 톨레도역에서 Linea 1로 Vanvitelli 이동(약 11분) · 놓치면 14:23 · 시간이 남으면 보메로 상점가에서 간식</li>
-    <li data-place-ids="144,146,6">14:35 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 14:50 전후 숙소에서 휴식</li>
+    <li data-place-ids="123">10:40~11:00 커피 한 잔 · Caffetteria San Gennaro(대성당 바로 아래쪽) · 아이들은 럼이 든 바바(Babà) 말고 스폴리아텔라(Sfogliatella)</li>
+    <li data-place-ids="124">11:05~11:40 산 그레고리오 아르메노 크리스마스 거리 · 많이 붐비니 아이들 손 잡기 · 공방 개별 영업 미확인</li>
+    <li data-meal-id="1226-lunch">11:45 전후 점심 피자 · Sorbillo가 여는 12:00 전에 줄 서기</li>
+    <li data-place-ids="130">13:00 전후 Spaccanapoli 산책 → Via Toledo까지 천천히 걷기</li>
+    <li data-place-ids="141">13:40 전후 젤라토 · Mennella Il Gelato(Via Toledo 110)</li>
+    <li data-place-ids="140,142">14:00 전후 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상</li>
+    <li data-place-ids="143">14:23 톨레도역에서 Linea 1로 Vanvitelli 이동(약 11분)</li>
+    <li data-place-ids="144,146,6">14:40 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 15:00 전후 숙소에서 2시간 휴식</li>
+    <li data-place-ids="147">17:00~18:30 Via dei Mille 크리스마스 조명 산책 · 숙소에서 걸어서 다녀오고 저녁 식당으로 이동</li>
     <li>19:00 전후 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
@@ -230,6 +233,7 @@
       <li>산텔모 성은 제외(12/25 결정) · 토요일 정규 운영일이지만 악천후에는 닫을 수 있고, 열더라도 언덕 위 전망대라 바람이 셈</li>
       <li>Galleria Umberto I·Piazza del Plebiscito는 12/24에 다녀와서 제외 · Santa Chiara·Gesù Nuovo는 성당을 줄이려고 내부 관람 제외</li>
       <li>산세베로 예배당은 12/26~31 일반 입장 매진(12/25 확인)</li>
+      <li>카페·젤라테리아 시간은 Google Maps의 토요일 영업시간 기준 · Caffetteria San Gennaro 06:00~23:30, Mennella Il Gelato 10:00~다음 날 02:00 · 공휴일 특별 영업시간은 미확인(12/25)</li>
       <li>Linea 1·키아이아 푸니쿨라는 12/26 밤까지 연장 운행 공지(12/25 확인) · 강풍이나 고장으로 멈출 수 있음 · 터널 구간이 많아 전망보다 타는 재미로 이용</li>
       <li>Linea 1·2 시각은 12/25 Google Maps 시간표 기준 · 공휴일 변경·취소는 출발 직전 Google Maps와 Trenitalia 앱에서 확인</li>
       <li>대성당은 토요일 08:30~13:30 개방 안내(12/25 확인) · 공휴일 11시 미사 시각은 비공식 안내라 현장 확인</li>

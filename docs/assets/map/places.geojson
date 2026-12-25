@@ -740,6 +740,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Caffetteria San Gennaro",
+        "description": "나폴리 대성당에서 가까운 카페로, 커피와 나폴리 전통 과자를 먹으며 쉬기 좋아요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 10:40~11:00 커피"
+        ],
+        "note": "Google Maps 토요일 영업시간 기준 · 공휴일 영업은 미확인",
+        "googleQuery": "Caffetteria San Gennaro Via Duomo 175 Napoli",
+        "sort": 123
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.259544,
+          40.85165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "산 그레고리오 아르메노 크리스마스 거리",
         "description": "예수 탄생 장면을 만드는 미니어처와 인형 공방이 모인 나폴리의 유명한 크리스마스 거리예요.",
         "group": "naples",
@@ -748,7 +773,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 10:50~11:40 자유 산책"
+          "12/26 11:05~11:40 자유 산책"
         ],
         "note": "프레세페 미니어처 공방 거리 · 12/26 공휴일 개별 상점 영업 미확인",
         "googleQuery": "Via San Gregorio Armeno Napoli",
@@ -775,7 +800,7 @@
         "dates": [
           "12/26 13:00 전후 산책"
         ],
-        "note": "점심 뒤 간식을 먹으며 톨레도역까지 자유 산책",
+        "note": "점심 뒤 Via Toledo까지 자유 산책",
         "googleQuery": "Spaccanapoli Naples",
         "sort": 130
       },
@@ -848,7 +873,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 13:45 전후"
+          "12/26 14:00 전후"
         ],
         "note": "톨레도 지하철역 내부 관람과 연결",
         "googleQuery": "Via Toledo Naples",
@@ -865,6 +890,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Mennella Il Gelato (Via Toledo)",
+        "description": "비아 톨레도에 있는 젤라토 가게로, 톨레도 지하철역으로 가는 길에 들러요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 13:40 전후 젤라토"
+        ],
+        "note": "Google Maps 토요일 영업시간 기준 · 공휴일 영업은 미확인",
+        "googleQuery": "Mennella Il Gelato Via Toledo 110 Napoli",
+        "sort": 141
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.249114,
+          40.843612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "톨레도 지하철역 (Linea 1)",
         "description": "푸른 모자이크와 빛을 활용한 예술적인 지하철역으로, 에스컬레이터 주변 공간이 유명해요.",
         "group": "naples",
@@ -873,7 +923,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 13:45 전후 · 역 개방 시"
+          "12/26 14:00 전후 · 역 개방 시"
         ],
         "note": "푸른 모자이크와 에스컬레이터 내부 관람 · 관람 뒤 Linea 1로 Vanvitelli 이동",
         "googleQuery": "Toledo Metro Station Napoli",
@@ -898,7 +948,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:25 전후"
+          "12/26 14:35 전후"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Vanvitelli metro Napoli",
@@ -923,7 +973,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:35 전후"
+          "12/26 14:40 전후"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Funicolare di Chiaia Cimarosa Napoli",
@@ -948,7 +998,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:40 전후"
+          "12/26 14:50 전후"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Funicolare di Chiaia Parco Margherita Napoli",
@@ -959,6 +1009,31 @@
         "coordinates": [
           14.234698,
           40.83806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Via dei Mille",
+        "description": "숙소에서 가까운 키아이아의 쇼핑 거리로, 크리스마스 조명을 보며 걷기 좋아요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 17:00~18:30 저녁 산책"
+        ],
+        "note": "거리 산책 · 상점 공휴일 영업은 미확인",
+        "googleQuery": "Via dei Mille Napoli",
+        "sort": 147
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.238687,
+          40.836877
         ]
       }
     },

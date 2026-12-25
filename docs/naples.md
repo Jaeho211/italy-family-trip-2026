@@ -47,24 +47,28 @@
 
 <span class="status tentative">가족 자유관광</span><span class="status recheck">강풍 주의보 · 26일 20:00까지</span><span class="status recheck">지하철·푸니쿨라·식당 당일 확인</span>
 
-Santo Stefano 공휴일입니다. 성당은 **나폴리 대성당 한 곳만** 짧게 보고, 크리스마스 거리와 피자, **톨레도 지하철역 내부**까지 즐긴 뒤 **키아이아 푸니쿨라**를 타고 내려와 일찍 쉽니다. 다음 날 폼페이 출발이 07:00 전후라 저녁도 숙소 근처에서 해결합니다.
+Santo Stefano 공휴일입니다. 성당은 **나폴리 대성당 한 곳만** 짧게 보고, 크리스마스 거리와 피자, **톨레도 지하철역 내부**까지 즐긴 뒤 **키아이아 푸니쿨라**를 타고 내려와 숙소에서 2시간 쉽니다. 구경 사이에 커피와 젤라토를 한 번씩 먹고, 저녁에는 **Via dei Mille** 조명 거리를 걷습니다. 다음 날 폼페이 출발이 07:00 전후라 저녁도 숙소 근처에서 해결합니다.
 
-<p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 산 그레고리오 아르메노 → 피자 점심 → Spaccanapoli → Via Toledo·Toledo역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소</p>
+<p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 커피 → 산 그레고리오 아르메노 → 피자 점심 → Spaccanapoli → 젤라토 → Via Toledo·Toledo역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소 휴식 → Via dei Mille 저녁 산책</p>
 
 1. **09:30** 숙소 출발 · Piazza Amedeo 09:50 Linea 2 → Piazza Cavour 09:57 (놓치면 10:05)
 2. **10:10~10:40** [나폴리 대성당](https://www.google.com/maps/search/?api=1&query=Duomo+di+Napoli){ target="_blank" rel="noopener" } · 산 젠나로 예배당 위주, 11시 미사 전에 나오기
-3. **10:50~11:40** 산 그레고리오 아르메노 크리스마스 거리 자유 산책 · 공방 영업은 미확인
-4. **11:45 전후** 점심 피자 · Sorbillo 12:00 개점 전에 줄 서기, 닫혔거나 대기가 길면 Di Matteo
-5. **13:00 전후** Spaccanapoli 산책과 간식
-6. **13:45 전후** Via Toledo → [톨레도 지하철역](https://www.google.com/maps/search/?api=1&query=Stazione+Toledo+Napoli){ target="_blank" rel="noopener" } 푸른 내부·에스컬레이터 구경
-7. **14:14** Toledo에서 Linea 1로 Vanvitelli 이동(놓치면 14:23) → 100m 걸어 [Cimarosa역](https://www.google.com/maps/search/?api=1&query=Funicolare+di+Chiaia+Cimarosa+Napoli){ target="_blank" rel="noopener" }
-8. **14:35 전후** 키아이아 푸니쿨라로 Parco Margherita까지 내려가기 → 도보 4분 → 숙소 휴식
-9. **19:00 전후** 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장
+3. **10:40~11:00** 커피 · [Caffetteria San Gennaro](https://www.google.com/maps/search/?api=1&query=Caffetteria+San+Gennaro+Via+Duomo+175+Napoli){ target="_blank" rel="noopener" }
+4. **11:05~11:40** 산 그레고리오 아르메노 크리스마스 거리 자유 산책 · 공방 영업은 미확인
+5. **11:45 전후** 점심 피자 · Sorbillo 12:00 개점 전에 줄 서기
+6. **13:00 전후** Spaccanapoli 산책
+7. **13:40 전후** 젤라토 · [Mennella Il Gelato](https://www.google.com/maps/search/?api=1&query=Mennella+Il+Gelato+Via+Toledo+110+Napoli){ target="_blank" rel="noopener" }
+8. **14:00 전후** Via Toledo → [톨레도 지하철역](https://www.google.com/maps/search/?api=1&query=Stazione+Toledo+Napoli){ target="_blank" rel="noopener" } 푸른 내부·에스컬레이터 구경
+9. **14:23** Toledo에서 Linea 1로 Vanvitelli 이동 → 100m 걸어 [Cimarosa역](https://www.google.com/maps/search/?api=1&query=Funicolare+di+Chiaia+Cimarosa+Napoli){ target="_blank" rel="noopener" }
+10. **14:40 전후** 키아이아 푸니쿨라로 Parco Margherita까지 내려가기 → 도보 4분 → 15:00 전후 숙소에서 2시간 휴식
+11. **17:00~18:30** [Via dei Mille](https://www.google.com/maps/search/?api=1&query=Via+dei+Mille+Napoli){ target="_blank" rel="noopener" } 크리스마스 조명 산책
+12. **19:00 전후** 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장
 
 - 나폴리시가 12/25 20:00~12/26 20:00 강풍·파도 주의보를 내고 시내 공원과 공공 해변을 닫습니다(12/25 확인). 나무와 높은 구조물 근처를 조심하고 해안 산책은 하지 않습니다.
 - **산텔모 성은 제외**합니다(12/25 결정). 토요일은 정규 운영일(08:30~18:30, 마지막 입장 17:30)이지만 악천후에는 닫을 수 있고, 열더라도 언덕 위 전망대라 바람이 셉니다.
 - Galleria Umberto I·Piazza del Plebiscito는 12/24에 다녀와서 제외합니다. Santa Chiara·Gesù Nuovo 내부, Castel Nuovo·San Carlo·왕궁 외관과 산 마르티노 박물관도 넣지 않습니다.
 - 산세베로 예배당은 12/26~31 일반 입장이 매진입니다(12/25 공식 예매 화면 확인).
+- 카페·젤라테리아 시간은 Google Maps의 토요일 영업시간 기준이며 공휴일 특별 영업시간은 미확인입니다(12/25).
 - Linea 1·2 시각은 12/25 Google Maps 시간표 기준입니다. 공휴일 변경·취소는 출발 직전 Google Maps와 Trenitalia 앱에서 확인합니다.
 
 [나폴리시 강풍 주의보](https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/){ target="_blank" rel="noopener" } · [산텔모 성 공식 운영 안내](https://cultura.gov.it/luogo/castel-sant-elmo-e-museo-del-novecento-a-napoli){ target="_blank" rel="noopener" } · [나폴리 대성당 안내](https://cultura.regione.campania.it/web/via-duomo-strada-dei-musei/duomo-di-napoli){ target="_blank" rel="noopener" } · [변경 근거](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-old-town-2026-12-26.md){ target="_blank" rel="noopener" }
