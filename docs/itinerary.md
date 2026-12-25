@@ -210,8 +210,8 @@
 <div class="day-card" id="day-1226">
   <h3>12월 26일 토요일 · 나폴리 구시가지와 톨레도역</h3>
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
-  <span class="status tentative">가족 자유관광</span><span class="status recheck">강풍 경보 · 26일 20:00까지</span><span class="status recheck">Linea 2·식당 영업 당일 확인</span>
-  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → Via Toledo·톨레도 지하철역 → Montesanto → Piazza Amedeo → 숙소</p>
+  <span class="status tentative">가족 자유관광</span><span class="status recheck">강풍 주의보 · 26일 20:00까지</span><span class="status recheck">지하철·푸니쿨라·식당 당일 확인</span>
+  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → Via Toledo·톨레도 지하철역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소</p>
   <ul>
     <li data-place-ids="90,94">09:30 키아이아 숙소 출발 → Piazza Amedeo역에서 09:50 Linea 2로 Piazza Cavour 이동(09:57 도착) · 놓치면 10:05 · 출발 전 Trenitalia 앱에서 운행 확인</li>
     <li data-place-ids="122">10:10~10:40 나폴리 대성당 · 산 젠나로 예배당 위주로 짧게 관람하고 11시 미사 전에 나오기 · 오늘 들르는 성당은 이곳뿐이에요</li>
@@ -219,21 +219,24 @@
     <li data-meal-id="1226-lunch">11:45 전후 점심 피자 · Sorbillo가 여는 12:00 전에 줄 서기 · 닫혔거나 대기가 길면 Di Matteo</li>
     <li data-place-ids="130">13:00 전후 Spaccanapoli 산책과 간식 → 톨레도역까지 천천히 걷기</li>
     <li data-place-ids="140,142">13:45 전후 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상</li>
-    <li data-place-ids="96,90,6">14:10 전후 Montesanto역까지 도보 약 10분 → Linea 2로 Piazza Amedeo 복귀(2분, 14:20·14:28·14:35 출발) → 14:45 전후 숙소에서 휴식</li>
+    <li data-place-ids="143">14:14 톨레도역에서 Linea 1로 Vanvitelli 이동(약 11분) · 놓치면 14:23 · 시간이 남으면 보메로 상점가에서 간식</li>
+    <li data-place-ids="144,146,6">14:35 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 14:50 전후 숙소에서 휴식</li>
+    <li data-place-ids="96,90" data-priority="optional">대안 · 피곤하면 톨레도역에서 Montesanto역까지 10분 걸어 Linea 2로 Piazza Amedeo 복귀 · 키아이아 푸니쿨라가 멈췄으면 Via Morghen에서 Montesanto행 푸니쿨라(당일 운행 미확인)로 내려와 같은 Linea 2 이용</li>
     <li>19:00 전후 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
-    <summary>강풍 경보·교통·제외한 곳 더보기</summary>
+    <summary>강풍 주의보·교통·제외한 곳 더보기</summary>
     <ul>
-      <li>나폴리시 강풍·파도 경보: 12/25 20:00~12/26 20:00 · 시내 공원과 공공 해변 폐쇄(12/25 확인) · 나무와 높은 구조물 근처를 조심하고 해안 산책은 하지 않기 · 아침에 바람이 많이 세면 출발을 늦추기</li>
+      <li>나폴리시 강풍·파도 주의보: 12/25 20:00~12/26 20:00 · 시내 공원과 공공 해변 폐쇄(12/25 확인) · 나무와 높은 구조물 근처를 조심하고 해안 산책은 하지 않기 · 아침에 바람이 많이 세면 출발을 늦추기</li>
       <li>산텔모 성은 제외(12/25 결정) · 토요일 정규 운영일이지만 악천후에는 닫을 수 있고, 열더라도 언덕 위 전망대라 바람이 셈</li>
       <li>Galleria Umberto I·Piazza del Plebiscito는 12/24에 다녀와서 제외 · Santa Chiara·Gesù Nuovo는 성당을 줄이려고 내부 관람 제외</li>
       <li>산세베로 예배당은 12/26~31 일반 입장 매진(12/25 확인)</li>
-      <li>Linea 2 시각은 12/25 Google Maps 시간표 기준 · 공휴일 변경·취소는 출발 직전 Trenitalia 앱에서 확인</li>
+      <li>Linea 1·키아이아 푸니쿨라는 12/26 밤까지 연장 운행 공지(12/25 확인) · 강풍이나 고장으로 멈출 수 있음 · 터널 구간이 많아 전망보다 타는 재미로 이용</li>
+      <li>Linea 1·2 시각은 12/25 Google Maps 시간표 기준 · 공휴일 변경·취소는 출발 직전 Google Maps와 Trenitalia 앱에서 확인</li>
       <li>대성당은 토요일 08:30~13:30 개방 안내(12/25 확인) · 공휴일 11시 미사 시각은 비공식 안내라 현장 확인</li>
       <li>톨레도역은 관람 시설이 아닌 ANM Linea 1 역이라 출입은 운영·승차권 조건에 따름</li>
     </ul>
-    <p><a href="https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/" target="_blank" rel="noopener">나폴리시 강풍 경보</a> · <a href="https://www.trenitalia.com/it/regionale/campania/metro-napoli.html" target="_blank" rel="noopener">Trenitalia Linea 2</a> · <a href="https://cultura.regione.campania.it/web/via-duomo-strada-dei-musei/duomo-di-napoli" target="_blank" rel="noopener">나폴리 대성당 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-old-town-2026-12-26.md" target="_blank" rel="noopener">변경 근거</a></p>
+    <p><a href="https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/" target="_blank" rel="noopener">나폴리시 강풍 주의보</a> · <a href="https://www.trenitalia.com/it/regionale/campania/metro-napoli.html" target="_blank" rel="noopener">Trenitalia Linea 2</a> · <a href="https://www.comune.napoli.it/novita/anm-il-servizio-previsto-in-occasione-del-periodo-delle-festivita/" target="_blank" rel="noopener">ANM 연말 운행 공지</a> · <a href="https://cultura.regione.campania.it/web/via-duomo-strada-dei-musei/duomo-di-napoli" target="_blank" rel="noopener">나폴리 대성당 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-old-town-2026-12-26.md" target="_blank" rel="noopener">변경 근거</a></p>
   </details>
 </div>
 

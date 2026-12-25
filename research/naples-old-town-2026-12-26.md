@@ -1,19 +1,21 @@
 # 나폴리 구시가지·톨레도역 · 2026년 12월 26일
 
 - **조사일:** 2026-12-25
-- **재확인 시점:** 12/26 출발 직전(Linea 2 운행, 강풍 경보, 식당 영업)
+- **재확인 시점:** 12/26 출발 직전(Linea 2 운행, 강풍 주의보, 식당 영업)
 - 현재 실행안은 이 문서와 `docs/itinerary.md`를 따른다. `toledo-santelmo-2026-11-22.md`의 산텔모 성 선택 코스는 더 이상 사용하지 않는다.
 
 ## 사용자 결정 (2026-12-25)
 
 - 산텔모 성을 제외한다.
+- 톨레도역에서 Linea 1로 Vanvitelli에 올라가 키아이아 푸니쿨라로 내려온다. Montesanto–Linea 2 복귀는 대안으로 둔다.
 - Galleria Umberto I와 Piazza del Plebiscito는 12/24에 다녀와서 제외한다.
 - 성당 관람이 매일 두세 곳씩 이어져 12/26에는 나폴리 대성당 한 곳만 들른다. Santa Chiara·Gesù Nuovo 내부는 제외한다.
 - 저녁은 예약하지 않는다. 숙소 근처 식당에 가 보고 자리가 없으면 포장한다.
 
 ## 공식 확인
 
-- **강풍·파도 경보:** 12/25 20:00~12/26 20:00. 북동풍이 강하고 돌풍이 불 수 있다. 시내 공원과 공공 해변을 닫는다. 박물관·성·대중교통은 언급하지 않는다. [나폴리시 공지](https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/)
+- **강풍·파도 주의보:** 12/25 20:00~12/26 20:00. 북동풍이 강하고 돌풍이 불 수 있다. 시내 공원과 공공 해변을 닫는다. 박물관·성·대중교통은 언급하지 않는다. [나폴리시 공지](https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/)
+- **Linea 1·키아이아 푸니쿨라:** 12/26 심야 연장 운행. 낮 시간 중단 안내는 없다. Montesanto 푸니쿨라는 공지에 없어 미확인이다. [나폴리시 ANM 연말 운행 공지](https://www.comune.napoli.it/novita/anm-il-servizio-previsto-in-occasione-del-periodo-delle-festivita/)
 - **산텔모 성:** 토요일 08:30~18:30, 마지막 입장 17:30, 화요일 휴관, 악천후 시 폐쇄 가능. 12/26 별도 공지는 찾지 못했다. [문화부 안내](https://cultura.gov.it/luogo/castel-sant-elmo-e-museo-del-novecento-a-napoli)
 - **나폴리 대성당:** 월~토 08:30~13:30, 14:30~19:30. [캄파니아주 문화 포털](https://cultura.regione.campania.it/web/via-duomo-strada-dei-musei/duomo-di-napoli)
 - **산세베로 예배당:** 12/26 09:00~20:30 개관, 예약 필수. 공식 예매 달력에서 일반 입장은 12/26~31 모두, 이탈리아어 가이드 투어는 12/26·27 매진이었다(12/25 20:46 확인). [공식 예매](https://ticket.museosansevero.it/eventi/ingresso/)
@@ -23,13 +25,17 @@
 - **Linea 2 (12/26 토요일, Google Maps 시간표):** 공식 Trenitalia 화면으로는 확인하지 않았다.
   - Piazza Amedeo → Piazza Cavour 7분: 09:35, 09:50, 10:05, 10:13, 10:20, 10:35
   - Montesanto → Piazza Amedeo 2분: 14:05, 14:13, 14:20, 14:28, 14:35, 14:50
-- **Toledo역 → Montesanto역:** 도보 650m, 9분(Google Maps).
+- **Linea 1 (12/26 토요일, Google Maps 시간표):** Toledo 14:05, 14:14, 14:23, 14:32 출발 → Vanvitelli 약 11분.
+- **키아이아 푸니쿨라:** 약 3분, 10분 간격이라는 관광 안내가 있다. 공식 배차 간격은 확인하지 못했다.
+- **도보(Google Maps):** Vanvitelli → Cimarosa 100m·1분, Parco Margherita → 숙소 350m·4분, Toledo → Montesanto 650m·9분.
+- **푸니쿨라·Vanvitelli역 표시용 좌표:** Google Maps 길찾기 주소의 좌표를 사용한다.
 - **Montesanto역 표시용 좌표:** Google Maps Plus Code `8FHVR6WW+V7` 환산값(lat 40.8472, lon 14.2457). 실제 출입구는 길찾기로 확인한다.
 - **대성당 공휴일 미사:** 09:00, 11:00, 12:30, 18:30이라는 관광 안내가 있다. 공식 공지로는 확인하지 못했다.
 
 ## 추론
 
-- 산텔모 성은 정규 운영일이지만 강풍 경보와 악천후 폐쇄 조항이 겹쳐 닫을 가능성이 있다. 실제 폐쇄 공지는 확인하지 못했다.
+- 바람 예보는 순간 최대 21~36km/h와 50km/h로 엇갈린다. 도심 산책은 가능하지만 언덕 위와 해안은 바람이 더 셀 것으로 본다.
+- 산텔모 성은 정규 운영일이지만 강풍 주의보와 악천후 폐쇄 조항이 겹쳐 닫을 가능성이 있다. 실제 폐쇄 공지는 확인하지 못했다.
 
 ## 미확인
 

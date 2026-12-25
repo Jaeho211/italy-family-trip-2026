@@ -24,7 +24,7 @@
 | [`roma-napoli-train-2026-12-24.md`](roma-napoli-train-2026-12-24.md) | 12월 24일 로마–나폴리 고속열차 | Frecciarossa 9527 예약 완료 / 운행 변경 재확인 |
 | [`mann-2026-12-24.md`](mann-2026-12-24.md) | 12월 24일 MANN | 운영 근거 확인 / 특별시간 재확인 |
 | [`amalfi-christmas-2026-12-25.md`](amalfi-christmas-2026-12-25.md) | 성탄절 아말피 렌터카 | Noleggiare 예약 완료 / 성탄절 수령·날씨 재확인 |
-| [`naples-old-town-2026-12-26.md`](naples-old-town-2026-12-26.md) | 12월 26일 나폴리 구시가지·톨레도역 | 강풍 경보로 산텔모 성 제외 / Linea 2·식당 영업 당일 확인 |
+| [`naples-old-town-2026-12-26.md`](naples-old-town-2026-12-26.md) | 12월 26일 나폴리 구시가지·톨레도역 | 강풍 주의보로 산텔모 성 제외, 키아이아 푸니쿨라 복귀 / 교통·식당 당일 확인 |
 | [`pompeii-2026-12-26.md`](pompeii-2026-12-26.md) | 12월 26일 폼페이 | 공식 개관일 확인 / 열차 재확인 |
 | [`napoli-sotterranea-2026-12-27.md`](napoli-sotterranea-2026-12-27.md) | 12월 27일 Napoli Sotterranea | 일반시간 확인 / 연말시간 재확인 |
 | [`naples-accommodation-confirmed-2026-08-23.md`](naples-accommodation-confirmed-2026-08-23.md) | 나폴리 키아이아 4박 숙소 | 예약 완료 / 세부주소 비공개 |

@@ -570,7 +570,7 @@
         ],
         "dates": [
           "12/25 렌터카 왕복",
-          "12/26 구시가지 왕복",
+          "12/26 구시가지 출발",
           "12/27 폼페이 왕복"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
@@ -649,7 +649,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 구시가지에서 복귀"
+          "12/26 대안 복귀 · 피곤하거나 푸니쿨라 중단 시 선택"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Montesanto Linea 2 Napoli"
@@ -900,7 +900,7 @@
         "dates": [
           "12/26 13:45 전후 · 역 개방 시"
         ],
-        "note": "푸른 모자이크와 에스컬레이터 내부 관람 · 관람 뒤 Montesanto역까지 도보 이동",
+        "note": "푸른 모자이크와 에스컬레이터 내부 관람 · 관람 뒤 Linea 1로 Vanvitelli 이동",
         "googleQuery": "Toledo Metro Station Napoli",
         "sort": 142
       },
@@ -909,6 +909,81 @@
         "coordinates": [
           14.2489,
           40.8425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vanvitelli역 (Linea 1)",
+        "description": "보메로 언덕 위 지하철 1호선 역으로, 상점가와 푸니쿨라 역이 가까워요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 14:25 전후"
+        ],
+        "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
+        "googleQuery": "Vanvitelli metro Napoli",
+        "sort": 143
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.23178,
+          40.84388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "키아이아 푸니쿨라 Cimarosa역",
+        "description": "보메로 언덕에서 키아이아로 내려가는 푸니쿨라의 위쪽 출발역이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 14:35 전후"
+        ],
+        "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
+        "googleQuery": "Funicolare di Chiaia Cimarosa Napoli",
+        "sort": 144
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.231858,
+          40.842543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "키아이아 푸니쿨라 Parco Margherita역",
+        "description": "Piazza Amedeo와 숙소에서 가까운 푸니쿨라 아래쪽 종점이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 14:40 전후"
+        ],
+        "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
+        "googleQuery": "Funicolare di Chiaia Parco Margherita Napoli",
+        "sort": 146
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.234698,
+          40.83806
         ]
       }
     },
@@ -1100,7 +1175,7 @@
         "dates": [
           "가족 방문 일정에서 제외 (2026-12-25)"
         ],
-        "note": "강풍·파도 경보로 12월 26일 해안 산책 제외",
+        "note": "강풍·파도 주의보로 12월 26일 해안 산책 제외",
         "googleQuery": "Castel dell'Ovo Naples",
         "sort": 170
       },
@@ -1125,7 +1200,7 @@
         "dates": [
           "가족 방문 일정에서 제외 (2026-12-25)"
         ],
-        "note": "강풍 경보로 제외 · 악천후에는 닫을 수 있음",
+        "note": "강풍 주의보로 제외 · 악천후에는 닫을 수 있음",
         "googleQuery": "Castel Sant'Elmo Via Tito Angelini 20/A Napoli",
         "sort": 175
       },
