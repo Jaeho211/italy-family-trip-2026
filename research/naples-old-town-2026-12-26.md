@@ -7,7 +7,7 @@
 ## 사용자 결정 (2026-12-25)
 
 - 산텔모 성을 제외한다.
-- 톨레도역에서 Linea 1로 Vanvitelli에 올라가 키아이아 푸니쿨라로 내려온다. Montesanto–Linea 2 복귀는 대안으로 둔다.
+- 톨레도역에서 Linea 1로 Vanvitelli에 올라가 키아이아 푸니쿨라로 내려온다. Montesanto–Linea 2 복귀는 근거로만 남기고 일정에는 적지 않는다.
 - Galleria Umberto I와 Piazza del Plebiscito는 12/24에 다녀와서 제외한다.
 - 성당 관람이 매일 두세 곳씩 이어져 12/26에는 나폴리 대성당 한 곳만 들른다. Santa Chiara·Gesù Nuovo 내부는 제외한다.
 - 저녁은 예약하지 않는다. 숙소 근처 식당에 가 보고 자리가 없으면 포장한다.

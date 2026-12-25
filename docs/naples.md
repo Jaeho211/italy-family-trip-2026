@@ -65,7 +65,6 @@ Santo Stefano 공휴일입니다. 성당은 **나폴리 대성당 한 곳만** �
 - **산텔모 성은 제외**합니다(12/25 결정). 토요일은 정규 운영일(08:30~18:30, 마지막 입장 17:30)이지만 악천후에는 닫을 수 있고, 열더라도 언덕 위 전망대라 바람이 셉니다.
 - Galleria Umberto I·Piazza del Plebiscito는 12/24에 다녀와서 제외합니다. Santa Chiara·Gesù Nuovo 내부, Castel Nuovo·San Carlo·왕궁 외관과 산 마르티노 박물관도 넣지 않습니다.
 - 산세베로 예배당은 12/26~31 일반 입장이 매진입니다(12/25 공식 예매 화면 확인).
-- 피곤하면 푸니쿨라 대신 [Montesanto역](https://www.google.com/maps/search/?api=1&query=Montesanto+Linea+2+Napoli){ target="_blank" rel="noopener" }까지 10분 걸어 Linea 2로 돌아옵니다. 키아이아 푸니쿨라가 멈췄으면 Via Morghen에서 Montesanto행 푸니쿨라(당일 운행 미확인)로 내려와 Linea 2를 탑니다.
 - Linea 1·2 시각은 12/25 Google Maps 시간표 기준입니다. 공휴일 변경·취소는 출발 직전 Google Maps와 Trenitalia 앱에서 확인합니다.
 
 [나폴리시 강풍 주의보](https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/){ target="_blank" rel="noopener" } · [산텔모 성 공식 운영 안내](https://cultura.gov.it/luogo/castel-sant-elmo-e-museo-del-novecento-a-napoli){ target="_blank" rel="noopener" } · [나폴리 대성당 안내](https://cultura.regione.campania.it/web/via-duomo-strada-dei-musei/duomo-di-napoli){ target="_blank" rel="noopener" } · [변경 근거](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-old-town-2026-12-26.md){ target="_blank" rel="noopener" }

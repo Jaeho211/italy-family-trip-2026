@@ -221,7 +221,6 @@
     <li data-place-ids="140,142">13:45 전후 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상</li>
     <li data-place-ids="143">14:14 톨레도역에서 Linea 1로 Vanvitelli 이동(약 11분) · 놓치면 14:23 · 시간이 남으면 보메로 상점가에서 간식</li>
     <li data-place-ids="144,146,6">14:35 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 14:50 전후 숙소에서 휴식</li>
-    <li data-place-ids="96,90" data-priority="optional">대안 · 피곤하면 톨레도역에서 Montesanto역까지 10분 걸어 Linea 2로 Piazza Amedeo 복귀 · 키아이아 푸니쿨라가 멈췄으면 Via Morghen에서 Montesanto행 푸니쿨라(당일 운행 미확인)로 내려와 같은 Linea 2 이용</li>
     <li>19:00 전후 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
