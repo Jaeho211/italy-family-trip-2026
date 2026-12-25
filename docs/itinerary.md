@@ -210,31 +210,30 @@
 <div class="day-card" id="day-1226">
   <h3>12월 26일 토요일 · 나폴리 구시가지와 톨레도역</h3>
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
-  <span class="status tentative">가족 자유관광</span><span class="status review">톨레도역 기본 · 산텔모 성 선택</span><span class="status recheck">공휴일 운영·교통 재확인</span>
-  <p class="route">Piazza Cavour → 나폴리 대성당(선택) → 산 그레고리오 아르메노 거리 → Spaccanapoli → Via Toledo → 톨레도 지하철역(기본) → [선택: Linea 1 Vanvitelli → 산텔모 성 → Funicolare Centrale] → Galleria Umberto I → Piazza del Plebiscito → 숙소</p>
+  <span class="status tentative">가족 자유관광</span><span class="status recheck">강풍 경보 · 26일 20:00까지</span><span class="status recheck">Linea 2·식당 영업 당일 확인</span>
+  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → Via Toledo·톨레도 지하철역 → Montesanto → Piazza Amedeo → 숙소</p>
   <ul>
-    <li data-place-ids="90,94">09:30~10:00 키아이아 숙소 출발 → Piazza Amedeo역에서 Linea 2로 Piazza Cavour 이동</li>
-    <li data-place-ids="122" data-priority="optional">10:30 전후 나폴리 대성당 외관 · 공휴일 전례와 내부 개방에 따라 생략 가능</li>
-    <li data-place-ids="124">11:00 전후 산 그레고리오 아르메노 크리스마스 거리 · 공방 개별 영업 미확인</li>
-    <li data-meal-id="1226-lunch">12:00 전후 문 연 피자 가게에서 점심 · 대기가 길면 다른 가게 선택</li>
-    <li data-place-ids="130,132,134" data-priority="mixed">13:00 전후 Spaccanapoli 구시가지 산책 · Santa Chiara·Gesù Nuovo 내부 관람은 선택</li>
-    <li data-place-ids="140,142">13:30~13:50 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상 · 역 개방 시 기본 코스</li>
-    <li data-place-ids="175" data-priority="optional">선택 A · 14:00 Linea 1 Toledo → Vanvitelli 이동, 언덕길 도보 → 14:30~15:30 산텔모 성 전망 관람 · 12/26 개방·날씨·지하철 운행 확인 시만 진행</li>
-    <li data-priority="optional">선택 A 복귀 · 15:45 전후 Piazza Fuga에서 Funicolare Centrale → Augusteo 하행 · 공휴일 운행 확인, 필요하면 Linea 1로 Toledo 복귀</li>
-    <li data-place-ids="150,152,160,162" data-priority="mixed">16:15 전후 Galleria Umberto I·Piazza del Plebiscito 산책(산카를로 극장·왕궁은 외관) · 산텔모 성 생략 시 14:00부터 여유 있게 방문</li>
-    <li data-place-ids="6,158,170" data-priority="mixed">16:30~17:00 Via Chiaia로 숙소 복귀 · 해안 산책은 체력·날씨가 좋을 때만 선택</li>
+    <li data-place-ids="90,94">09:30 키아이아 숙소 출발 → Piazza Amedeo역에서 09:50 Linea 2로 Piazza Cavour 이동(09:57 도착) · 놓치면 10:05 · 출발 전 Trenitalia 앱에서 운행 확인</li>
+    <li data-place-ids="122">10:10~10:40 나폴리 대성당 · 산 젠나로 예배당 위주로 짧게 관람하고 11시 미사 전에 나오기 · 오늘 들르는 성당은 이곳뿐이에요</li>
+    <li data-place-ids="124">10:50~11:40 산 그레고리오 아르메노 크리스마스 거리 · 많이 붐비니 아이들 손 잡기 · 공방 개별 영업 미확인</li>
+    <li data-meal-id="1226-lunch">11:45 전후 점심 피자 · Sorbillo가 여는 12:00 전에 줄 서기 · 닫혔거나 대기가 길면 Di Matteo</li>
+    <li data-place-ids="130">13:00 전후 Spaccanapoli 산책과 간식 → 톨레도역까지 천천히 걷기</li>
+    <li data-place-ids="140,142">13:45 전후 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상</li>
+    <li data-place-ids="96,90,6">14:10 전후 Montesanto역까지 도보 약 10분 → Linea 2로 Piazza Amedeo 복귀(2분, 14:20·14:28·14:35 출발) → 14:45 전후 숙소에서 휴식</li>
+    <li>19:00 전후 숙소 근처 저녁 · Pizza 3.0 Ciro Cascella 또는 Don Vincè · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
-    <summary>공휴일·산텔모 성 선택 기준 더보기</summary>
+    <summary>강풍 경보·교통·제외한 곳 더보기</summary>
     <ul>
-      <li>12월 26일은 공휴일(Santo Stefano). ANM Linea 1·중앙 푸니쿨라 연장 운행 공지 확인(12/15). Linea 2 및 공방·식당은 별도 확인</li>
-      <li>톨레도역은 ANM 지하철 Linea 1 역이며 관람 전용 시설이 아닌 실제 운영 역 · 역 출입이나 깊은 구역 방문은 운영·승차권 조건에 따름</li>
-      <li>ANM 공식 노선상 Toledo → Vanvitelli로 이동 가능, 귀로는 Funicolare Centrale의 Piazza Fuga → Augusteo 이용 가능 · 특별 운행 여부는 방문 전 확인</li>
-      <li>이탈리아 문화부의 산텔모 성 일반 운영은 토요일 08:30~18:30, 마지막 입장 17:30 · 12/26 특별 개방과 악천후 통제는 별도로 확인</li>
-      <li>산텔모 성 미개방·악천후·아이들 피로 시 언덕 이동을 생략하고 톨레도역 → Galleria Umberto I → Piazza del Plebiscito → 숙소로 전환</li>
-      <li>Napoli Sotterranea 영어·이탈리아어 투어는 이번 가족 일정에서 제외 · 유료 가이드 예약 없음</li>
+      <li>나폴리시 강풍·파도 경보: 12/25 20:00~12/26 20:00 · 시내 공원과 공공 해변 폐쇄(12/25 확인) · 나무와 높은 구조물 근처를 조심하고 해안 산책은 하지 않기 · 아침에 바람이 많이 세면 출발을 늦추기</li>
+      <li>산텔모 성은 제외(12/25 결정) · 토요일 정규 운영일이지만 악천후에는 닫을 수 있고, 열더라도 언덕 위 전망대라 바람이 셈</li>
+      <li>Galleria Umberto I·Piazza del Plebiscito는 12/24에 다녀와서 제외 · Santa Chiara·Gesù Nuovo는 성당을 줄이려고 내부 관람 제외</li>
+      <li>산세베로 예배당은 12/26~31 일반 입장 매진(12/25 확인)</li>
+      <li>Linea 2 시각은 12/25 Google Maps 시간표 기준 · 공휴일 변경·취소는 출발 직전 Trenitalia 앱에서 확인</li>
+      <li>대성당은 토요일 08:30~13:30 개방 안내(12/25 확인) · 공휴일 11시 미사 시각은 비공식 안내라 현장 확인</li>
+      <li>톨레도역은 관람 시설이 아닌 ANM Linea 1 역이라 출입은 운영·승차권 조건에 따름</li>
     </ul>
-    <p><a href="https://cultura.gov.it/luogo/castel-sant-elmo-e-museo-del-novecento-a-napoli" target="_blank" rel="noopener">산텔모 성 공식 운영</a> · <a href="https://www.anm.it/s/linea-anm/a0YR200000TerNTMAZ/l1?language=it" target="_blank" rel="noopener">ANM Linea 1</a> · <a href="https://www.anm.it/s/linea-anm/a0Y7Q000007MPl3UAG/funicolare-centrale?language=it" target="_blank" rel="noopener">ANM 중앙 푸니쿨라</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/toledo-santelmo-2026-11-22.md" target="_blank" rel="noopener">변경 근거</a></p>
+    <p><a href="https://www.comune.napoli.it/novita/allerta-meteo-25-dicembre-2026/" target="_blank" rel="noopener">나폴리시 강풍 경보</a> · <a href="https://www.trenitalia.com/it/regionale/campania/metro-napoli.html" target="_blank" rel="noopener">Trenitalia Linea 2</a> · <a href="https://cultura.regione.campania.it/web/via-duomo-strada-dei-musei/duomo-di-napoli" target="_blank" rel="noopener">나폴리 대성당 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-old-town-2026-12-26.md" target="_blank" rel="noopener">변경 근거</a></p>
   </details>
 </div>
 
