@@ -42,7 +42,7 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         meals = {m['id']: m for m in data['meals']}
         refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
-        self.assertEqual(len(meals), 10)
+        self.assertEqual(len(meals), 9)
         self.assertEqual(len(refs), len(meals))
         self.assertEqual({mid for mid, _ in refs}, set(meals))
         for mid, date in refs:
@@ -119,11 +119,18 @@ class BuildDataTest(unittest.TestCase):
 
     def test_naples_metro_plan(self):
         days = {d['date']: d for d in build_data(ROOT)['days']}
-        self.assertIn('Linea 2', ' '.join(s['text'] for s in days['2026-12-27']['steps']))
-        self.assertNotIn('택시', ' '.join(s['text'] for s in days['2026-12-27']['steps']))
-        self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
         self.assertIn('Linea 2', days['2026-12-28']['steps'][0]['text'])
         self.assertNotIn('택시', days['2026-12-28']['steps'][0]['text'])
+
+    def test_pompeii_guide_pickup(self):
+        day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-27')
+        text = ' '.join(s['text'] for s in day['steps'])
+        self.assertIn('08:40', day['steps'][0]['text'])
+        self.assertIn('13:00 점심', text)
+        self.assertNotIn('EAV', text)
+        self.assertNotIn('Linea 2', text)
+        self.assertEqual([n['label'] for s in day['steps'] for n in s.get('nav', [])], ['픽업 위치 지도', '식당 지도'])
+        self.assertFalse({90, 92} & set(day['places']))
 
     def test_pompeii_day_cover(self):
         data = build_data(ROOT)
@@ -150,7 +157,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('id="day-1225"', docs["itinerary"]["html"])
         self.assertIn('href="#/docs/itinerary/day-1225"', docs["itinerary"]["html"])
         self.assertNotIn("☑", docs["checklist"]["html"])
-        self.assertEqual(docs["checklist"]["html"].count("☐"), 12)
+        self.assertEqual(docs["checklist"]["html"].count("☐"), 11)
         self.assertNotIn("research", docs)
         self.assertTrue(all(d["html"] for d in docs.values()))
 

@@ -415,21 +415,6 @@
       ]
     },
     {
-      "id": "1227-lunch",
-      "date": "2026-12-27",
-      "meal": "점심",
-      "area": "폼페이 서쪽 입구·EAV 역",
-      "time": "13:00 전후",
-      "context": "폼페이 관람 후 · 14:35 EAV 복귀",
-      "city": "pompeii",
-      "anchor": 110,
-      "candidates": [
-        "hortus",
-        "suisse",
-        "tiberius"
-      ]
-    },
-    {
       "id": "1228-lunch",
       "date": "2026-12-28",
       "meal": "점심",

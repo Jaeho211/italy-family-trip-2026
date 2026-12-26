@@ -102,19 +102,19 @@
 </div>
 
 <div class="day-card" id="day-1227">
-  <h3>12월 27일 일요일 · 폼페이 기차 당일치기</h3>
+  <h3>12월 27일 일요일 · 폼페이 당일치기</h3>
   <p class="day-card__meta">5일차 · 나폴리 4/4박</p>
-  <span class="status confirmed">한국어 투어 확정</span><span class="status verified">겨울 일반 개관 기준</span><span class="status confirmed">입장권 4장 발권</span><span class="status verified">일요일 열차 확인</span><span class="status recheck">연말 특별 운행 재확인</span>
+  <span class="status confirmed">한국어 투어 확정</span><span class="status confirmed">08:40 가이드 픽업</span><span class="status confirmed">입장권 4장 발권</span><span class="status waiting">13:00 점심 · 가이드가 예약하기로 함</span><span class="status verified">겨울 일반 개관 기준</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 가이드 최종 집합 안내와 EAV 연말 특별 운행 공지를 확인해요.</li>
     <li>오늘 · 입장권 4장·여권·30×30×15cm 이하 작은 가방을 챙겨요.</li>
+    <li>픽업 때 · 13:00 점심 예약이 됐는지 가이드에게 확인해요.</li>
   </ul>
   <ul>
-    <li data-place-ids="90,92">07:20 숙소 출발 → Piazza Amedeo에서 07:35 Linea 2 → 07:48 전후 Piazza Garibaldi 하차 후 EAV 소렌토선 승강장 이동</li>
-    <li>08:03 전후 Napoli Garibaldi에서 EAV 소렌토선 탑승(Porta Nolana 08:00 출발편) → 08:39 Pompei Scavi–Villa dei Misteri 도착 예정 · 다음 편은 08:33 전후 → 09:09 예정</li>
-    <li data-place-ids="110">09:30 포르타 마리나 수페리오레 매표소 집합(상품 안내 기준) → 부오나투어 한국어 해설 약 2시간 → 11:30 전후부터 자유 관람</li>
-    <li data-meal-id="1227-lunch">13:00 전후 유적지 앞에서 점심과 커피</li>
-    <li data-place-ids="6">14:35 Pompei Scavi 출발 EAV → 15:13 Napoli Garibaldi에서 Linea 2로 환승 → 15:37 Piazza Amedeo → 15:45 전후 숙소에서 쉬고 로마로 갈 짐 싸기</li>
+    <li>08:30 숙소 출발 → 걸어서 약 5분 → 08:40 Riviera di Chiaia의 빌라 피냐텔리 앞에서 가이드 차량 픽업 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=40.833706%2C14.233086" target="_blank" rel="noopener">픽업 위치 지도</a></li>
+    <li data-place-ids="110">09:15 전후 포르타 마리나 수페리오레 매표소 도착 예정 → 09:30 부오나투어 한국어 해설 약 2시간 → 11:30 전후부터 자유 관람</li>
+    <li>12:15 전후 폼페이 출발 → 가이드 차량으로 약 35분 → 나폴리 해안 도착</li>
+    <li>13:00 점심 · Scicchitano Ristorante Napoli - Lungomare(Via Nazario Sauro 15) · 가이드가 예약하고 데려다주기로 함 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli" target="_blank" rel="noopener">식당 지도</a></li>
+    <li data-place-ids="6">14:30 전후 식당을 나서 숙소로 이동 → 쉬고 로마로 갈 짐 싸기</li>
     <li data-place-ids="149">19:30 저녁 · Pizza 3.0 Ciro Cascella(Via S. Pasquale 68) · 문 여는 시간에 맞춰 예약 없이 가고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
@@ -123,10 +123,10 @@
       <li>폼페이 겨울 일반 운영 09:00~17:00, 마지막 입장 15:30 · 12/27 특별 운영 여부는 재확인</li>
       <li>정기 휴관일은 12월 25일과 1월 1일이므로 12월 27일은 일반 개관 대상이나 특별 공지는 별개</li>
       <li>Pompeii Express 가족 4인(성인 2 · 어린이 무료 2) 09:00 시간대 발권 완료(2026-12-13) · 기명표라 이름 대조·신분증 확인 가능 · 같은 표로 재입장 불가</li>
-      <li>EAV 나폴리–소렌토선 2026-10-17 시행 시간표 기준 · 소렌토선은 일요일에도 평일과 같은 30분 간격 운행</li>
-      <li>EAV 연말 공지에는 12/27 변경 안내가 없고 Google Maps 일요일 시간표와도 일치(12/25 확인) · 지연·취소가 있을 수 있으니 출발 직전 다시 확인</li>
-      <li>Linea 2 시각은 12/25 Google Maps 시간표 기준 · 렌터카는 쓰지 않고 에르콜라노는 제외</li>
-      <li>한국어 투어는 확정, 유적지 입장권은 가족이 별도 발권 완료 · 미성년 동반을 가이드에게 미리 알리고 최종 집합 안내를 확인</li>
+      <li>픽업과 점심은 가이드와 정한 내용 기준(12/26) · 기차(EAV)와 Linea 2는 이용하지 않음</li>
+      <li>차량 이동은 평소 교통 기준 픽업 위치 → 폼페이 약 30~35분, 폼페이 → 식당 약 35분(Google Maps, 12/26 확인) · 폼페이 도착·출발 시각은 목표</li>
+      <li>식당 일요일 영업은 12:00~17:00(Google Maps, 12/26 확인)</li>
+      <li>한국어 투어는 확정, 유적지 입장권은 가족이 별도 발권 완료 · 에르콜라노는 제외</li>
     </ul>
     <p><a href="https://pompeiisites.org/en/visiting-info/timetables-and-tickets/" target="_blank" rel="noopener">폼페이 공식 운영·티켓 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-family-walk-2026-11-22.md" target="_blank" rel="noopener">일정 변경·재확인 기록</a></p>
   </details>
