@@ -108,7 +108,7 @@ class BuildDataTest(unittest.TestCase):
         order = [pid for pid in visited('2026-12-25') if pid in (180, 185, 190, 191, 200, 205, 206)]
         self.assertEqual(order, [180, 185, 190, 191, 206, 205])
         self.assertIn(175, visited('2026-12-26'))
-        self.assertNotIn(170, visited('2026-12-26'))
+        self.assertFalse({130, 170} & set(visited('2026-12-26')))
         text = {date: ' '.join(s['text'] for s in day['steps']) for date, day in days.items()}
         self.assertIn('Eataly', text['2026-12-24'])
         self.assertIn('Gran Caffè', text['2026-12-25'])

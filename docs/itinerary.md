@@ -76,13 +76,12 @@
   <h3>12월 26일 토요일 · 나폴리 구시가지와 산텔모 성</h3>
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
   <span class="status done">다녀왔어요</span>
-  <p class="route">나폴리 대성당 → 산 그레고리오 아르메노 거리 → Gino Sorbillo 점심 → 스파카나폴리 → 비아 톨레도 → 톨레도 지하철역 → 산텔모 성 → 키아이아 푸니쿨라 → 숙소 → 저녁</p>
+  <p class="route">나폴리 대성당 → 산 그레고리오 아르메노 거리 → Gino Sorbillo 점심 → 비아 톨레도 → 톨레도 지하철역 → 산텔모 성 → 키아이아 푸니쿨라 → 숙소 → 저녁</p>
   <ul>
     <li data-place-ids="90,94">10:00 숙소를 나서 지하철 2호선으로 Piazza Cavour역에 갔어요</li>
     <li data-place-ids="122">10:40~11:20 나폴리 대성당을 둘러봤어요</li>
     <li data-place-ids="124">11:30~11:50 산 그레고리오 아르메노 크리스마스 거리를 구경했어요</li>
     <li data-place-ids="125">12:00~13:00 Gino Sorbillo에서 점심을 먹었어요</li>
-    <li data-place-ids="130">13:10 스파카나폴리를 산책했어요</li>
     <li data-place-ids="140">13:40 비아 톨레도를 산책했어요</li>
     <li>14:00~14:30 비아 톨레도의 카페에서 쉬었어요</li>
     <li data-place-ids="142">14:30~14:50 톨레도 지하철역을 둘러봤어요</li>
@@ -95,7 +94,7 @@
   <details class="day-details">
     <summary>건너뛴 곳과 바뀐 점</summary>
     <ul>
-      <li>카스텔 델로보 노을 산책은 건너뛰었어요</li>
+      <li>스파카나폴리 산책과 카스텔 델로보 노을 산책은 건너뛰었어요</li>
       <li>빼기로 했던 산텔모 성에 다녀왔어요</li>
       <li>저녁은 Don Vincè 대신 숙소 옆 Antica Osteria Da Tonino dal 1880에서 먹었어요</li>
     </ul>

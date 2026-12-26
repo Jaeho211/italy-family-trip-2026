@@ -18,7 +18,7 @@
 
 <span class="status done">다녀왔어요</span>
 
-[나폴리 대성당](https://www.google.com/maps/search/?api=1&query=Duomo+di+Napoli){ target="_blank" rel="noopener" }, 산 그레고리오 아르메노 거리, 스파카나폴리, [톨레도 지하철역](https://www.google.com/maps/search/?api=1&query=Stazione+Toledo+Napoli){ target="_blank" rel="noopener" }, [산텔모 성](https://www.google.com/maps/search/?api=1&query=Castel+Sant+Elmo+Napoli){ target="_blank" rel="noopener" } 안을 둘러보고 키아이아 푸니쿨라로 내려왔습니다. [이날 한 일](itinerary.md#day-1226)
+[나폴리 대성당](https://www.google.com/maps/search/?api=1&query=Duomo+di+Napoli){ target="_blank" rel="noopener" }, 산 그레고리오 아르메노 거리, 비아 톨레도, [톨레도 지하철역](https://www.google.com/maps/search/?api=1&query=Stazione+Toledo+Napoli){ target="_blank" rel="noopener" }, [산텔모 성](https://www.google.com/maps/search/?api=1&query=Castel+Sant+Elmo+Napoli){ target="_blank" rel="noopener" } 안을 둘러보고 키아이아 푸니쿨라로 내려왔습니다. [이날 한 일](itinerary.md#day-1226)
 
 ## 12월 27일 · 폼페이
 

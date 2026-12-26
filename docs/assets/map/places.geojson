@@ -851,9 +851,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 방문 완료"
+          "가족 방문 일정에서 제외 (2026-12-26)"
         ],
-        "note": "점심 뒤 비아 톨레도까지 산책",
+        "note": "12월 26일 산책을 건너뜀",
         "googleQuery": "Spaccanapoli Naples",
         "sort": 130
       },
@@ -928,7 +928,7 @@
         "dates": [
           "12/26 방문 완료"
         ],
-        "note": "스파카나폴리에서 톨레도 지하철역으로 이어진 산책길",
+        "note": "점심 뒤 톨레도 지하철역으로 이어진 산책길",
         "googleQuery": "Via Toledo Naples",
         "sort": 140
       },
