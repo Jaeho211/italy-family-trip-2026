@@ -22,12 +22,12 @@
 
 ## 12월 27일 · 폼페이
 
-<span class="status confirmed">한국어 투어 확정</span><span class="status confirmed">08:40 가이드 픽업</span><span class="status confirmed">입장권 4장 발권</span><span class="status waiting">13:00 점심 · 가이드가 예약하기로 함</span><span class="status verified">겨울 일반 개관 기준</span>
+<span class="status confirmed">한국어 투어 확정</span><span class="status confirmed">08:40 가이드 픽업</span><span class="status confirmed">입장권 4장 발권</span><span class="status confirmed">13:00 점심 예약 완료</span><span class="status verified">겨울 일반 개관 기준</span>
 
 1. **08:30** 키아이아 숙소 출발 → 걸어서 약 5분 → **08:40** Riviera di Chiaia의 [빌라 피냐텔리 앞](https://www.google.com/maps/search/?api=1&query=40.833706%2C14.233086){ target="_blank" rel="noopener" }에서 가이드 차량 픽업
 2. **09:15 전후** 포르타 마리나 수페리오레 매표소 도착 예정 → **09:30** [폼페이 유적](https://www.google.com/maps/search/?api=1&query=Pompeii+Archaeological+Park+Porta+Marina){ target="_blank" rel="noopener" } 입장, 부오나투어 한국어 해설 약 2시간
 3. **11:30 전후** 자유 관람 → **12:15 전후** 가이드 차량으로 폼페이 출발
-4. **13:00** 점심 · [Scicchitano Ristorante Napoli - Lungomare](https://www.google.com/maps/search/?api=1&query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli){ target="_blank" rel="noopener" }(Via Nazario Sauro 15) · 가이드가 예약하고 데려다주기로 함
+4. **13:00** 점심 · [Scicchitano Ristorante Napoli - Lungomare](https://www.google.com/maps/search/?api=1&query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli){ target="_blank" rel="noopener" }(Via Nazario Sauro 15) · 예약 완료 · 가이드가 데려다줌
 5. **14:30 전후** 식당을 나서 숙소로 이동 → 휴식·짐 싸기
 6. **19:30** 저녁 · [Pizza 3.0 Ciro Cascella](https://www.google.com/maps/search/?api=1&query=Pizza+3.0+Ciro+Cascella+Via+San+Pasquale+68+Napoli){ target="_blank" rel="noopener" } · 문 여는 시간에 맞춰 예약 없이 방문
 

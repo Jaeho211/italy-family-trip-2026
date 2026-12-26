@@ -35,7 +35,7 @@ class BuildDataTest(unittest.TestCase):
 
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
-        self.assertEqual(sum(len(day["reminders"]) for day in days), 10)
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 9)
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
     def test_meal_recommendations(self):

@@ -104,16 +104,15 @@
 <div class="day-card" id="day-1227">
   <h3>12월 27일 일요일 · 폼페이 당일치기</h3>
   <p class="day-card__meta">5일차 · 나폴리 4/4박</p>
-  <span class="status confirmed">한국어 투어 확정</span><span class="status confirmed">08:40 가이드 픽업</span><span class="status confirmed">입장권 4장 발권</span><span class="status waiting">13:00 점심 · 가이드가 예약하기로 함</span><span class="status verified">겨울 일반 개관 기준</span>
+  <span class="status confirmed">한국어 투어 확정</span><span class="status confirmed">08:40 가이드 픽업</span><span class="status confirmed">입장권 4장 발권</span><span class="status confirmed">13:00 점심 예약 완료</span><span class="status verified">겨울 일반 개관 기준</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>오늘 · 입장권 4장·여권·30×30×15cm 이하 작은 가방을 챙겨요.</li>
-    <li>픽업 때 · 13:00 점심 예약이 됐는지 가이드에게 확인해요.</li>
   </ul>
   <ul>
     <li>08:30 숙소 출발 → 걸어서 약 5분 → 08:40 Riviera di Chiaia의 빌라 피냐텔리 앞에서 가이드 차량 픽업 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=40.833706%2C14.233086" target="_blank" rel="noopener">픽업 위치 지도</a></li>
     <li data-place-ids="110">09:15 전후 포르타 마리나 수페리오레 매표소 도착 예정 → 09:30 부오나투어 한국어 해설 약 2시간 → 11:30 전후부터 자유 관람</li>
     <li>12:15 전후 폼페이 출발 → 가이드 차량으로 약 35분 → 나폴리 해안 도착</li>
-    <li>13:00 점심 · Scicchitano Ristorante Napoli - Lungomare(Via Nazario Sauro 15) · 가이드가 예약하고 데려다주기로 함 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli" target="_blank" rel="noopener">식당 지도</a></li>
+    <li>13:00 점심 · Scicchitano Ristorante Napoli - Lungomare(Via Nazario Sauro 15) · 예약 완료 · 가이드가 데려다줌 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli" target="_blank" rel="noopener">식당 지도</a></li>
     <li data-place-ids="6">14:30 전후 식당을 나서 숙소로 이동 → 쉬고 로마로 갈 짐 싸기</li>
     <li data-place-ids="149">19:30 저녁 · Pizza 3.0 Ciro Cascella(Via S. Pasquale 68) · 문 여는 시간에 맞춰 예약 없이 가고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>

@@ -10,6 +10,8 @@
 
 - **12/27 폼페이 입장권:** [공식 예매처](https://pompeii.vivaticket.it/){ target="_blank" rel="noopener" }에서 Pompeii Express 가족 4인(성인 2 · 18세 미만 무료 2) 오전 09:00 시간대 발권 완료(2026-12-13). 어린이 무료표도 온라인으로 받아 당일 매표소 수령이 필요 없습니다. 기명 PDF 전자티켓이라 인쇄 없이 휴대폰으로 제시할 수 있고, 전원 여권을 지참합니다. 같은 표로 나갔다 다시 들어올 수 없습니다.
 
+- **12/27 점심:** 13:00 [Scicchitano Ristorante Napoli - Lungomare](https://www.google.com/maps/search/?api=1&query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli){ target="_blank" rel="noopener" } 예약 완료(2026-12-26 사용자 확인). 가이드가 폼페이에서 식당까지 차량으로 데려다줍니다.
+
 - **1/2 콜로세움:** 14:15 입장 · 24h 기본 통합권, 어린이 무료표 포함 가족 4인 발권 완료(2026-12-04 확인). 포로 로마노·팔라티노는 오전 관람 계획. 전원 여권 지참 및 티켓 영문 이름 대조.
 
 - **12/29 바티칸 이태리시티투어:** 09:00 단체 정규투어(14~20명) 예약 확정 · 2026-11-29 사용자 확인. 상품 안내상 박물관·성베드로 대성당 내부 입장, 패스트트랙, 입장권 할인 이벤트, 수신기 비용 없음. 집합 시각·장소 및 투어 전용 입장권 결제·발권 여부는 별도 확인합니다.
@@ -21,8 +23,6 @@
 - **렌터카 2건:** 12/25 Noleggiare 나폴리 중앙역점 08:00 수령·22:00 반납(복귀 후 Key-box 조기 반납 계획), 12/30 Noleggiare Roma Termini 08:00 수령·20:00 반납. 12/25 운전은 날씨 조건부입니다.
 
 ## 남은 예매 · 날짜순
-
-- **12/27 점심:** 13:00 [Scicchitano Ristorante Napoli - Lungomare](https://www.google.com/maps/search/?api=1&query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli){ target="_blank" rel="noopener" }. 가이드가 예약하고 폼페이에서 식당까지 차량으로 데려다주기로 했습니다(2026-12-26 사용자 확인). 가족이 따로 예약하지 않으며, 예약이 됐는지 픽업 때 확인합니다.
 
 - **12/30 치비타 입장권:** 전날 날씨를 보고 4장 온라인 구매 또는 현장 구매를 결정합니다. 사전 구매 필수 아님.
 
