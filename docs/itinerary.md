@@ -211,7 +211,7 @@
   <h3>12월 26일 토요일 · 나폴리 구시가지와 톨레도역</h3>
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
   <span class="status tentative">가족 자유관광</span><span class="status recheck">강풍 주의보 · 26일 20:00까지</span><span class="status recheck">지하철·푸니쿨라·식당 당일 확인</span>
-  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 커피 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → 젤라토 → Via Toledo·톨레도 지하철역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소 휴식 → Via dei Mille 저녁 산책</p>
+  <p class="route">Piazza Amedeo → Piazza Cavour → 나폴리 대성당 → 커피 → 산 그레고리오 아르메노 거리 → 피자 점심 → Spaccanapoli → 젤라토 → Via Toledo·톨레도 지하철역 → Vanvitelli → 키아이아 푸니쿨라 → 숙소 휴식 → 카스텔 델로보 노을 산책</p>
   <ul>
     <li data-place-ids="90,94">09:30 키아이아 숙소 출발 → Piazza Amedeo역에서 09:50 Linea 2로 Piazza Cavour 이동(09:57 도착) · 놓치면 10:05 · 출발 전 Trenitalia 앱에서 운행 확인</li>
     <li data-place-ids="122">10:10~10:40 나폴리 대성당 · 산 젠나로 예배당 위주로 짧게 관람하고 11시 미사 전에 나오기 · 오늘 들르는 성당은 이곳뿐이에요</li>
@@ -222,14 +222,16 @@
     <li data-place-ids="141">13:40 전후 젤라토 · Mennella Il Gelato(Via Toledo 110)</li>
     <li data-place-ids="140,142">14:00 전후 Via Toledo와 톨레도 지하철역 내부의 푸른 모자이크·에스컬레이터 감상</li>
     <li data-place-ids="143">14:23 톨레도역에서 Linea 1로 Vanvitelli 이동(약 11분)</li>
-    <li data-place-ids="144,146,6">14:40 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 15:00 전후 숙소에서 2시간 휴식</li>
-    <li data-place-ids="147">17:00~18:30 Via dei Mille 크리스마스 조명 산책 · 숙소에서 걸어서 다녀오고 저녁 식당으로 이동</li>
-    <li data-place-ids="148">19:00 전후 저녁 · Don Vincè(Via Principessa Rosina Pignatelli 205) · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
+    <li data-place-ids="144,146,6">14:40 전후 100m 걸어 Cimarosa역에서 키아이아 푸니쿨라 타고 내려가기(약 3분) → Parco Margherita에서 도보 4분 → 15:00 전후 숙소에서 휴식</li>
+    <li data-place-ids="170">16:15 숙소 출발 → 바닷가 길로 약 25분 걸어 카스텔 델로보 앞 도착 · 16:41 일몰, 17:10 전후까지 노을과 조명 보기 · 산책로에서만 보고 바위 쪽으로 내려가지 않기</li>
+    <li data-place-ids="148">18:00 전후 저녁 · Don Vincè(Via Principessa Rosina Pignatelli 205) · 예약 없이 가 보고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
     <summary>강풍 주의보·교통·제외한 곳 더보기</summary>
     <ul>
-      <li>나폴리시 강풍·파도 주의보: 12/25 20:00~12/26 20:00 · 시내 공원과 공공 해변 폐쇄(12/25 확인) · 나무와 높은 구조물 근처를 조심하고 해안 산책은 하지 않기 · 아침에 바람이 많이 세면 출발을 늦추기</li>
+      <li>나폴리시 강풍·파도 주의보: 12/25 20:00~12/26 20:00 · 시내 공원과 공공 해변 폐쇄(12/25 확인) · 나무와 높은 구조물 근처를 조심하고 바닷가에서는 산책로에서만 보기 · 12/26 09:20 나폴리 공항 관측은 시속 약 28km, 돌풍 없음</li>
+      <li>카스텔 델로보는 밖에서만 보기 · 12/27~1/8 내부 무료 관람은 전 시간 매진(12/26 확인)</li>
+      <li>승차권(1인): Linea 2 1회권 €1.60 · Linea 1과 푸니쿨라는 90분 통합권(TIC) €1.90 한 장 · 키 1m 미만 어린이 무료(현지 안내 기준, 12/26 확인)</li>
       <li>산텔모 성은 제외(12/25 결정) · 토요일 정규 운영일이지만 악천후에는 닫을 수 있고, 열더라도 언덕 위 전망대라 바람이 셈</li>
       <li>Galleria Umberto I·Piazza del Plebiscito는 12/24에 다녀와서 제외 · Santa Chiara·Gesù Nuovo는 성당을 줄이려고 내부 관람 제외</li>
       <li>산세베로 예배당은 12/26~31 일반 입장 매진(12/25 확인)</li>

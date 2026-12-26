@@ -33,7 +33,7 @@ Piazza dei Martiri·Via Chiaia·해안 산책로와 가까운 키아이아 숙�
 - 12월 24일 Napoli Centrale 도착 후 숙소까지 Linea 2와 도보로 이동했습니다.
 - 공개 리스팅의 일반 체크인 시간인 15:00 이후에 맞춰 도착합니다. The RomeHello 공식 안내상 체크아웃 후 짐을 무료로 맡길 수 있어 11:00 체크아웃 후 13:10 전후까지 맡깁니다(2026-12-15 확인).
 - 12월 25일 07:00 전후 출발해 Piazza Amedeo–Piazza Garibaldi Linea 2로 08:00 렌터카 수령에 맞춥니다. 반납 후에도 Linea 2로 돌아옵니다.
-- 12월 26일 Linea 2로 Piazza Cavour에서 시작해 구시가지·Via Toledo를 걷고, Linea 1로 Vanvitelli에 올라가 키아이아 푸니쿨라로 돌아옵니다. 저녁에는 Via dei Mille를 걷습니다.
+- 12월 26일 Linea 2로 Piazza Cavour에서 시작해 구시가지·Via Toledo를 걷고, Linea 1로 Vanvitelli에 올라가 키아이아 푸니쿨라로 돌아옵니다. 해 질 때는 바닷가 길로 카스텔 델로보 앞까지 걸어갑니다.
 - 12월 27일 07:20에 출발해 07:35 Linea 2로 Piazza Garibaldi까지 이동 후 EAV 소렌토선으로 환승합니다. 복귀도 Garibaldi에서 Linea 2로 Piazza Amedeo까지 이동합니다.
 - 12월 28일 09:20에 출발해 Piazza Amedeo 09:35 Linea 2로 Napoli Centrale까지 이동합니다.
 

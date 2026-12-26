@@ -1042,31 +1042,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Via dei Mille",
-        "description": "숙소에서 가까운 키아이아의 쇼핑 거리로, 크리스마스 조명을 보며 걷기 좋아요.",
-        "group": "naples",
-        "region": "naples",
-        "groups": [
-          "naples"
-        ],
-        "dates": [
-          "12/26 17:00~18:30 저녁 산책"
-        ],
-        "note": "거리 산책 · 상점 공휴일 영업은 미확인",
-        "googleQuery": "Via dei Mille Napoli",
-        "sort": 147
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.238687,
-          40.836877
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "Don Vincè",
         "description": "숙소에서 걸어갈 수 있는 키아이아의 식당으로, 피자와 파스타를 먹을 수 있어요.",
         "group": "naples",
@@ -1300,9 +1275,9 @@
           "naples"
         ],
         "dates": [
-          "가족 방문 일정에서 제외 (2026-12-25)"
+          "12/26 16:40 전후 노을 산책"
         ],
-        "note": "강풍·파도 주의보로 12월 26일 해안 산책 제외",
+        "note": "밖에서만 보기 · 내부 무료 관람은 1/8까지 매진(12/26 확인) · 산책로에서만 감상",
         "googleQuery": "Castel dell'Ovo Naples",
         "sort": 170
       },
