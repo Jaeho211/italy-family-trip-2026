@@ -102,7 +102,7 @@
 </div>
 
 <div class="day-card" id="day-1227">
-  <h3>12월 27일 일요일 · 폼페이 당일치기</h3>
+  <h3>12월 27일 일요일 · 폼페이와 나폴리 바닷가</h3>
   <p class="day-card__meta">5일차 · 나폴리 4/4박</p>
   <span class="status confirmed">한국어 투어 확정</span><span class="status confirmed">08:40 가이드 픽업</span><span class="status confirmed">입장권 4장 발권</span><span class="status confirmed">13:00 점심 예약 완료</span><span class="status verified">겨울 일반 개관 기준</span>
   <ul class="day-reminders" aria-label="준비·확인할 것">
@@ -113,7 +113,11 @@
     <li data-place-ids="110">09:15 전후 포르타 마리나 수페리오레 매표소 도착 예정 → 09:30 부오나투어 한국어 해설 약 2시간 → 11:30 전후부터 자유 관람</li>
     <li>12:15 전후 폼페이 출발 → 가이드 차량으로 약 35분 → 나폴리 해안 도착</li>
     <li>13:00 점심 · Scicchitano Ristorante Napoli - Lungomare(Via Nazario Sauro 15) · 예약 완료 · 가이드가 데려다줌 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Scicchitano+Ristorante+Napoli+Lungomare+Via+Nazario+Sauro+15+Napoli" target="_blank" rel="noopener">식당 지도</a></li>
-    <li data-place-ids="6">14:30 전후 식당을 나서 숙소로 이동 → 쉬고 로마로 갈 짐 싸기</li>
+    <li data-place-ids="170">14:30 전후 식당에서 걸어서 10분 안쪽 → 카스텔 델로보 앞과 옆 작은 항구 구경</li>
+    <li data-place-ids="172">15:15 전후 해안 길을 따라 숙소 쪽으로 산책 → 15:45 전후 빌라 코무날레 공원에서 쉬기 · 놀이터는 열려 있으면 이용</li>
+    <li>16:30 전후 공원 앞 바닷가에서 노을 보기(일몰 16:41)</li>
+    <li>17:00 전후 Pasticceria Piterà(Via S. Pasquale 30)에서 커피와 스폴리아텔라 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Pasticceria+Piter%C3%A0+Via+San+Pasquale+30+Napoli" target="_blank" rel="noopener">카페 지도</a></li>
+    <li data-place-ids="6">17:30 전후 숙소에서 쉬고 로마로 갈 짐 싸기</li>
     <li data-place-ids="149">19:30 저녁 · Pizza 3.0 Ciro Cascella(Via S. Pasquale 68) · 문 여는 시간에 맞춰 예약 없이 가고 자리가 없으면 포장해 숙소에서 먹기</li>
   </ul>
   <details class="day-details">
@@ -124,7 +128,10 @@
       <li>Pompeii Express 가족 4인(성인 2 · 어린이 무료 2) 09:00 시간대 발권 완료(2026-12-13) · 기명표라 이름 대조·신분증 확인 가능 · 같은 표로 재입장 불가</li>
       <li>픽업과 점심은 가이드와 정한 내용 기준(12/26) · 기차(EAV)와 Linea 2는 이용하지 않음</li>
       <li>차량 이동은 평소 교통 기준 픽업 위치 → 폼페이 약 30~35분, 폼페이 → 식당 약 35분(Google Maps, 12/26 확인) · 폼페이 도착·출발 시각은 목표</li>
-      <li>식당 일요일 영업은 12:00~17:00(Google Maps, 12/26 확인)</li>
+      <li>일요일 영업은 점심 식당 12:00~17:00, 카페 06:00~21:00(Google Maps, 12/26 확인)</li>
+      <li>식당 → 카스텔 델로보 → 숙소는 도보 약 2.3km·32분(Google Maps, 12/26 확인) · 성 안은 무료 관람이 매진이라 밖에서만 보기</li>
+      <li>빌라 코무날레는 일부 구역이 닫혀 있다는 방문 후기가 있어 놀이터 이용은 현장 확인 · 닫혀 있으면 해안 길로 계속 산책</li>
+      <li>지쳤으면 점심 뒤 바로 숙소에서 쉬고 16:15에 나와 노을만 보기</li>
       <li>한국어 투어는 확정, 유적지 입장권은 가족이 별도 발권 완료 · 에르콜라노는 제외</li>
     </ul>
     <p><a href="https://pompeiisites.org/en/visiting-info/timetables-and-tickets/" target="_blank" rel="noopener">폼페이 공식 운영·티켓 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/naples-family-walk-2026-11-22.md" target="_blank" rel="noopener">일정 변경·재확인 기록</a></p>

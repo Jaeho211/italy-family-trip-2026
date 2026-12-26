@@ -1299,9 +1299,9 @@
           "naples"
         ],
         "dates": [
-          "가족 방문 일정에서 제외 (2026-12-26)"
+          "12/27 14:30 해안 산책"
         ],
-        "note": "12월 26일 노을 산책을 건너뜀",
+        "note": "성 안은 무료 관람 매진 · 밖에서 보고 해안 길로 이동",
         "googleQuery": "Castel dell'Ovo Naples",
         "sort": 170
       },
@@ -1310,6 +1310,31 @@
         "coordinates": [
           14.24744,
           40.82831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "빌라 코무날레 (Villa Comunale)",
+        "description": "키아이아 바닷가를 따라 길게 이어진 공원으로, 산책로와 분수·조각상·어린이 놀이터가 있어요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/27 15:45 휴식·노을"
+        ],
+        "note": "일부 구역이 닫혀 있다는 방문 후기가 있어 놀이터 이용은 현장 확인",
+        "googleQuery": "Villa Comunale di Napoli",
+        "sort": 172
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.234149,
+          40.832713
         ]
       }
     },

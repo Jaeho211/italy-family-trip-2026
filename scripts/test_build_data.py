@@ -129,7 +129,9 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('13:00 점심', text)
         self.assertNotIn('EAV', text)
         self.assertNotIn('Linea 2', text)
-        self.assertEqual([n['label'] for s in day['steps'] for n in s.get('nav', [])], ['픽업 위치 지도', '식당 지도'])
+        self.assertEqual([n['label'] for s in day['steps'] for n in s.get('nav', [])], ['픽업 위치 지도', '식당 지도', '카페 지도'])
+        self.assertTrue({170, 172} <= set(day['places']))
+        self.assertLess(text.index('노을'), text.index('커피'))  # Coffee waits until well after lunch.
         self.assertFalse({90, 92} & set(day['places']))
 
     def test_pompeii_day_cover(self):
