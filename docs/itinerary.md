@@ -76,14 +76,14 @@
   <h3>12월 26일 토요일 · 나폴리 구시가지와 산텔모 성</h3>
   <p class="day-card__meta">4일차 · 나폴리 3/4박</p>
   <span class="status done">다녀왔어요</span>
-  <p class="route">나폴리 대성당 → 산 그레고리오 아르메노 거리 → Gino Sorbillo 점심 → 비아 톨레도 → 톨레도 지하철역 → 산텔모 성 → 키아이아 푸니쿨라 → 숙소 → 저녁</p>
+  <p class="route">나폴리 대성당 → 산 그레고리오 아르메노 거리 → Gino Sorbillo 점심 → 비아 톨레도 → Café Bistrot Mandara → 톨레도 지하철역 → 산텔모 성 → 키아이아 푸니쿨라 → 숙소 → 저녁</p>
   <ul>
     <li data-place-ids="90,94">10:00 숙소를 나서 지하철 2호선으로 Piazza Cavour역에 갔어요</li>
     <li data-place-ids="122">10:40~11:20 나폴리 대성당을 둘러봤어요</li>
     <li data-place-ids="124">11:30~11:50 산 그레고리오 아르메노 크리스마스 거리를 구경했어요</li>
     <li data-place-ids="125">12:00~13:00 Gino Sorbillo에서 점심을 먹었어요</li>
     <li data-place-ids="140">13:40 비아 톨레도를 산책했어요</li>
-    <li>14:00~14:30 비아 톨레도의 카페에서 쉬었어요</li>
+    <li data-place-ids="141">14:00~14:30 카페 Café Bistrot Mandara에 들렀어요</li>
     <li data-place-ids="142">14:30~14:50 톨레도 지하철역을 둘러봤어요</li>
     <li data-place-ids="143">14:50 지하철 1호선을 타고 Vanvitelli역으로 올라갔어요</li>
     <li data-place-ids="175">15:10~16:20 산텔모 성 안을 둘러봤어요</li>

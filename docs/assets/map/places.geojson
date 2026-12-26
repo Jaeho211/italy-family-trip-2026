@@ -943,6 +943,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Café Bistrot Mandara",
+        "description": "비아 톨레도 바로 옆 골목 입구에 있는 카페 겸 식료품점이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 카페"
+        ],
+        "note": "톨레도 지하철역을 보기 전에 들름",
+        "googleQuery": "Café Bistrot Mandara Via Ponte di Tappia 92 Napoli",
+        "sort": 141
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.24916,
+          40.84159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "톨레도 지하철역 (Linea 1)",
         "description": "푸른 모자이크와 빛을 활용한 예술적인 지하철역으로, 에스컬레이터 주변 공간이 유명해요.",
         "group": "naples",

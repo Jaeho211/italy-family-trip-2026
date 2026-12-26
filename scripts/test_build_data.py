@@ -114,6 +114,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Gran Caffè', text['2026-12-25'])
         self.assertIn('Fauno Bar', text['2026-12-25'])
         self.assertIn('Gino Sorbillo', text['2026-12-26'])
+        self.assertIn('Café Bistrot Mandara', text['2026-12-26'])
         self.assertIn('Antica Osteria Da Tonino dal 1880', text['2026-12-26'])
 
     def test_naples_metro_plan(self):
