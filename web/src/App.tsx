@@ -15,7 +15,7 @@ type TripStep = { text: string; places: number[]; priority: string; mealId?: str
 type TripDay = {
   id: string; date: string; title: string; subtitle: string; city: string;
   region: string; meta: string; route: string; steps: TripStep[];
-  lodging?: number; places?: number[];
+  lodging?: number; places?: number[]; done?: boolean;
   reminders: string[]; details: string;
   statuses: { kind: string; text: string }[];
 };
@@ -39,7 +39,7 @@ const regionNames: Record<string, string> = {
 };
 const statusIcons: Record<string, string> = {
   confirmed: 'check', verified: 'check', recheck: 'recheck', weather: 'weather',
-  tentative: 'tentative', review: 'review', booking: 'booking', waiting: 'waiting',
+  tentative: 'tentative', review: 'review', booking: 'booking', waiting: 'waiting', done: 'check',
 };
 
 function dateLabel(value: string) {
@@ -111,6 +111,11 @@ function splitTime(text: string) {
   return match
     ? { time: match[1].replace(/\s/g, '') + (match[2] ? ' ' + match[2].trim() : ''), rest: match[3] }
     : { time: '', rest: text };
+}
+/** Past days read as "visited" only once the itinerary holds their actual record. */
+function dayState(day: TripDay) {
+  if (day.done) return 'done' as const;
+  return day.date < localToday() ? 'unrecorded' as const : 'planned' as const;
 }
 function useTripPhase(days: TripDay[]) {
   const today = localToday();
@@ -256,25 +261,28 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
     <section className="wrap itinerary-section" aria-labelledby="schedule-title">
       <div id="schedule" className="anchor" />
       <SectionHeading titleId="schedule-title" overline="ITINERARY" title="날짜별 일정"
-        help="항공편·숙소·일부 고속열차는 예약 완료, 관광 일정은 잠정안입니다." />
+        help="다녀온 날은 실제로 한 일, 남은 날은 계획입니다." />
       <ol className="day-cards">
         {data.days.map((day, index) => {
           const photo = dayThumbnail(day);
           const rechecks = day.statuses.filter(s => s.kind === 'recheck' || s.kind === 'weather' || s.kind === 'booking' || s.kind === 'waiting').length;
           const isToday = phase === 'during' && day.id === focus.id;
+          const state = dayState(day);
           return <li key={day.id}>
             <button type="button" className={'day-card region-' + day.region + (isToday ? ' is-today' : '')}
               onClick={() => goDay(day.date)}>
               <span className="day-card-photo">
                 {photo && <Photo filename={photo.file} alt="" small />}
                 <span className="day-card-num"><small>DAY</small>{String(index + 1).padStart(2, '0')}</span>
-                {isToday && <span className="today-flag">오늘</span>}
+                {isToday ? <span className="today-flag">오늘</span>
+                  : state === 'done' ? <span className="today-flag is-done">다녀옴</span>
+                  : state === 'unrecorded' ? <span className="today-flag is-unrecorded">기록 전</span> : null}
               </span>
               <span className="day-card-body">
                 <span className="day-card-date">{shortDate(day.date)} <em>{weekday(day.date)}</em><span className="region-pill">{regionNames[day.region] ?? day.city}</span></span>
                 <strong>{day.title}</strong>
                 <span className="day-card-meta">{day.meta.split('·').slice(1).join('·').trim()}</span>
-                {rechecks > 0 && <span className="day-card-alert"><Icon name="recheck" size={13} />확인 {rechecks}건</span>}
+                {state === 'planned' && rechecks > 0 && <span className="day-card-alert"><Icon name="recheck" size={13} />확인 {rechecks}건</span>}
               </span>
             </button>
           </li>;
@@ -436,7 +444,8 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
 
   return <section className="steps-section" aria-labelledby="steps-title">
     <div id="steps" className="anchor" />
-    <SectionHeading titleId="steps-title" overline="TIMELINE" title="이동·방문 순서" help="목표·잠정 시각은 현장 상황에 맞게 조정하세요." />
+    <SectionHeading titleId="steps-title" overline="TIMELINE" title={day.done ? '이날 한 일' : '이동·방문 순서'}
+      help={day.done ? '시각은 10분 단위로 적었습니다.' : '목표·잠정 시각은 현장 상황에 맞게 조정하세요.'} />
     <ol className="timeline">
       {day.steps.map((step, index) => {
         const placeId = step.places.length === 1 ? step.places[0] : null;
@@ -514,7 +523,7 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
         </ol>}
         <nav className="summary-actions" aria-label="이날 바로가기">
           <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />이날 지도</a>
-          <a href="#steps" onClick={event => { event.preventDefault(); scrollToSection('steps'); }}><Icon name="down" size={18} />이동 순서</a>
+          <a href="#steps" onClick={event => { event.preventDefault(); scrollToSection('steps'); }}><Icon name="down" size={18} />{day.done ? '한 일' : '이동 순서'}</a>
           {day.reminders.length > 0 && <a href="#checks" onClick={event => { event.preventDefault(); scrollToSection('checks'); }}><Icon name="check" size={18} />확인사항</a>}
         </nav>
       </section>
@@ -524,7 +533,8 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
       <Steps day={day} data={data} />
 
       {day.details && <section className="day-reference">
-        <SectionHeading overline="DETAILS" title="운영·교통 세부사항" help="운영시간과 교통편은 출발 전에 재확인하세요." />
+        {day.done ? <SectionHeading overline="CHANGES" title="계획과 달라진 점" />
+          : <SectionHeading overline="DETAILS" title="운영·교통 세부사항" help="운영시간과 교통편은 출발 전에 재확인하세요." />}
         <div className="source-details" dangerouslySetInnerHTML={{__html:day.details}} />
       </section>}
 

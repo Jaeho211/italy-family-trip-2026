@@ -35,32 +35,27 @@ class BuildDataTest(unittest.TestCase):
 
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
-        self.assertEqual(sum(len(day["reminders"]) for day in days), 15)
-        self.assertEqual(next(day for day in days if day["date"] == "2026-12-26")["reminders"], [])
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 10)
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
     def test_meal_recommendations(self):
         data = build_data(ROOT)
         meals = {m['id']: m for m in data['meals']}
         refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
-        self.assertEqual(len(meals), 13)
+        self.assertEqual(len(meals), 10)
         self.assertEqual(len(refs), len(meals))
         self.assertEqual({mid for mid, _ in refs}, set(meals))
         for mid, date in refs:
             self.assertEqual(meals[mid]['date'], date)
-            self.assertNotEqual(date, '2026-12-25')
+            self.assertNotIn(date, {d['date'] for d in data['days'] if d['done']})
             self.assertTrue(2 <= len(meals[mid]['candidates']) <= 5)
-        self.assertEqual(meals['1224-lunch']['city'], 'rome')
-        self.assertEqual(meals['1224-lunch']['anchor'], 4)
-        self.assertEqual(meals['1224-lunch']['candidates'][0]['id'], 'mercato')
         self.assertEqual(len(meals['1230-lunch']['candidates']), 2)
         self.assertIn('예약 없음', meals['1231-dinner']['context'])
 
     def test_meal_photo_registry(self):
-        data = build_data(ROOT)
         registry = json.loads((ROOT / 'web/src/meal-photos.json').read_text(encoding='utf-8'))
         photos, assignments = registry['photos'], registry['restaurants']
-        ids = {r['id'] for m in data['meals'] for r in m['candidates']}
+        ids = set(json.loads((ROOT / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))['restaurants'])
         self.assertTrue(set(assignments) <= ids)
         self.assertTrue(set(registry.get('galleries', {})) <= ids)
         self.assertTrue(all(url.startswith('https://') for url in registry.get('galleries', {}).values()))
@@ -86,64 +81,48 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(photos[assignments['sorbillo']]['kind'], 'restaurant')
         self.assertEqual(photos[assignments['michele']]['kind'], 'restaurant')
 
-    def test_arrival_guide(self):
-        day = build_data(ROOT)["days"][0]
-        html = day["details"]
-        for fragment in ('arrival-guide', 'arrival-metrics', 'arrival-sign',
-                         'arrival-phrase', 'arrival-ticket', 'arrival-board',
-                         'arrival-times', 'arrival-fallback', '€28', 'Roma Termini'):
-            self.assertIn(fragment, html)
-        self.assertEqual(html.count('class="arrival-step"'), 5)
-        for fragment in ('매표소가 닫혔다면', '자동발매기', '22:12', 'arrival-form', '디지털 승차권'):
-            self.assertNotIn(fragment, html)
-        self.assertIn('open=', html)
-        self.assertIn('arrival-guide', build_documents(ROOT)["itinerary"]["html"])
-
-    def test_rome_morning_walk(self):
+    def test_visited_days(self):
+        """Visited days hold a record only: no reminders, suggestions or navigation."""
         data = build_data(ROOT)
-        day = next(d for d in data["days"] if d["date"] == "2026-12-24")
-        self.assertEqual(day["steps"][0]["places"], [8, 9])
-        self.assertEqual(day["steps"][1]["places"], [11])
-        self.assertTrue(all(s["priority"] == "optional" for s in day["steps"][:2]))
-        self.assertTrue({8, 9, 11} <= set(day["places"]))
-        self.assertEqual(day["steps"][2]["mealId"], "1224-lunch")
-        self.assertIn("11:00", day["steps"][2]["text"])
-        self.assertIn("14:00 Frecciarossa 9527", day["steps"][4]["text"])
-        self.assertIn("긴 코스 도보 길찾기", day["details"])
-        self.assertEqual({w["properties"]["id"] for w in data["walks"] if w["properties"]["date"] == day["date"]}, {"A", "A-gallery", "B", "C"})
+        states = [d['done'] for d in data['days']]
+        self.assertEqual(states, sorted(states, reverse=True))  # Recorded in order, never ahead of the trip.
+        self.assertTrue(all(states[:4]))
+        done = [d for d in data['days'] if d['done']]
+        dates = {d['date'] for d in done}
+        self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
+        for day in done:
+            self.assertEqual([s['kind'] for s in day['statuses']], ['done'])
+            self.assertEqual(day['reminders'], [])
+            for step in day['steps']:
+                self.assertEqual(step['priority'], 'main')
+                self.assertNotIn('nav', step)
+                self.assertNotIn('mealId', step)
+                self.assertRegex(step['text'], r'^\d{2}:\d0')  # Times are rounded to ten minutes.
+            visited = {pid for step in day['steps'] for pid in step['places']}
+            self.assertEqual(set(day['places']) - visited, set())
+            self.assertNotIn('optional', day['placePriorities'].values())
+
+    def test_visited_places(self):
+        days = {d['date']: d for d in build_data(ROOT)['days']}
+        visited = lambda date: [pid for step in days[date]['steps'] for pid in step['places']]
+        order = [pid for pid in visited('2026-12-25') if pid in (180, 185, 190, 191, 200, 205, 206)]
+        self.assertEqual(order, [180, 185, 190, 191, 206, 205])
+        self.assertIn(175, visited('2026-12-26'))
+        self.assertNotIn(170, visited('2026-12-26'))
+        text = {date: ' '.join(s['text'] for s in day['steps']) for date, day in days.items()}
+        self.assertIn('Eataly', text['2026-12-24'])
+        self.assertIn('Gran Caffè', text['2026-12-25'])
+        self.assertIn('Fauno Bar', text['2026-12-25'])
+        self.assertIn('Gino Sorbillo', text['2026-12-26'])
+        self.assertIn('Antica Osteria Da Tonino dal 1880', text['2026-12-26'])
 
     def test_naples_metro_plan(self):
         days = {d['date']: d for d in build_data(ROOT)['days']}
-        for date in ('2026-12-25', '2026-12-26', '2026-12-27'):
-            self.assertIn('Linea 2', ' '.join(s['text'] for s in days[date]['steps']))
-            self.assertNotIn('택시', ' '.join(s['text'] for s in days[date]['steps']))
-        self.assertIn('Piazza Amedeo', days['2026-12-25']['steps'][0]['text'])
-        self.assertIn('08:00 Noleggiare', days['2026-12-25']['steps'][2]['text'])
-        self.assertIn('07:18', days['2026-12-25']['steps'][0]['text'])
-        self.assertIn('07:35', days['2026-12-25']['steps'][0]['text'])
-        self.assertNotIn('recheck', [s['kind'] for s in days['2026-12-25']['statuses']])
+        self.assertIn('Linea 2', ' '.join(s['text'] for s in days['2026-12-27']['steps']))
+        self.assertNotIn('택시', ' '.join(s['text'] for s in days['2026-12-27']['steps']))
         self.assertIn('Napoli Garibaldi', days['2026-12-27']['steps'][1]['text'])
         self.assertIn('Linea 2', days['2026-12-28']['steps'][0]['text'])
         self.assertNotIn('택시', days['2026-12-28']['steps'][0]['text'])
-
-    def test_amalfi_navigation(self):
-        day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-25')
-        nav = {step['places'][0]: step['nav'] for step in day['steps'] if 'nav' in step and step['places']}
-        order = [pid for step in day['steps'] for pid in step['places'] if pid in (180, 190, 200, 205)]
-        self.assertEqual(order, [180, 200, 190, 205])
-        self.assertEqual(day['placePriorities']['205'], 'optional')
-        self.assertEqual(day['placePriorities']['200'], 'main')
-        self.assertEqual([n['label'] for n in nav[180]], ['내비: Parcheggio Mandara', '대안: Parcheggio Russo', '도로 통제 시: Vietri 경유 아말피'])
-        self.assertIn('Parcheggio+Luna+Rossa+Amalfi&travelmode', nav[190][0]['url'])
-        self.assertIn('Achille+Lauro', nav[205][0]['url'])
-        returns = [n['url'] for step in day['steps'] if not step['places'] for n in step.get('nav', [])]
-        self.assertIn('waypoints=Vietri+sul+Mare', returns[0])
-        self.assertNotIn('waypoints', returns[1])
-        for step in day['steps']:
-            self.assertNotIn('내비:', step['text'])
-        self.assertIn('Binario Calmo', day['steps'][1]['text'])
-        self.assertIn('렌터카 사무실 찾기·내비 목적지', day['details'])
-        self.assertIn('class="step-nav"', build_documents(ROOT)['itinerary']['html'])
 
     def test_pompeii_day_cover(self):
         data = build_data(ROOT)

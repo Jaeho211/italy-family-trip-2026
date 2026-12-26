@@ -217,10 +217,11 @@ def validate_day_photos(data):
     print(f"Validated {len(index)} date-specific overview photo mappings")
 
 
-def validate_meal_photos(data):
+def validate_meal_photos():
     catalog = MEAL_PHOTO_REGISTRY['photos']
     assignments = MEAL_PHOTO_REGISTRY['restaurants']
-    ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
+    # The catalog keeps restaurants of past days, whose suggestions are no longer shown.
+    ids = set(json.loads((ROOT / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))['restaurants'])
     if not set(assignments) <= ids or set(assignments.values()) != set(catalog):
         raise SystemExit('Meal photo coverage mismatch')
     for key, photo in catalog.items():
@@ -363,7 +364,7 @@ def main():
     print(f"Trip data: {len(data['days'])} days; {len(data.get('places', []))} locations")
     validate_place_photos(data)
     validate_day_photos(data)
-    validate_meal_photos(data)
+    validate_meal_photos()
     reservations = build_reservations()
     reservations_target = WEB / "public/data/reservations.json"
     reservations_target.write_text(

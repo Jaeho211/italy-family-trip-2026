@@ -53,10 +53,10 @@ class Tree(HTMLParser):
 
 # Presentation metadata only. Times, statuses and instructions come from itinerary.md.
 CONTEXT = {
-    '1223': ('rome', 5, '로마 도착', '오늘은 이동과 회복에 집중해요.'),
-    '1224': ('naples', 6, '나폴리', '15:13 도착 후 숙소에서 쉬고, 저녁을 먹은 뒤 19시쯤 크리스마스이브 조명을 걸어요.'),
-    '1225': ('amalfi', 6, '아말피 해안', '해안 풍경을 만나는 날. 날씨에 따라 쉬어가도 좋아요.'),
-    '1226': ('naples', 6, '나폴리', '구경 사이에 커피와 젤라토를 즐기고, 푸니쿨라로 내려와 쉬었다가 카스텔 델로보에서 노을을 봐요.'),
+    '1223': ('rome', 5, '로마 도착', '로마에 도착해 테르미니역 근처 숙소에서 쉬었어요.'),
+    '1224': ('naples', 6, '나폴리', '아침에 로마의 성당을 둘러보고, 나폴리에서 크리스마스이브 저녁 산책을 했어요.'),
+    '1225': ('amalfi', 6, '아말피 해안', '포지타노, 푸로레 협곡, 아말피, 소렌토를 차로 다녀왔어요.'),
+    '1226': ('naples', 6, '나폴리', '구시가지와 톨레도역을 걷고, 산텔모 성을 둘러본 뒤 푸니쿨라로 내려왔어요.'),
     '1227': ('pompeii', 6, '폼페이', '옛 도시를 걸어보고, 오후에 쉰 뒤 저녁에는 숙소 근처에서 피자를 먹어요.'),
     '1228': ('rome', 7, '로마', '지하철과 기차로 로마에 돌아와 판테온과 광장을 천천히 둘러봐요.'),
     '1229': ('rome', 7, '로마', '바티칸을 둘러보고 쉬었다가, 저녁에는 각자의 시간을 보내요.'),
@@ -79,12 +79,16 @@ def build_data(root):
     for place in places:
         place['properties']['guide'] = guides.get(str(place['properties']['sort']))
     days = []
+    done_dates = set()  # Days rewritten as a record of what actually happened.
     tree = Tree((root / 'docs/itinerary.md').read_text(encoding="utf-8"))
     for card in tree.root.find('div', 'day-card'):
         key = card.attrs['id'].removeprefix('day-')
         region, lodging, city, subtitle = CONTEXT[key]
         month, day = int(key[:2]), int(key[2:])
         date = f'{2026 if month == 12 else 2027}-{month:02}-{day:02}'
+        done = card.attrs.get('data-state') == 'done'
+        if done:
+            done_dates.add(date)
         marker = re.compile(rf'(?<!\d){month}/{day}(?!\d)')
         selected = [p['properties']['sort'] for p in places if p['properties']['group'] != 'lodging' and any(marker.search(d) for d in p['properties']['dates'])]
         title = card.find('h3')[0].text().split(' · ', 1)[-1]
@@ -118,7 +122,7 @@ def build_data(root):
         details = card.find('details')
         direct_notes = [c.text() for c in card.children if isinstance(c, Element) and c.tag == 'p' and not c.attrs.get('class')]
         days.append(dict(id=key, date=date, title=title, subtitle=subtitle, city=city, region=region, lodging=lodging,
-                         meta=card.find('p', 'day-card__meta')[0].text(), places=selected, items=items, steps=steps, placePriorities=place_priorities,
+                         done=done, meta=card.find('p', 'day-card__meta')[0].text(), places=selected, items=items, steps=steps, placePriorities=place_priorities,
                          statuses=[dict(kind=s.attrs['class'].split()[-1], text=s.text()) for s in card.find('span', 'status')],
                          reminders=[li.text() for group in card.find('ul', 'day-reminders') for li in group.find('li')],
                          details=''.join(d.html() for d in details), notes=direct_notes,
@@ -130,6 +134,7 @@ def build_data(root):
     for walk in walks:
         if walk['properties']['date'] not in dates:
             raise ValueError(f"Walk route {walk['properties']['id']} has unknown date")
+    walks = [walk for walk in walks if walk['properties']['date'] not in done_dates]
     meal_source = json.loads((root / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))
     catalog = meal_source['restaurants']
     place_lookup = {p['properties']['sort']: p for p in places}
@@ -138,6 +143,8 @@ def build_data(root):
     seen = set()
     for slot in meal_source['meals']:
         mid = slot['id']
+        if slot['date'] in done_dates:
+            continue  # Restaurant suggestions end once the day is over.
         if mid in seen or refs.count((mid, slot['date'])) != 1:
             raise ValueError(f'Invalid meal reference: {mid}')
         seen.add(mid)

@@ -12,9 +12,9 @@
           "rome"
         ],
         "dates": [
-          "12/23 19:35 도착"
+          "12/23 도착"
         ],
-        "note": "입국·수하물 수령 후 Leonardo Express로 이동 · 핀은 국제선 도착 구역 표시용",
+        "note": "도착 후 Leonardo Express로 테르미니역 이동 · 핀은 국제선 도착 구역 표시용",
         "googleQuery": "Fiumicino Airport Terminal 3 Arrivals",
         "sort": 3
       },
@@ -37,10 +37,11 @@
           "rome"
         ],
         "dates": [
-          "12/23 Leonardo Express 도착",
+          "12/23 Leonardo Express로 도착",
+          "12/24 나폴리행 열차 출발",
           "12/28 11:55 나폴리에서 도착 · 역에서 커피"
         ],
-        "note": "공항에서 열차로 도착 후 The RomeHello 숙소로 이동",
+        "note": "공항철도와 나폴리 왕복 고속열차를 타고 내리는 역",
         "googleQuery": "Roma Termini railway station",
         "sort": 4
       },
@@ -141,9 +142,9 @@
           "rome"
         ],
         "dates": [
-          "12/24 오전 짧은 산책(선택)"
+          "12/24 방문 완료"
         ],
-        "note": "테르미니 숙소에서 오전 선택 산책 · 공식 일반 개방 안내 12/15 확인",
+        "note": "테르미니 숙소 근처 아침 산책",
         "googleQuery": "Piazza della Repubblica Roma",
         "sort": 8
       },
@@ -166,9 +167,9 @@
           "rome"
         ],
         "dates": [
-          "12/24 오전 짧은 산책(선택) · 일반 08:00 개방"
+          "12/24 방문 완료"
         ],
-        "note": "테르미니 숙소에서 오전 선택 산책 · 공식 일반 개방 안내 12/15 확인",
+        "note": "테르미니 숙소 근처 아침 산책",
         "googleQuery": "Basilica di Santa Maria degli Angeli e dei Martiri Roma",
         "sort": 9
       },
@@ -216,9 +217,9 @@
           "rome"
         ],
         "dates": [
-          "12/24 오전 긴 산책(선택) · 일반 07:00 개방"
+          "12/24 방문 완료"
         ],
-        "note": "테르미니 숙소에서 오전 선택 산책 · 공식 일반 개방 안내 12/15 확인",
+        "note": "테르미니 숙소 근처 아침 산책",
         "googleQuery": "Basilica di Santa Maria Maggiore Roma",
         "sort": 11
       },
@@ -227,6 +228,31 @@
         "coordinates": [
           12.4984,
           41.8976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eataly Roma Termini",
+        "description": "테르미니역 안에 있는 이탈리아 식료품점 겸 식당이에요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/24 점심"
+        ],
+        "note": "나폴리행 열차를 타기 전 점심",
+        "googleQuery": "Eataly Roma Termini",
+        "sort": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50091,
+          41.90054
         ]
       }
     },
@@ -596,7 +622,7 @@
         ],
         "dates": [
           "12/25 렌터카 왕복",
-          "12/26 구시가지 출발",
+          "12/26 구시가지로 출발",
           "12/27 폼페이 왕복",
           "12/28 중앙역으로 출발"
         ],
@@ -651,7 +677,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 구시가지 출발"
+          "12/26 구시가지 도착"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Napoli Piazza Cavour station"
@@ -750,9 +776,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 10:10~10:40"
+          "12/26 방문 완료"
         ],
-        "note": "산 젠나로 예배당 위주로 짧게 관람 · 공휴일 미사와 겹치면 외관만",
+        "note": "12월 26일 아침에 관람",
         "googleQuery": "Duomo di Napoli",
         "sort": 122
       },
@@ -767,31 +793,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Caffetteria San Gennaro",
-        "description": "나폴리 대성당에서 가까운 카페로, 커피와 나폴리 전통 과자를 먹으며 쉬기 좋아요.",
-        "group": "naples",
-        "region": "naples",
-        "groups": [
-          "naples"
-        ],
-        "dates": [
-          "12/26 10:40~11:00 커피"
-        ],
-        "note": "Google Maps 토요일 영업시간 기준 · 공휴일 영업은 미확인",
-        "googleQuery": "Caffetteria San Gennaro Via Duomo 175 Napoli",
-        "sort": 123
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.259544,
-          40.85165
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "산 그레고리오 아르메노 크리스마스 거리",
         "description": "예수 탄생 장면을 만드는 미니어처와 인형 공방이 모인 나폴리의 유명한 크리스마스 거리예요.",
         "group": "naples",
@@ -800,9 +801,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 11:05~11:40 자유 산책"
+          "12/26 방문 완료"
         ],
-        "note": "프레세페 미니어처 공방 거리 · 12/26 공휴일 개별 상점 영업 미확인",
+        "note": "프레세페 미니어처 공방 거리",
         "googleQuery": "Via San Gregorio Armeno Napoli",
         "sort": 124
       },
@@ -817,6 +818,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Gino Sorbillo",
+        "description": "비아 데이 트리부날리에 있는 나폴리의 유명한 피자집이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "12/26 점심"
+        ],
+        "note": "구시가지 산책 중 점심",
+        "googleQuery": "Gino Sorbillo Via dei Tribunali 32 Napoli",
+        "sort": 125
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.25533,
+          40.85041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "스파카나폴리·구시가지",
         "description": "나폴리 구시가지를 가로지르는 좁고 활기찬 골목으로, 오래된 건물과 상점·길거리 음식이 어우러져요.",
         "group": "naples",
@@ -825,9 +851,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 13:00 전후 산책"
+          "12/26 방문 완료"
         ],
-        "note": "점심 뒤 Via Toledo까지 자유 산책",
+        "note": "점심 뒤 비아 톨레도까지 산책",
         "googleQuery": "Spaccanapoli Naples",
         "sort": 130
       },
@@ -900,9 +926,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:00 전후"
+          "12/26 방문 완료"
         ],
-        "note": "톨레도 지하철역 내부 관람과 연결",
+        "note": "스파카나폴리에서 톨레도 지하철역으로 이어진 산책길",
         "googleQuery": "Via Toledo Naples",
         "sort": 140
       },
@@ -917,31 +943,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Mennella Il Gelato (Via Toledo)",
-        "description": "비아 톨레도에 있는 젤라토 가게로, 톨레도 지하철역으로 가는 길에 들러요.",
-        "group": "naples",
-        "region": "naples",
-        "groups": [
-          "naples"
-        ],
-        "dates": [
-          "12/26 13:40 전후 젤라토"
-        ],
-        "note": "Google Maps 토요일 영업시간 기준 · 공휴일 영업은 미확인",
-        "googleQuery": "Mennella Il Gelato Via Toledo 110 Napoli",
-        "sort": 141
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.249114,
-          40.843612
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "톨레도 지하철역 (Linea 1)",
         "description": "푸른 모자이크와 빛을 활용한 예술적인 지하철역으로, 에스컬레이터 주변 공간이 유명해요.",
         "group": "naples",
@@ -950,9 +951,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:00 전후 · 역 개방 시"
+          "12/26 방문 완료"
         ],
-        "note": "푸른 모자이크와 에스컬레이터 내부 관람 · 관람 뒤 Linea 1로 Vanvitelli 이동",
+        "note": "지하철역을 둘러본 뒤 1호선으로 Vanvitelli역 이동",
         "googleQuery": "Toledo Metro Station Napoli",
         "sort": 142
       },
@@ -975,7 +976,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:35 전후"
+          "12/26 이용"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Vanvitelli metro Napoli",
@@ -1000,7 +1001,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:40 전후"
+          "12/26 이용"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Funicolare di Chiaia Cimarosa Napoli",
@@ -1025,7 +1026,7 @@
           "naples"
         ],
         "dates": [
-          "12/26 14:50 전후"
+          "12/26 이용"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Funicolare di Chiaia Parco Margherita Napoli",
@@ -1042,25 +1043,25 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Don Vincè",
-        "description": "숙소에서 걸어갈 수 있는 키아이아의 식당으로, 피자와 파스타를 먹을 수 있어요.",
+        "name": "Antica Osteria Da Tonino dal 1880",
+        "description": "키아이아 숙소 옆 거리에 있는 오래된 식당이에요.",
         "group": "naples",
         "region": "naples",
         "groups": [
           "naples"
         ],
         "dates": [
-          "12/26 19:00 전후 저녁"
+          "12/26 저녁"
         ],
-        "note": "예약 없이 방문 · 자리가 없으면 포장",
-        "googleQuery": "Don Vince Via Principessa Rosina Pignatelli 205 Napoli",
-        "sort": 148
+        "note": "숙소에서 걸어서 저녁 식사",
+        "googleQuery": "Antica Osteria Da Tonino dal 1880 Napoli",
+        "sort": 147
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.234737,
-          40.833914
+          14.236,
+          40.83584
         ]
       }
     },
@@ -1127,7 +1128,7 @@
         "dates": [
           "12/24 방문 완료"
         ],
-        "note": "크리스마스이브에 다녀와서 12월 26일 일정에서 제외",
+        "note": "크리스마스이브 저녁 산책",
         "googleQuery": "Galleria Umberto I Naples",
         "sort": 150
       },
@@ -1175,9 +1176,9 @@
           "naples"
         ],
         "dates": [
-          "12/24 20:00 전후 선택 · 크리스마스트리·예수 탄생 장식"
+          "12/24 방문 완료"
         ],
-        "note": "12/6 트리 점등 보도 확인 · 체력과 현장 접근 상황에 따라 선택 · 표시용 광장 중심 좌표",
+        "note": "크리스마스이브 저녁 산책 · 표시용 광장 중심 좌표",
         "googleQuery": "Piazza Municipio Napoli",
         "sort": 155
       },
@@ -1200,9 +1201,9 @@
           "naples"
         ],
         "dates": [
-          "12/24 19:00 전후 이브 조명 산책길"
+          "12/24 방문 완료"
         ],
-        "note": "숙소에서 플레비시토 광장으로 이어지는 보행자 쇼핑 거리 · 이브 인파 통제 가능성은 12월 중순 확인",
+        "note": "숙소에서 플레비시토 광장으로 이어진 크리스마스이브 산책길",
         "googleQuery": "Via Chiaia Napoli",
         "sort": 158
       },
@@ -1227,7 +1228,7 @@
         "dates": [
           "12/24 방문 완료"
         ],
-        "note": "크리스마스이브에 다녀와서 12월 26일 일정에서 제외",
+        "note": "크리스마스이브 저녁 산책",
         "googleQuery": "Piazza del Plebiscito Naples",
         "sort": 160
       },
@@ -1275,9 +1276,9 @@
           "naples"
         ],
         "dates": [
-          "12/26 16:40 전후 노을 산책"
+          "가족 방문 일정에서 제외 (2026-12-26)"
         ],
-        "note": "밖에서만 보기 · 내부 무료 관람은 1/8까지 매진(12/26 확인) · 산책로에서만 감상",
+        "note": "12월 26일 노을 산책을 건너뜀",
         "googleQuery": "Castel dell'Ovo Naples",
         "sort": 170
       },
@@ -1300,9 +1301,9 @@
           "naples"
         ],
         "dates": [
-          "가족 방문 일정에서 제외 (2026-12-25)"
+          "12/26 방문 완료"
         ],
-        "note": "강풍 주의보로 제외 · 악천후에는 닫을 수 있음",
+        "note": "Vanvitelli역에서 걸어 올라가 성 안을 관람",
         "googleQuery": "Castel Sant'Elmo Via Tito Angelini 20/A Napoli",
         "sort": 175
       },
@@ -1325,9 +1326,9 @@
           "amalfi"
         ],
         "dates": [
-          "12/25 핵심"
+          "12/25 방문 완료"
         ],
-        "note": "아말피 해안 드라이브의 우선 목적지",
+        "note": "아말피 해안 드라이브의 첫 마을",
         "googleQuery": "Positano Italy",
         "sort": 180
       },
@@ -1342,6 +1343,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "푸로레 협곡 (Fiordo di Furore)",
+        "description": "절벽 사이로 바다가 좁게 들어온 협곡으로, 높은 돌다리와 작은 해변이 있어요.",
+        "group": "amalfi",
+        "region": "amalfi",
+        "groups": [
+          "amalfi"
+        ],
+        "dates": [
+          "12/25 방문 완료"
+        ],
+        "note": "포지타노에서 아말피로 가는 길에 들름",
+        "googleQuery": "Fiordo di Furore",
+        "sort": 185
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.55471,
+          40.61462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "아말피 두오모",
         "description": "옛 해상 공화국 아말피의 중심에 있는 성당으로, 높은 계단과 화려한 정면 장식이 특징이에요.",
         "group": "amalfi",
@@ -1350,9 +1376,9 @@
           "amalfi"
         ],
         "dates": [
-          "12/25 간편식 점심 전후"
+          "12/25 방문 완료"
         ],
-        "note": "아말피는 지참한 간편식 점심과 두오모 중심",
+        "note": "두오모 주변 산책",
         "googleQuery": "Duomo di Amalfi",
         "sort": 190
       },
@@ -1367,6 +1393,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Gran Caffè Amalfi",
+        "description": "아말피 해안 도로변에 있는 카페 겸 식당이에요.",
+        "group": "amalfi",
+        "region": "amalfi",
+        "groups": [
+          "amalfi"
+        ],
+        "dates": [
+          "12/25 점심"
+        ],
+        "note": "아말피 산책 중 점심",
+        "googleQuery": "Gran Caffè Corso delle Repubbliche Marinare 37 Amalfi",
+        "sort": 191
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.60422,
+          40.63408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "라벨로·빌라 루폴로",
         "description": "해안 위쪽 언덕 마을과 역사적인 별장 정원으로, 지중해 전망을 감상할 수 있어요.",
         "group": "amalfi",
@@ -1375,9 +1426,9 @@
           "amalfi"
         ],
         "dates": [
-          "12/25 포지타노 다음"
+          "가족 방문 일정에서 제외 (2026-12-25)"
         ],
-        "note": "빌라 루폴로 성탄절 13:00 입장 마감, 13:30 종료",
+        "note": "12월 25일 드라이브에서 건너뜀",
         "googleQuery": "Villa Rufolo Ravello",
         "sort": 200
       },
@@ -1400,9 +1451,9 @@
           "amalfi"
         ],
         "dates": [
-          "12/25 선택"
+          "12/25 방문 완료"
         ],
-        "note": "아말피를 15:30 전에 떠나고 SS163이 열려 있을 때만 추가",
+        "note": "이른 저녁을 먹고 시내 산책",
         "googleQuery": "Piazza Tasso Sorrento",
         "sort": 205
       },
@@ -1411,6 +1462,31 @@
         "coordinates": [
           14.37565,
           40.62623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fauno Bar",
+        "description": "소렌토 타소 광장에 있는 카페 겸 식당이에요.",
+        "group": "amalfi",
+        "region": "amalfi",
+        "groups": [
+          "amalfi"
+        ],
+        "dates": [
+          "12/25 이른 저녁"
+        ],
+        "note": "소렌토에 도착해 이른 저녁",
+        "googleQuery": "Fauno Bar Piazza Tasso 13 Sorrento",
+        "sort": 206
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.37573,
+          40.6261
         ]
       }
     },
