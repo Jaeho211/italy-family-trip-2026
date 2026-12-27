@@ -35,7 +35,7 @@ class BuildDataTest(unittest.TestCase):
 
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
-        self.assertEqual(sum(len(day["reminders"]) for day in days), 9)
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 8)
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
     def test_meal_recommendations(self):
@@ -86,7 +86,7 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         states = [d['done'] for d in data['days']]
         self.assertEqual(states, sorted(states, reverse=True))  # Recorded in order, never ahead of the trip.
-        self.assertTrue(all(states[:4]))
+        self.assertTrue(all(states[:5]))
         done = [d for d in data['days'] if d['done']]
         dates = {d['date'] for d in done}
         self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
@@ -122,17 +122,15 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Linea 2', days['2026-12-28']['steps'][0]['text'])
         self.assertNotIn('택시', days['2026-12-28']['steps'][0]['text'])
 
-    def test_pompeii_guide_pickup(self):
+    def test_pompeii_visited_day(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-27')
         text = ' '.join(s['text'] for s in day['steps'])
-        self.assertIn('08:40', day['steps'][0]['text'])
-        self.assertIn('13:00 점심', text)
-        self.assertNotIn('EAV', text)
-        self.assertNotIn('Linea 2', text)
-        self.assertEqual([n['label'] for s in day['steps'] for n in s.get('nav', [])], ['픽업 위치 지도', '식당 지도', '카페 지도'])
-        self.assertTrue({170, 172} <= set(day['places']))
-        self.assertLess(text.index('노을'), text.index('커피'))  # Coffee waits until well after lunch.
-        self.assertFalse({90, 92} & set(day['places']))
+        self.assertTrue(day['done'])
+        for phrase in ('08:40 가이드 차량', '09:10~11:40', '11:40~13:20 가이드 차량', '13:20~15:00 Scicchitano', '산카를로 극장', '카스텔 델로보', 'NAPOLI 사인', '19:30 전후 Pizza 3.0 Ciro Cascella'):
+            self.assertIn(phrase, text)
+        self.assertEqual(set(day['places']), {110, 149, 152, 170})
+        self.assertFalse(any(s.get('nav') for s in day['steps']))
+        self.assertFalse({90, 92, 172} & set(day['places']))
 
     def test_pompeii_day_cover(self):
         data = build_data(ROOT)

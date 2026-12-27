@@ -724,9 +724,9 @@
           "naples"
         ],
         "dates": [
-          "12/27 09:30 한국어 투어 확정"
+          "12/27 방문 완료"
         ],
-        "note": "12/27 가이드 차량으로 이동 · 포르타 마리나 수페리오레 매표소 집합 · 가족 4인 입장권 발권 완료",
+        "note": "한국어 가이드 투어 관람 · 가이드 차량으로 왕복",
         "googleQuery": "Pompeii Archaeological Park Porta Marina",
         "sort": 110
       },
@@ -1099,9 +1099,9 @@
           "naples"
         ],
         "dates": [
-          "12/27 19:30 저녁"
+          "12/27 저녁 포장"
         ],
-        "note": "저녁 영업은 19:30 시작(Google Maps, 12/25 확인) · 예약 없이 방문",
+        "note": "피자를 포장해 숙소에서 저녁 식사",
         "googleQuery": "Pizza 3.0 Ciro Cascella Via San Pasquale 68 Napoli",
         "sort": 149
       },
@@ -1174,9 +1174,9 @@
           "naples"
         ],
         "dates": [
-          "가족 방문 일정에서 제외 (2026-12-25)"
+          "12/27 방문 완료"
         ],
-        "note": "12월 26일 동선에서 빠져 제외",
+        "note": "오후 산책 중 극장 외관 사진 촬영",
         "googleQuery": "Teatro di San Carlo Napoli",
         "sort": 152
       },
@@ -1299,9 +1299,9 @@
           "naples"
         ],
         "dates": [
-          "12/27 14:30 해안 산책"
+          "12/27 방문 완료"
         ],
-        "note": "성 안은 무료 관람 매진 · 밖에서 보고 해안 길로 이동",
+        "note": "오후 산책 중 성 외관과 해안 풍경 사진 촬영",
         "googleQuery": "Castel dell'Ovo Naples",
         "sort": 170
       },
@@ -1324,9 +1324,9 @@
           "naples"
         ],
         "dates": [
-          "12/27 15:45 휴식·노을"
+          "가족 방문 기록에 포함하지 않음 (2026-12-27)"
         ],
-        "note": "일부 구역이 닫혀 있다는 방문 후기가 있어 놀이터 이용은 현장 확인",
+        "note": "실제 방문 여부가 확인되지 않아 12월 27일 지도에서 제외",
         "googleQuery": "Villa Comunale di Napoli",
         "sort": 172
       },
