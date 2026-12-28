@@ -165,12 +165,14 @@
   <h3>12월 29일 화요일 · 바티칸과 백조의 호수</h3>
   <p class="day-card__meta">7일차 · 로마 2/5박</p>
   <span class="status tentative">일정 합의</span><span class="status verified">박물관·공연 확인</span><span class="status confirmed">바티칸 09:00 단체투어 예약 완료</span><span class="status verified">발레 2석 예매 완료</span>
-  <p class="route">Vatican Museums → Sistine Chapel → St. Peter's Basilica·Square → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소</p>
+  <p class="route">숙소 → 택시 → Ottaviano역 미팅 → Vatican Museums → Sistine Chapel → St. Peter's Basilica·Square → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 바티칸 09:00 투어의 최종 집합 시각·장소와 입장권 안내를 확인해요.</li>
+    <li>전원 여권(사진·사본 가능), 현장 비용용 현금, 작은 가방, 접이식 우산, 3.5mm 이어폰(선택) 준비 · 무릎·어깨를 가리는 복장과 운동화</li>
   </ul>
   <ul>
-    <li data-place-ids="10">예약 안내에 맞춰 집합 · 09:00 바티칸 단체 정규투어 시작(예약 완료)</li>
+    <li data-place-ids="7,13">08:00 숙소에서 FREENOW 또는 Uber Taxi로 택시 호출 → 08:10~08:20 탑승 목표 · 목적지 Ottaviano Metro역 (Via di Tor Millina 25에서 출발) <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Ottaviano+Metro+Station+Roma" target="_blank" rel="noopener">미팅역 위치</a></li>
+    <li data-place-ids="13">08:40까지 Ottaviano역 도착 목표 · 지상에서 지하 1층으로 내려가 개찰구 밖 음료 자판기·FOTOTESSERA 사진 부스 앞에서 대기 (지하철 표 불필요)</li>
+    <li data-place-ids="13,10">09:00 바티칸 단체 정규투어 미팅·출발 · 지각 시 합류 불가 · 약 4시간 도보 투어 예상</li>
     <li data-place-ids="10">오전 바티칸 박물관과 시스티나 성당</li>
     <li data-place-ids="20">투어 동선에 따라 성베드로 대성당 내부와 광장 관람 · 실제 종료 시각과 보안 통제에 맞춰 조정</li>
     <li data-meal-id="1229-lunch" data-place-ids="22,24,7">늦은 점심 후 Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리를 따라 Navona 숙소 방향으로 이동</li>
@@ -187,7 +189,9 @@
     <summary>운영·예약 확인 더보기</summary>
     <ul>
       <li>2026년 공식 달력상 12월 29일은 바티칸 박물관 정규 개관일</li>
-      <li>09:00 단체 정규투어(14~20명) 예약 확정 · 2026-11-29 사용자 확인. 상품 안내상 박물관·성베드로 대성당 내부 입장, 패스트트랙, 입장권 할인 이벤트, 수신기 비용 없음. 입장권 결제·발권 및 어린이 요금은 별도 확인</li>
+      <li>09:00 단체투어 예약 확정 · 12/28 가이드 최종 미팅 안내 확인. 박물관 입장권은 단체 티켓으로 개인표를 별도 구매하지 않음</li>
+      <li>면허 택시는 ZTL에 진입 가능하나 숙소 현관 앞 정차는 보장되지 않음. 배차 지연 또는 골목 진입이 어려우면 <a href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+della+Chiesa+Nuova+27+Roma" target="_blank" rel="noopener">Piazza della Chiesa Nuova 택시 승강장</a>(도보 약 5분)으로 이동해 탑승</li>
+      <li>40×30cm 이상 배낭, 셀카봉·삼각대·유리병·손톱깎이·장우산은 숙소에 두고, 성당 예약 현장 비용은 가이드 안내에 맞춰 현금 준비</li>
       <li>성베드로 대성당 일반 입장과 보안 통제는 2026년 공식 공지 후 재확인</li>
       <li>상품에 대성당 내부 입장이 포함되나 실제 전용 통로 이용 및 보안검색 방식은 투어 안내에 따름</li>
       <li>20:00 공연은 Fumi Kaneko와 Vadim Muntagirov 출연 회차</li>

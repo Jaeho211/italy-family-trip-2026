@@ -28,9 +28,12 @@
 
 <span class="status tentative">일정 합의</span><span class="status verified">박물관·공연 확인</span><span class="status confirmed">바티칸 09:00 단체투어 예약 완료</span><span class="status verified">발레 2석 예매 완료</span><span class="status recheck">대성당 시간 재확인</span>
 
-[바티칸 박물관](https://www.google.com/maps/search/?api=1&query=Vatican+Museums){ target="_blank" rel="noopener" } → 시스티나 성당 → [성베드로 광장](https://www.google.com/maps/search/?api=1&query=St+Peters+Square+Vatican){ target="_blank" rel="noopener" } → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소
+숙소 → 택시 → [Ottaviano역](https://www.google.com/maps/search/?api=1&query=Ottaviano+Metro+Station+Roma){ target="_blank" rel="noopener" } → [바티칸 박물관](https://www.google.com/maps/search/?api=1&query=Vatican+Museums){ target="_blank" rel="noopener" } → 시스티나 성당 → [성베드로 광장](https://www.google.com/maps/search/?api=1&query=St+Peters+Square+Vatican){ target="_blank" rel="noopener" } → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소
 
-- **09:00 이태리시티투어 단체 정규투어(14~20명)** 예약 확정(2026-11-29 사용자 확인). 실제 집합 시각·장소는 예약 안내에 따릅니다.
+- **08:00 숙소에서 FREENOW 또는 Uber Taxi 호출** → 08:10~08:20 탑승 목표. 도보 투어에 대비해 가족 체력을 아끼고자 택시로 이동합니다. 목적지는 Ottaviano Metro역입니다.
+- **08:40까지 도착 목표:** 지하철 A선 Ottaviano역 지하 1층 개찰구 밖 음료 자판기와 FOTOTESSERA 사진 부스 앞. 지상에서 한 층만 내려가면 되고 지하철 표는 필요 없습니다. 09:00 미팅에 지각하면 합류 불가(2026-12-28 가이드 안내).
+- 숙소는 ZTL 구역이나 면허 택시는 진입 가능합니다. 현관 앞 정차·배차는 보장되지 않으며 지연되면 [Piazza della Chiesa Nuova 택시 승강장](https://www.google.com/maps/search/?api=1&query=Piazza+della+Chiesa+Nuova+27+Roma){ target="_blank" rel="noopener" }(도보 약 5분)으로 이동합니다.
+- **09:00 이태리시티투어 단체 정규투어** 약 4시간 예상. 단체 입장권을 따로 구매하지 않고, 전원 여권(사진·사본 가능)과 현장 비용용 현금 준비. 작은 가방, 접이식 우산, 선택 3.5mm 이어폰, 무릎·어깨를 가리는 복장과 운동화 착용. 셀카봉·삼각대·유리병·손톱깎이·장우산은 두고 갑니다.
 - 오전에 바티칸 박물관과 시스티나 성당을 관람하고 투어 동선에 따라 성베드로 대성당 내부와 광장을 방문합니다. 종료 시각은 확인 후 조정합니다.
 - 상품 안내상 대성당 내부 입장, 패스트트랙, 입장권 할인 이벤트, 수신기 비용 없음이 명시되어 있습니다. 실제 전용 통로 이용·보안검색 방식과 연말 통제는 재확인합니다.
 - 늦은 점심 후 **Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리**를 따라 나보나 숙소 방향으로 걷습니다. 산탄젤로성 내부 관람은 넣지 않습니다.

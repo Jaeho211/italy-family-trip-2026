@@ -122,6 +122,21 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Linea 2', days['2026-12-28']['steps'][0]['text'])
         self.assertNotIn('택시', days['2026-12-28']['steps'][0]['text'])
 
+    def test_vatican_taxi_meeting(self):
+        data = build_data(ROOT)
+        day = next(d for d in data["days"] if d["date"] == "2026-12-29")
+        self.assertIn("08:00", day["steps"][0]["text"])
+        self.assertIn("택시", day["steps"][0]["text"])
+        self.assertIn("08:40", day["steps"][1]["text"])
+        self.assertIn("FOTOTESSERA", day["steps"][1]["text"])
+        self.assertIn("09:00", day["steps"][2]["text"])
+        self.assertIn(13, day["places"])
+        self.assertIn(13, day["steps"][1]["places"])
+        self.assertTrue(day["steps"][0]["nav"][0]["url"].startswith("https://"))
+        place = next(p for p in data["places"] if p["properties"]["sort"] == 13)
+        self.assertIn("Ottaviano", place["properties"]["name"])
+        self.assertIn("12/29", place["properties"]["dates"][0])
+
     def test_pompeii_visited_day(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-27')
         text = ' '.join(s['text'] for s in day['steps'])

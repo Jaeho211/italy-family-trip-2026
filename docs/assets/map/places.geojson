@@ -194,7 +194,7 @@
         "dates": [
           "12/29 09:00 단체투어 예약 완료"
         ],
-        "note": "09:00 예약 확정 단체투어로 바티칸 박물관과 시스티나 성당 관람 · 집합 시각·장소 확인",
+        "note": "09:00 Ottaviano역 미팅 후 단체투어로 박물관과 시스티나 성당 관람",
         "googleQuery": "Vatican Museums",
         "sort": 10
       },
@@ -253,6 +253,31 @@
         "coordinates": [
           12.50091,
           41.90054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ottaviano역 (바티칸 투어 미팅)",
+        "description": "바티칸 인근 지하철 A선 역으로, 이번 투어는 지하 1층 개찰구 밖 자판기·사진 부스 앞에서 만나요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/29 09:00 미팅 · 08:40 도착 목표"
+        ],
+        "note": "08:00 숙소에서 택시 호출 · 지상에서 지하 1층으로 내려가기 · 지하철 표 불필요",
+        "googleQuery": "Ottaviano Metro Station Roma",
+        "sort": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4581815,
+          41.909309
         ]
       }
     },
