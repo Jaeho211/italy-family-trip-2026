@@ -461,7 +461,7 @@ p, li { line-height: 1.7; }
   .top-nav { display: none; }
   .install-button, .pwa-update-button { min-height: 34px; padding: 5px 13px; font-size: 13px; }
   .tab-bar {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(4, 1fr);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
     padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
     background: color-mix(in srgb, var(--surface) 92%, transparent);
     backdrop-filter: saturate(1.4) blur(16px); -webkit-backdrop-filter: saturate(1.4) blur(16px);
@@ -736,3 +736,52 @@ p, li { line-height: 1.7; }
 .meal-photo figcaption small { font-size:11px; overflow-wrap:anywhere; }
 .meal-photo figcaption a { color:inherit; }
 @media (max-width:520px) { .meal-photo-image { aspect-ratio:4 / 3; } .meal-actions a { flex:1 1 28%; min-width:0; font-size:13px; padding:9px 6px; } }
+
+/* Independent restaurant recommendation catalog — same cards as the itinerary. */
+.restaurant-recommendations { max-width: 1000px; padding-block: 18px 56px; }
+.restaurant-recommendations .meal-head { margin: 14px 0 20px; }
+.restaurant-today { margin-bottom: 20px; }
+.restaurant-today h2 { font-size: 19px; margin-bottom: 10px; }
+.restaurant-today-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 8px; }
+.restaurant-today-links a { display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 60px; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; text-decoration: none; }
+.restaurant-today-links a > .icon:first-child { color: var(--accent); }
+.restaurant-today-links a > span { flex: 1; display: grid; gap: 3px; }
+.restaurant-today-links strong { font-size: 15px; }
+.restaurant-today-links small { font-size: 13px; color: var(--muted); }
+.restaurant-controls { display: grid; gap: 12px; border: 1px solid var(--border); padding: 14px; border-radius: var(--radius-sm); background: var(--surface); margin-bottom: 16px; }
+.restaurant-controls .meal-filter { margin-bottom: 0; }
+.restaurant-city-filter button { flex: 1; }
+.restaurant-search-row { display: grid; grid-template-columns: 1fr 1.5fr; gap: 10px; }
+.restaurant-search-row label { display: grid; gap: 5px; font-size: 13px; font-weight: 650; color: var(--muted); min-width: 0; }
+.restaurant-search-row input, .restaurant-search-row select { width: 100%; min-width: 0; min-height: 44px; padding: 9px 10px; border: 1px solid var(--border-strong); border-radius: 9px; font: inherit; font-size: 15px; color: var(--ink); background: var(--bg); }
+.restaurant-area { margin-block: 22px 28px; }
+.restaurant-area > h2 { display: flex; gap: 8px; align-items: baseline; font-size: 22px; margin-bottom: 12px; }
+.restaurant-area > h2 small { flex: none; font-size: 13px; color: var(--muted); font-weight: 600; }
+.restaurant-grid { grid-template-columns: repeat(2, minmax(0,1fr)); align-items: start; }
+.restaurant-grid .meal-restaurant h3 { font-size: 20px; line-height: 1.35; overflow-wrap: anywhere; }
+.meal-address { display: flex; align-items: flex-start; gap: 6px; color: var(--muted); font-size: 13px!important; }
+.meal-address .icon { margin-top: 3px; }
+.meal-hours { color: var(--accent-deep); font-weight: 650; font-size: 14px!important; }
+.meal-checked { color: var(--muted); font-size: 12px!important; }
+.restaurant-empty { padding: 24px; text-align: center; border: 1px dashed var(--border-strong); border-radius: var(--radius-sm); }
+.restaurant-empty button { margin-top: 12px; min-height: 44px; padding: 8px 14px; border: 1px solid var(--border-strong); border-radius: 9px; background: var(--surface); }
+@media (min-width:721px) and (max-width:950px) {
+  .site-header-inner { gap: 12px; }
+  .top-nav { gap: 2px; }
+  .top-nav a { padding-inline: 8px; white-space: nowrap; font-size: 14px; }
+  .brand { gap: 5px; }
+}
+@media (max-width:720px) {
+  .restaurant-grid { grid-template-columns: 1fr; }
+  .restaurant-today-links { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .restaurant-today-links a { gap: 7px; padding: 10px; align-items: flex-start; }
+  .restaurant-today-links a > .icon:last-child { display: none; }
+  .restaurant-today-links strong { font-size: 14px; }
+  .restaurant-city-filter button { flex: 1 1 auto; padding-inline: 8px; white-space: nowrap; }
+  .restaurant-controls { gap: 10px; padding: 12px; }
+}
+@media (max-width:520px) {
+  .restaurant-search-row { grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: 8px; }
+  .restaurant-recommendations .meal-toolbar a { width: auto; }
+  .restaurant-grid .meal-actions a { flex: 1 1 30%; padding: 9px 5px; font-size: 12px; gap: 4px; white-space: nowrap; }
+}

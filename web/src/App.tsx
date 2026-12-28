@@ -7,6 +7,8 @@ import ReservationsPage from './ReservationsPage';
 import DocumentsPage from './DocumentsPage';
 import Icon from './Icon';
 import MealPage from './MealPage';
+import RestaurantRecommendationsPage from './RestaurantRecommendationsPage';
+import type { RestaurantRecommendation } from './RestaurantRecommendationsPage';
 import type { Meal } from './MealPage';
 import type { Walk } from './MapPage';
 import './styles.css';
@@ -24,8 +26,8 @@ type Place = {
     note?: string; description?: string; dates?: string[]; googleQuery?: string };
   geometry: { type: 'Point'; coordinates: [number, number] };
 };
-type TripData = { days: TripDay[]; places: Place[]; walks?: Walk[]; meals?: Meal[] };
-type Tab = 'home' | 'schedule' | 'map' | 'reservations';
+type TripData = { days: TripDay[]; places: Place[]; walks?: Walk[]; meals?: Meal[]; restaurantRecommendations?: RestaurantRecommendation[] };
+type Tab = 'home' | 'schedule' | 'map' | 'food' | 'reservations';
 
 const base = import.meta.env.BASE_URL;
 const image = (filename: string, small = false) => base + 'photos/' + (small ? 'sm/' : '') + filename + '.jpg';
@@ -135,6 +137,7 @@ function Header({ tab }: {tab: Tab}) {
       <nav aria-label="주요 메뉴" className="top-nav">
         <a href="#/schedule" aria-current={tab === 'schedule' ? 'page' : undefined}>전체 일정</a>
         <a href={mapUrl()} aria-current={tab === 'map' ? 'page' : undefined}>여행 지도</a>
+        <a href="#/food" aria-current={tab === 'food' ? 'page' : undefined}>식당 추천</a>
         <a href="#/reservations" aria-current={tab === 'reservations' ? 'page' : undefined}>예약 현황</a>
       </nav>
       <PwaControls />
@@ -146,6 +149,7 @@ function TabBar({ tab }: {tab: Tab}) {
     {key: 'home', href: '#/', label: '홈', icon: 'home'},
     {key: 'schedule', href: '#/schedule', label: '일정', icon: 'calendar'},
     {key: 'map', href: mapUrl(), label: '지도', icon: 'map'},
+    {key: 'food', href: '#/food', label: '식당', icon: 'food'},
     {key: 'reservations', href: '#/reservations', label: '예약', icon: 'ticket'},
   ];
   return <nav className="tab-bar" aria-label="하단 메뉴">
@@ -308,7 +312,7 @@ function Home({ data, goDay }: {data: TripData; goDay: (date: string) => void}) 
         <a href="#/docs/checklist"><Icon name="list" size={26} /><strong>여행 준비 체크리스트</strong><span>준비물과 꼭 해결할 일</span></a>
         <a href={mapUrl()}><Icon name="map" size={26} /><strong>여행 지도</strong><span>권역·날짜별 장소</span></a>
         <a href="#/docs/itinerary"><Icon name="doc" size={26} /><strong>상세 일정 문서</strong><span>전체 계획과 공식 출처</span></a>
-        <a href="#/restaurants"><Icon name="pin" size={26} /><strong>식당 찾기</strong><span>로마·나폴리·오르비에토 후보 검색</span></a>
+        <a href="#/food"><Icon name="food" size={26} /><strong>식당 추천</strong><span>도시·음식 종류별 추천 식당</span></a>
         <a href="#/docs/accommodation"><Icon name="bed" size={26} /><strong>숙소·도시별 안내</strong><span>상세 여행 자료</span></a>
       </div>
     </section>
@@ -572,6 +576,7 @@ export default function App() {
   const mealRoute = hash.match(/^#\/meal\/([0-9]{4}-(?:lunch|dinner))$/);
   const meal = data?.meals?.find(item => item.id === mealRoute?.[1]);
   const documentRoute = hash.match(/^#\/docs\/([a-z-]+)(?:\/([^/]+))?$/);
+  const foodView = hash === '#/food';
   const restaurantView = hash === '#/restaurants' || hash.startsWith('#/restaurants?');
 
   useEffect(() => {
@@ -611,6 +616,7 @@ export default function App() {
   const current = useMemo(() => data?.days.find(day => day.date === route), [data, route]);
   const goDay = (date: string) => { window.location.hash = '#/day/' + date; };
   const tab: Tab = reservationsView ? 'reservations' : mapDate !== null ? 'map'
+    : foodView || restaurantView ? 'food'
     : current || mealRoute || hash === '#/schedule' ? 'schedule' : 'home';
   return <div className={restaurantView ? 'app-shell restaurant-mode' : 'app-shell'}>
     <Header tab={tab} />
@@ -619,7 +625,8 @@ export default function App() {
     {data && <div className="view" key={hash}>
       {documentRoute
         ? <DocumentsPage slug={documentRoute[1]} anchor={documentRoute[2]} />
-        : restaurantView ? <main className="wrap document-page restaurant-page"><div className="restaurant-head"><a className="back-link" href="#/">← 홈</a><h1>식당 찾기</h1></div><iframe className="restaurant-widget" title="로마·나폴리·오르비에토 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
+        : foodView ? <RestaurantRecommendationsPage recommendations={data.restaurantRecommendations || []} meals={data.meals || []} today={localToday()} region={data.days.find(day => day.date === localToday())?.region} />
+        : restaurantView ? <main className="wrap document-page restaurant-page"><div className="restaurant-head"><a className="back-link" href="#/food">← 식당 추천</a><h1>식당 찾기</h1></div><iframe className="restaurant-widget" title="로마·나폴리·오르비에토 식당 검색" allow="geolocation" src={base + 'assets/map/restaurants.html' + (hash.includes('?') ? hash.slice(hash.indexOf('?')) : '')} /></main>
         : mealRoute ? (meal ? <MealPage meal={meal} /> : <main className="wrap document-page"><a href="#/schedule">← 전체 일정</a><p>식사 추천을 찾을 수 없어요.</p></main>)
         : reservationsView
         ? <ReservationsPage />

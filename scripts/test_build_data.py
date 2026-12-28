@@ -52,6 +52,24 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(len(meals['1230-lunch']['candidates']), 2)
         self.assertIn('예약 없음', meals['1231-dinner']['context'])
 
+    def test_independent_restaurant_catalog(self):
+        data = build_data(ROOT)
+        source = json.loads((ROOT / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))
+        rows = data['restaurantRecommendations']
+        ids = {r['id'] for r in rows}
+        self.assertEqual(len(rows), len(ids))
+        self.assertEqual(ids, set(source['restaurants']) | set(source['additionalRestaurants']))
+        self.assertEqual({r['city'] for r in rows}, {'rome', 'naples', 'civita', 'pompeii'})
+        self.assertTrue(all(r['area'] and r['categories'] and r['source'].startswith('https://') for r in rows))
+        by_id = {r['id']: r for r in rows}
+        self.assertEqual(by_id['sorbillo']['checked'], source['checked'])
+        self.assertEqual(by_id['igio-trastevere']['checked'], '2026-12-28')
+        self.assertIn('한식', by_id['igio-trastevere']['categories'])
+        self.assertIn('햄버거', by_id['camillo-navona']['categories'])
+        active_ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
+        self.assertFalse(active_ids & set(source['additionalRestaurants']))
+        self.assertIn('sorbillo', ids - active_ids)  # Completed-day candidates stay independently searchable.
+
     def test_meal_photo_registry(self):
         registry = json.loads((ROOT / 'web/src/meal-photos.json').read_text(encoding='utf-8'))
         photos, assignments = registry['photos'], registry['restaurants']

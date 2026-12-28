@@ -137,6 +137,24 @@ def build_data(root):
     walks = [walk for walk in walks if walk['properties']['date'] not in done_dates]
     meal_source = json.loads((root / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))
     catalog = meal_source['restaurants']
+    # Independent recommendations include candidates from completed days and
+    # newly researched options that do not alter any scheduled meal.
+    additional = meal_source.get('additionalRestaurants', {})
+    if set(catalog) & set(additional):
+        raise ValueError('Duplicate restaurant ID in independent catalog')
+    restaurant_recommendations = []
+    for rid, restaurant in {**catalog, **additional}.items():
+        required = ('name', 'address', 'city', 'area', 'categories', 'menu', 'reason', 'source', 'sourceType')
+        if not all(restaurant.get(k) for k in required) or not restaurant['source'].startswith('https://'):
+            raise ValueError(f'Incomplete restaurant: {rid}')
+        if restaurant['city'] not in {'rome', 'naples', 'pompeii', 'civita'}:
+            raise ValueError(f'Invalid restaurant city: {rid}')
+        if restaurant['sourceType'] not in {'official', 'secondary', 'candidate'}:
+            raise ValueError(f'Invalid restaurant source type: {rid}')
+        checked = restaurant.get('checked') or meal_source['checked']
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', checked):
+            raise ValueError(f'Invalid restaurant checked date: {rid}')
+        restaurant_recommendations.append(dict(restaurant, id=rid, checked=checked))
     place_lookup = {p['properties']['sort']: p for p in places}
     refs = [(step['mealId'], day['date']) for day in days for step in day['steps'] if 'mealId' in step]
     meals = []
@@ -156,11 +174,11 @@ def build_data(root):
             raise ValueError(f'Invalid meal anchor: {mid}')
         for rid in ids:
             restaurant = catalog[rid]
-            if not all(restaurant.get(k) for k in ('name', 'address', 'categories', 'menu', 'reason', 'source', 'sourceType')) or not restaurant['source'].startswith('https://'):
-                raise ValueError(f'Incomplete restaurant: {rid}')
+            if restaurant['city'] != slot['city']:
+                raise ValueError(f'Restaurant city differs from meal: {mid}/{rid}')
         meals.append(dict(slot, coordinates=anchor['geometry']['coordinates'], candidates=[dict(catalog[rid], id=rid) for rid in ids], checked=meal_source['checked']))
     if len(refs) != len(seen) or {mid for mid, _ in refs} != seen:
         raise ValueError('Meal data and itinerary references differ')
-    return dict(days=days, places=places, walks=walks, meals=meals)
+    return dict(days=days, places=places, walks=walks, meals=meals, restaurantRecommendations=restaurant_recommendations)
 
 

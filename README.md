@@ -27,6 +27,7 @@ python web/scripts/publish_site.py
 ## 콘텐츠와 구조
 
 - `docs/*.md`: 일정·예약·체크리스트·도시별 안내·결정 정본. 확정 결론을 바꿀 때 날짜·이유를 `docs/decisions.md`에 기록합니다.
+- `docs/assets/journey/meals.json`: 날짜별 식사와 독립 [식당 추천](https://jaeho211.github.io/italy-family-trip-2026/#/food) 후보 정본.
 - `docs/assets/map/`: 공개 장소·식당 후보·산책로 GeoJSON/JSON 및 독립 식당 검색 위젯.
 - `docs/assets/journey/`: 장소 안내 데이터와 PWA 아이콘.
 - `research/`: 공식 출처·상세 근거·재확인 자료. Pages에 배포하지 않습니다.

@@ -31,21 +31,42 @@ function RestaurantPhoto({ restaurant }: {restaurant: Candidate}) {
   </figure>;
 }
 
-type Candidate = {
+export type Candidate = {
   id: string; name: string; address: string; categories: string[];
-  menu: string; reason: string; source: string; sourceType: 'official' | 'secondary' | 'candidate'; price?: string;
+  menu: string; reason: string; source: string; sourceType: 'official' | 'secondary' | 'candidate'; price?: string; hours?: string;
 };
 export type Meal = {
   id: string; date: string; meal: string; area: string; time: string; context: string;
   city: string; anchor: number; coordinates: [number, number]; candidates: Candidate[]; checked: string;
 };
 const sourceLabels = { official: '공식 안내', secondary: '여행 정보', candidate: '기존 지도 후보' };
-const cityLabels: Record<string,string> = {rome:'로마',naples:'나폴리',civita:'오르비에토',pompeii:'폼페이'};
-const mapSearch = (query: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
+export const cityLabels: Record<string,string> = {rome:'로마',naples:'나폴리',civita:'오르비에토',pompeii:'폼페이'};
+export const mapSearch = (query: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
 const directions = (r: Candidate) => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(r.name + ', ' + r.address) + '&travelmode=walking';
 function nearbyMap(meal: Meal) {
   if (meal.city === 'pompeii') return mapSearch('restaurants near Pompei Scavi Villa dei Misteri, Pompei, Italy');
   return '#/restaurants?' + new URLSearchParams({city:meal.city, near:meal.coordinates.join(','), label:meal.area}).toString();
+}
+
+export function RestaurantCard({ restaurant: r, checked, showChecked = false, heading: Heading = 'h2' }: {
+  restaurant: Candidate; checked: string; showChecked?: boolean; heading?: 'h2' | 'h3';
+}) {
+  return <article className="meal-restaurant">
+        <RestaurantPhoto restaurant={r} />
+        <div className="meal-kicker"><Icon name="food" size={15} />{r.categories.join(' · ')}<span>· {sourceLabels[r.sourceType]}</span></div>
+        <Heading>{r.name}</Heading>
+        <p className="meal-address"><Icon name="pin" size={14} />{r.address}</p>
+        <p>{r.reason}</p>
+        <p className="meal-menu">{r.menu}</p>
+        {r.price && <p className="meal-price">{r.price} <small>({checked.slice(5)} 기준)</small></p>}
+        {r.hours && <p className="meal-hours">{r.hours}</p>}
+        {showChecked && <p className="meal-checked">확인 {checked} · 방문 전 영업 확인</p>}
+        <div className="meal-actions">
+          <a href={r.source} target="_blank" rel="noopener noreferrer">{r.sourceType === 'official' ? '메뉴·공식 안내' : '식당 정보'} <Icon name="external" size={14} /></a>
+          <a href={publicPhotos[r.id]?.source || restaurantGalleries[r.id] || mapSearch(r.name + ', ' + r.address)} target="_blank" rel="noopener noreferrer">식당 사진 <Icon name="external" size={14} /></a>
+          <a className="meal-directions" href={directions(r)} target="_blank" rel="noopener noreferrer"><Icon name="pin" size={16} />길찾기</a>
+        </div>
+      </article>;
 }
 
 export default function MealPage({ meal }: {meal: Meal}) {
@@ -79,19 +100,7 @@ export default function MealPage({ meal }: {meal: Meal}) {
       {filters.map(kind => <button type="button" key={kind} aria-pressed={filter === kind} onClick={() => setFilter(kind)}>{kind}</button>)}
     </div>
     <div className="meal-list">
-      {visible.map(r => <article className="meal-restaurant" key={r.id}>
-        <RestaurantPhoto restaurant={r} />
-        <div className="meal-kicker"><Icon name="food" size={15} />{r.categories.join(' · ')}<span>· {sourceLabels[r.sourceType]}</span></div>
-        <h2>{r.name}</h2>
-        <p>{r.reason}</p>
-        <p className="meal-menu">{r.menu}</p>
-        {r.price && <p className="meal-price">{r.price} <small>({meal.checked.slice(5)} 기준)</small></p>}
-        <div className="meal-actions">
-          <a href={r.source} target="_blank" rel="noopener noreferrer">{r.sourceType === 'official' ? '메뉴·공식 안내' : '식당 정보'} <Icon name="external" size={14} /></a>
-          <a href={publicPhotos[r.id]?.source || restaurantGalleries[r.id] || mapSearch(r.name + ', ' + r.address)} target="_blank" rel="noopener noreferrer">식당 사진 <Icon name="external" size={14} /></a>
-          <a className="meal-directions" href={directions(r)} target="_blank" rel="noopener noreferrer"><Icon name="pin" size={16} />길찾기</a>
-        </div>
-      </article>)}
+      {visible.map(r => <RestaurantCard key={r.id} restaurant={r} checked={meal.checked} />)}
     </div>
     <p className="meal-footnote">조사일 {meal.checked} · 추천 후보이며 예약된 식당은 아니에요. 연말 영업과 메뉴는 방문 시 확인하세요. 주변 지도는 기존 전체 후보를 보여줘요.</p>
     <section className="meal-ai">

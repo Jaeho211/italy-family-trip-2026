@@ -11,7 +11,9 @@
       "menu": "피자 · 다양한 푸드홀 음식",
       "reason": "역에 붙어 있고 각자 먹고 싶은 메뉴를 골라 시간을 조절하기 좋아요.",
       "source": "https://www.mercatocentrale.com/rome/artisans/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "테르미니역"
     },
     "lupa": {
       "name": "La Lupa Ristorante Romano",
@@ -23,7 +25,9 @@
       "menu": "까르보나라 · 아마트리치아나 · 살팀보카",
       "reason": "12:00부터 로마식 점심을 먹기 좋아요. 12/24 점심 영업도 공식 안내에 있어요.",
       "source": "https://www.laluparistoranteromano.it/en/restaurant-open-christmas-new-year-termini/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "테르미니역"
     },
     "alfredo": {
       "name": "A tavola da Alfredo",
@@ -37,7 +41,9 @@
       "reason": "테르미니역 근처에서 아이들과 메뉴를 다양하게 고를 수 있어요.",
       "source": "https://ristorantealfredoroma.com/en/",
       "sourceType": "official",
-      "price": "피자 €8~14 · 파스타 €10~15"
+      "price": "피자 €8~14 · 파스타 €10~15",
+      "city": "rome",
+      "area": "테르미니역"
     },
     "donna": {
       "name": "Pizzeria Donna Sofia a Chiaia",
@@ -49,7 +55,9 @@
       "menu": "마르게리타 · 쿠오포",
       "reason": "키아이아 산책길에서 피자와 튀김을 간단히 포장하기 좋은 후보예요.",
       "source": "https://www.tripadvisor.it/Restaurant_Review-g187785-d21186737-Reviews-Pizzeria_Donna_Sofia_a_Chiaia-Naples_Province_of_Naples_Campania.html",
-      "sourceType": "secondary"
+      "sourceType": "secondary",
+      "city": "naples",
+      "area": "키아이아·플레비시토"
     },
     "sofi": {
       "name": "Passione di Sofì",
@@ -60,7 +68,9 @@
       "menu": "쿠오포(모둠 튀김) · 나폴리식 길거리 음식",
       "reason": "플레비시토 광장 가까이에서 포장해 간편하게 먹기 좋아요.",
       "source": "https://www.gamberorosso.it/rubriche/classifiche/dove-mangiare-cuoppo-napoli/",
-      "sourceType": "secondary"
+      "sourceType": "secondary",
+      "city": "naples",
+      "area": "키아이아·플레비시토"
     },
     "esterina": {
       "name": "Antica Pizza Fritta da Zia Esterina Sorbillo",
@@ -72,7 +82,9 @@
       "menu": "피자 프리타(튀긴 피자)",
       "reason": "광장 산책과 연결하기 좋은 나폴리식 간편식 후보예요.",
       "source": "https://www.sorbillo.it/antica-pizza-fritta-da-zia-esterina-sorbillo/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "naples",
+      "area": "키아이아·플레비시토"
     },
     "sorbillo": {
       "name": "Gino e Toto Sorbillo",
@@ -83,7 +95,9 @@
       "menu": "나폴리식 피자",
       "reason": "크리스마스 공방 거리와 가까운 전통 피자 명소예요.",
       "source": "https://www.sorbillo.it/gino-sorbillo-antica-pizzeria/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "naples",
+      "area": "구시가지"
     },
     "dimatteo": {
       "name": "Antica Pizzeria Di Matteo",
@@ -95,7 +109,9 @@
       "menu": "나폴리식 피자 · 튀김",
       "reason": "구시가지 산책 중 들르기 편한 피자집이에요.",
       "source": "https://anticapizzeriadimatteo.it/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "naples",
+      "area": "구시가지"
     },
     "michele": {
       "name": "L’Antica Pizzeria da Michele",
@@ -106,7 +122,9 @@
       "menu": "마르게리타 · 마리나라",
       "reason": "간단한 전통 피자 메뉴가 있는 구시가지의 유명 식당이에요.",
       "source": "https://www.damichele.net/sede-di-napoli/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "naples",
+      "area": "구시가지"
     },
     "hortus": {
       "name": "Hortus Pompei",
@@ -118,7 +136,9 @@
       "menu": "피자 · 지중해 요리",
       "reason": "포르타 마리나 쪽 관람을 마치고 식사하기 편해요.",
       "source": "https://www.pompei-hortus.it/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "pompeii",
+      "area": "폼페이 유적지 입구"
     },
     "suisse": {
       "name": "Suisse Garden Pompei",
@@ -130,7 +150,9 @@
       "menu": "간단한 식사",
       "reason": "폼페이 서쪽 출입구 부근의 휴식 겸 식사 후보예요.",
       "source": "https://www.suissepompei.it/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "pompeii",
+      "area": "폼페이 유적지 입구"
     },
     "tiberius": {
       "name": "Tiberius",
@@ -142,7 +164,9 @@
       "menu": "피자 · 지중해 요리",
       "reason": "유적지와 EAV 역 가까운 식당 후보예요.",
       "source": "https://tiberiusonline.com/en/home-en/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "pompeii",
+      "area": "폼페이 유적지 입구"
     },
     "cantina": {
       "name": "Cantina e Cucina",
@@ -155,7 +179,9 @@
       "menu": "피자 · 로마식 요리",
       "reason": "나보나 숙소 근처에서 예약 없이 방문하는 식당이에요.",
       "source": "https://cantinaecucina.it/en/homepage-english/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "나보나·판테온"
     },
     "mimi": {
       "name": "Mimì & Cocò Original",
@@ -167,7 +193,9 @@
       "menu": "까르보나라 · 핀사 · 치킨 꼬치",
       "reason": "숙소 근처에서 파스타 외 메뉴도 고를 수 있어요.",
       "source": "https://www.mimiecoco.com/en/mimi-coco-original-2/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "나보나·판테온"
     },
     "virginiae": {
       "name": "Ristorante Virginiae",
@@ -179,7 +207,9 @@
       "menu": "까르보나라 · 카초 에 페페 · 살팀보카",
       "reason": "나보나 광장 주변에서 로마 전통 요리를 맛보기 좋아요.",
       "source": "https://ristorantevirginiae.it/en/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "나보나·판테온"
     },
     "fiumi": {
       "name": "Ristorante Pizzeria 4 Fiumi",
@@ -192,7 +222,9 @@
       "menu": "피자 · 파스타 · 고기 · 생선",
       "reason": "나보나 광장 자체에 있어 이동이 간단하고 메뉴 선택 폭이 넓어요.",
       "source": "https://www.ristorante-4fiumi.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "나보나·판테온"
     },
     "marcello": {
       "name": "Da Marcello",
@@ -205,7 +237,9 @@
       "menu": "수제 파스타 · 화덕 피자 · 해산물",
       "reason": "성베드로 광장 근처로 늦은 점심도 가능한 평소 연속 영업 식당이에요.",
       "source": "https://ristorantedamarcello.com/menu/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "바티칸·보르고 피오"
     },
     "marcantonio": {
       "name": "Ristorante Pizzeria Marcantonio",
@@ -218,7 +252,9 @@
       "menu": "로마식 피자 · 수제 파스타",
       "reason": "바티칸 관람 후 산탄젤로성 방향으로 이동하기 좋아요.",
       "source": "https://ristorantemarcantonio.it/menu/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "바티칸·보르고 피오"
     },
     "satiricus": {
       "name": "Satiricus",
@@ -231,7 +267,9 @@
       "menu": "피자 · 파스타 · 고기 · 생선",
       "reason": "보르고 피오 지역에서 늦은 점심을 먹을 수 있는 후보예요.",
       "source": "https://www.satiricus.it/en/restaurant/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "바티칸·보르고 피오"
     },
     "etrusca": {
       "name": "Tipica Trattoria Etrusca",
@@ -243,7 +281,9 @@
       "menu": "움브리아 지역 전통 요리",
       "reason": "두오모 관람 전 기존에 정한 점심 후보예요.",
       "source": "https://www.tripadvisor.it/Restaurant_Review-g194843-d1076174-Reviews-Tipica_Trattoria_Etrusca-Orvieto_Province_of_Terni_Umbria.html",
-      "sourceType": "secondary"
+      "sourceType": "secondary",
+      "city": "civita",
+      "area": "오르비에토 중심부"
     },
     "taverna": {
       "name": "La Taverna dell’Etrusco",
@@ -255,7 +295,9 @@
       "menu": "화덕 피자 · 이탈리아 요리",
       "reason": "오르비에토 중심 광장에서 피자와 식사를 고를 수 있는 기존 후보예요.",
       "source": "https://www.orvietoviva.com/en/la-taverna-etrusco/",
-      "sourceType": "secondary"
+      "sourceType": "secondary",
+      "city": "civita",
+      "area": "오르비에토 중심부"
     },
     "croce": {
       "name": "Antica Osteria Croce",
@@ -268,7 +310,9 @@
       "menu": "수제 파스타 · 피자 · 핀사",
       "reason": "스페인 광장 가까이에서 앉아서 가족 점심을 먹기 좋아요.",
       "source": "https://www.anticaosteriacroce.it/en-gb/menu",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "스페인 광장"
     },
     "belsiana": {
       "name": "Cantina Belsiana",
@@ -279,7 +323,9 @@
       "menu": "이탈리아 전통 요리 · 치즈·살루미",
       "reason": "스페인 광장 근처 작은 골목에서 점심을 먹을 수 있는 후보예요.",
       "source": "https://cantinabelsiana.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "스페인 광장"
     },
     "guerra": {
       "name": "Pastificio Guerra",
@@ -291,7 +337,9 @@
       "menu": "당일 파스타",
       "reason": "앉아서 먹는 식당보다 간단한 포장 점심에 어울려요.",
       "source": "https://secretroma.com/en/cheap-pasta-factory-war-rome-center/",
-      "sourceType": "secondary"
+      "sourceType": "secondary",
+      "city": "rome",
+      "area": "스페인 광장"
     },
     "tonnarello": {
       "name": "Tonnarello Original",
@@ -303,7 +351,9 @@
       "menu": "로마식 파스타",
       "reason": "트라스테베레 중심부의 식사 후보예요.",
       "source": "https://tonnarello.it/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "트라스테베레"
     },
     "nannarella": {
       "name": "Nannarella",
@@ -315,7 +365,9 @@
       "menu": "로마식 요리",
       "reason": "트라스테베레 성당 주변에서 식사하는 기존 지도 후보예요.",
       "source": "https://www.google.com/maps/search/?api=1&query=Nannarella+Piazza+di+San+Calisto+Roma",
-      "sourceType": "candidate"
+      "sourceType": "candidate",
+      "city": "rome",
+      "area": "트라스테베레"
     },
     "trapizzino": {
       "name": "Trapizzino Trastevere",
@@ -326,7 +378,9 @@
       "menu": "트라피치노(속을 채운 피자 빵)",
       "reason": "시스토 다리로 돌아가기 전에 간단한 저녁을 고를 수 있어요.",
       "source": "https://www.google.com/maps/search/?api=1&query=Trapizzino+Piazza+Trilussa+Roma",
-      "sourceType": "candidate"
+      "sourceType": "candidate",
+      "city": "rome",
+      "area": "트라스테베레"
     },
     "piazzetta": {
       "name": "La Nuova Piazzetta – Colosseo",
@@ -339,7 +393,9 @@
       "menu": "까르보나라 · 피자 · 로마 전통 요리",
       "reason": "포로 로마노와 콜로세움 사이 동선에 맞는 식당이에요.",
       "source": "https://www.lanuovapiazzetta.com/en/menu/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "콜로세움·포로 로마노"
     },
     "ristoro": {
       "name": "Ristoro della Salute",
@@ -353,7 +409,9 @@
       "reason": "콜로세움 바로 앞이라 입장 시각에 맞춰 이동하기 좋아요.",
       "source": "https://en.ristorantecolosseo.it/menu/",
       "sourceType": "official",
-      "price": "어린이 피자·파스타 메뉴 €12"
+      "price": "어린이 피자·파스타 메뉴 €12",
+      "city": "rome",
+      "area": "콜로세움·포로 로마노"
     },
     "suburra": {
       "name": "Suburra 1930",
@@ -365,7 +423,9 @@
       "menu": "로마식 파스타 · 이탈리아 요리",
       "reason": "몬티 지구의 식사 후보로 콜로세움까지 걸어갈 수 있어요.",
       "source": "https://suburra1930.it/?lang=en",
-      "sourceType": "official"
+      "sourceType": "official",
+      "city": "rome",
+      "area": "콜로세움·포로 로마노"
     }
   },
   "meals": [
@@ -548,5 +608,72 @@
         "suburra"
       ]
     }
-  ]
+  ],
+  "additionalRestaurants": {
+    "camillo-navona": {
+      "name": "Camillo a Piazza Navona",
+      "address": "Piazza Navona 79, Roma, Italy",
+      "city": "rome",
+      "area": "나보나·판테온",
+      "categories": [
+        "햄버거",
+        "파스타",
+        "식사"
+      ],
+      "menu": "햄버거 · 로마식 파스타",
+      "reason": "나보나 광장 바로 앞에서 아이들은 햄버거, 어른은 로마식 요리를 고르기 좋은 후보예요. 포장도 관광청 안내에 있어요.",
+      "source": "https://www.turismoroma.it/it/accoglienza/camillo-piazza-navona-dal-1890",
+      "sourceType": "official",
+      "checked": "2026-12-28"
+    },
+    "gusto-navona": {
+      "name": "’Gusto",
+      "address": "Piazza di Sant’Apollinare 41, Roma, Italy",
+      "city": "rome",
+      "area": "나보나·판테온",
+      "categories": [
+        "햄버거",
+        "파스타",
+        "식사"
+      ],
+      "menu": "클래식 버거 · 치즈버거 · 까르보나라 · 고기 요리",
+      "price": "버거 €16",
+      "hours": "일반 주방 12:00–23:30 · 12/31 디너 매진 공지",
+      "reason": "나보나 광장 북쪽의 일반 식당으로, 햄버거와 이탈리아 요리를 한 곳에서 고를 수 있어요.",
+      "source": "https://gusto.it/en/menu/",
+      "sourceType": "official",
+      "checked": "2026-12-28"
+    },
+    "igio-trastevere": {
+      "name": "IGIO 이조 식당",
+      "address": "Via Roma Libera 24/25/26, Roma, Italy",
+      "city": "rome",
+      "area": "트라스테베레",
+      "categories": [
+        "한식",
+        "식사"
+      ],
+      "menu": "삼겹살 · 불고기 · 갈비 · 국물 요리",
+      "hours": "일반 화~일 12:00–14:30 / 18:30–22:30 · 월 휴무",
+      "reason": "피자와 파스타가 지겨울 때 한식으로 식사하기 좋은 트라스테베레 후보예요.",
+      "source": "https://ristoranteigio.com/",
+      "sourceType": "official",
+      "checked": "2026-12-28"
+    },
+    "mamma-coreana": {
+      "name": "Ristorante Mamma Coreana 맘마 꼬레아나",
+      "address": "Via Carlo Cattaneo 13, Roma, Italy",
+      "city": "rome",
+      "area": "테르미니역",
+      "categories": [
+        "한식",
+        "식사"
+      ],
+      "menu": "한식 뷔페 · 매일 바뀌는 반찬과 요리",
+      "reason": "테르미니역 인근에서 여러 한식 메뉴를 한 번에 먹을 수 있는 후보예요. 정확한 당일 메뉴와 가격은 확인이 필요해요.",
+      "source": "https://foodmediashow.it/mamma-coreana/",
+      "sourceType": "secondary",
+      "checked": "2026-12-28"
+    }
+  }
 }
