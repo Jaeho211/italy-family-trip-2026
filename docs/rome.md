@@ -39,13 +39,13 @@
 - 늦은 점심 후 **Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리**를 따라 나보나 숙소 방향으로 걷습니다. 산탄젤로성 내부 관람은 넣지 않습니다.
 - 15:30 전후 숙소 복귀를 목표로 충분히 쉬고, **17:30 전후 가족이 함께 나보나 근처에서 이른 저녁**을 먹습니다. 아내와 딸은 18:30 전후 공식 택시로 출발해 19:15까지 Teatro Costanzi에 도착합니다.
 - 20:00 《백조의 호수》는 Fumi Kaneko와 Vadim Muntagirov 출연 회차이며 아내·딸 티켓 2석 예매를 완료했습니다(2026-10-10 확인). 출발 1주 전 공연 변경을 재확인합니다.
-- **나머지 가족 19:00~21:00 전후:** 숙소 바로 앞 [나보나 광장](https://www.google.com/maps/search/?api=1&query=Piazza+Navona+Rome){ target="_blank" rel="noopener" } 크리스마스 마켓을 구경하고, 여유가 있으면 판테온 광장 야경과 젤라토를 즐긴 뒤 21:00 전후 숙소에서 쉽니다. 로마시 공식 안내 기준 **2026/12/5~2027/1/6 마켓 운영**입니다(12/14 확인). 해당일 저녁 운영시간은 현장에서 판단합니다.
-- **공연 후 귀가:** 종료는 22:30 전후로 추정합니다(2024년 같은 프로덕션 약 2시간 30분 기준). 극장 앞에서 **FREENOW 또는 Uber Taxi**로 면허 택시를 불러 숙소로 돌아옵니다. 배차가 어려우면 극장 직원에게 도움을 요청합니다. 다음 날 07:30 출발이므로 늦게 머물지 않습니다.
+- **아빠와 아들의 저녁 자유시간:** 19:00 전후부터 당일 컨디션에 따라 활동을 결정하거나 숙소에서 쉽니다. 가까운 곳에서 시간을 보낼 경우 [나보나 광장](https://www.google.com/maps/search/?api=1&query=Piazza+Navona+Rome){ target="_blank" rel="noopener" } 크리스마스 마켓 구경도 선택 가능합니다. 로마시 공식 안내 기준 **2026/12/5~2027/1/6 마켓 운영**입니다(12/14 확인). 저녁 운영시간은 현장에서 판단합니다.
+- **공연 후 귀가:** 공식 러닝타임 155분(휴식 포함)에 따라 22:35 전후 종료 예정입니다(12/29 확인). 극장 앞에서 **FREENOW 또는 Uber Taxi**로 면허 택시를 불러 숙소로 돌아옵니다. 배차가 어려우면 극장 직원에게 도움을 요청합니다. 다음 날 07:30 출발이므로 늦게 머물지 않습니다.
 
 !!! warning "개인 입장권 중복 구매 금지"
     투어 전용 입장권의 결제·발권 상태 및 학생 요금을 투어사 안내에서 확인합니다. 공식 개인 입장권은 중복 구매하지 않습니다.
 
-[발레 공식 안내](https://www.operaroma.it/spettacoli/il-lago-dei-cigni-7/){ target="_blank" rel="noopener" } · [로마시 공식 택시 안내](https://turismoroma.it/it/pagina/taxi){ target="_blank" rel="noopener" } · [바티칸 상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/vatican-2026-12-29.md){ target="_blank" rel="noopener" } · [발레 상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/rome-ballet-2026-12-29.md){ target="_blank" rel="noopener" }
+[발레 공식 안내](https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/){ target="_blank" rel="noopener" } · [로마시 공식 택시 안내](https://turismoroma.it/it/pagina/taxi){ target="_blank" rel="noopener" } · [바티칸 상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/vatican-2026-12-29.md){ target="_blank" rel="noopener" } · [발레 상세 조사](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/rome-ballet-2026-12-29.md){ target="_blank" rel="noopener" }
 
 ## 12월 30일 · 치비타와 오르비에토
 

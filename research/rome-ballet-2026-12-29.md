@@ -88,3 +88,10 @@
 - [FREENOW 이탈리아 서비스 안내](https://support.free-now.com/hc/en-it/articles/360020698173-Freenow-Services-Options)
 - [Uber 로마 택시 공식 안내](https://www.uber.com/it/it/r/cities/taxi/roma-lazio-it/)
 - [Freenow by Lyft 공식 Android 앱](https://play.google.com/store/apps/details?id=taxi.android.client)
+
+
+## 2026-12-29 · 공연 러닝타임 재확인 및 자유시간 변경
+
+- [2026/27 공식 공연 안내](https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/)에서 12/29 20:00 회차와 1·2막 75분, 휴식 25분, 3·4막 55분을 확인했다. 합계 155분으로 22:35 전후 종료 예정이며 실제 종료는 공연 진행에 따른다. 이전 22:30 및 러닝타임 미확인 기록을 대체한다.
+- 사용자가 12/28 판테온 방문 후 재방문 일정을 제거하기로 결정했다. 아빠와 아들의 저녁 활동은 자유시간으로 두고 나보나 광장 마켓은 선택으로만 유지한다. 다음 날 운행을 고려해 휴식을 확보한다.
+- 확인일: 2026-12-29. 실제 종료 시각과 택시 배차는 당일 현장 확인.
