@@ -634,6 +634,81 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "알베르토 리치 주차장",
+        "description": "치비타 전망대에 가까운 공개 유료 주차장이에요.",
+        "group": "day-trip",
+        "region": "civita",
+        "groups": [
+          "day-trip"
+        ],
+        "dates": [
+          "12/30 우선 주차"
+        ],
+        "note": "빈자리·요금·현장 진입 통제 확인 · 다리 앞 ZTL 진입 금지",
+        "googleQuery": "Parcheggio Alberto Ricci Bagnoregio",
+        "sort": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.10558,
+          42.62565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "바탈리니 주차장",
+        "description": "바뇨레조의 넓은 공개 주차장으로, 치비타 다리까지 도보 또는 운행 시 셔틀을 이용해요.",
+        "group": "day-trip",
+        "region": "civita",
+        "groups": [
+          "day-trip"
+        ],
+        "dates": [
+          "12/30 조건부 대체 주차"
+        ],
+        "note": "알베르토 리치 만차·통제 시 이용 · 다리 입구까지 도보 약 15분",
+        "googleQuery": "Parcheggio Battaglini Bagnoregio",
+        "sort": 68
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.09358,
+          42.62728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "치비타 보행 다리·Mercatello 매표소 방향",
+        "description": "전망대에서 내려가 다리 시작점 근처 매표소에서 입장권을 사고 검표받아요.",
+        "group": "day-trip",
+        "region": "civita",
+        "groups": [
+          "day-trip"
+        ],
+        "dates": [
+          "12/30 매표·입장"
+        ],
+        "note": "매표소 겨울 08:00~19:00 · 핀은 다리 접근부 주변 표시용, 정확한 매표소는 길찾기·현장 표지 확인",
+        "googleQuery": "Biglietteria Mercatello Civita di Bagnoregio",
+        "sort": 69
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.107,
+          42.6265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "치비타 디 바뇨레조",
         "description": "침식된 절벽 위에 자리한 중세 마을로, 긴 보행자 다리를 건너 돌담 골목을 둘러보는 곳이에요.",
         "group": "day-trip",

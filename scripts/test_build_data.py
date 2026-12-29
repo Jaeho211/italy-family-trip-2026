@@ -160,6 +160,18 @@ class BuildDataTest(unittest.TestCase):
         place = next(p for p in data["places"] if p["properties"]["sort"] == 13)
         self.assertIn("12/29 08:40", place["properties"]["dates"][0])
 
+    def test_civita_parking_and_entry(self):
+        day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-30')
+        self.assertFalse(day['done'])
+        self.assertEqual(set(day['places']), {67, 68, 69, 70, 80})
+        steps = {pid: step for step in day['steps'] for pid in step['places']}
+        self.assertIn('Alberto Ricci', steps[67]['text'])
+        self.assertIn('Battaglini', steps[68]['text'])
+        self.assertEqual(steps[68]['priority'], 'optional')
+        self.assertIn('Mercatello', steps[69]['text'])
+        self.assertTrue(all(steps[pid].get('nav') for pid in (67, 68, 69)))
+        self.assertEqual(steps[80]['places'], [80])
+
     def test_pompeii_visited_day(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-27')
         text = ' '.join(s['text'] for s in day['steps'])

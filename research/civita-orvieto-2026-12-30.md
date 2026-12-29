@@ -73,3 +73,13 @@
 - 지도 제공자 검색(2026-12-14): Tipica Trattoria Etrusca 매일 11:00~15:00, La Taverna dell'Etrusco 월~토 12:30~14:30. 둘 다 공식 사이트 원문은 확인하지 못해 `검증 필요`다.
 - 좌표: `research/orvieto-restaurant-pins.json`
 
+## 2026-12-30 · 치비타 주차 및 매표 당일 재확인
+
+- [Casa Civita 주차 안내](https://www.casacivitabagnoregio.it/dove-parcheggiare-per-visitare-civita-di-bagnoregio/?lang=en): 가까운 Piazza Alberto Ricci (Belvedere), 더 큰 Piazzale Battaglini는 다리 입구까지 도보 약 15분이며 셔틀이 운행될 수 있다.
+- [Pro Loco 주차 및 교통 안내](https://www.prolocobagnoregio.it/info-utili/): 월~금 2.5톤 이하 차량은 통상 구시가지 주차장까지 진입 가능하지만 다리 앞은 ZTL이다. 공휴일 전날·휴일·행사·혼잡 때는 현장 통제 가능. 오늘 접근 가능 여부, 빈자리, 주차료·셔틀 요금과 운행은 현장 재확인.
+- [Casa Civita 매표소](https://www.casacivitabagnoregio.it/biglietteria/): Mercatello는 겨울 매일 08:00~19:00, Battaglini는 금~일 10:00~16:00(변경 가능). 따라서 수요일 Mercatello 기본안.
+- [Casa Civita 입장권](https://www.casacivitabagnoregio.it/ticket-dingresso/): 일반 1인 €5, 다리 입구에서 온라인 또는 종이 티켓 확인. [Italia.it 보행 다리](https://www.italia.it/it/lazio/bagnoregio/ponte-di-civita): 전망대에서 내려가 다리를 건너 Porta Santa Maria로 오르는 도보 동선.
+- 공개 위치 표시용 좌표(경도, 위도): Alberto Ricci 12.10558, 42.62565 [OSM 기반 Mapcarta](https://mapcarta.com/W59997273); Battaglini 12.09358, 42.62728 [OSM 기반 Mapcarta](https://mapcarta.com/W430004672); 다리 접근부 주변 12.107, 42.6265 [지역 관광 안내](https://civitadibagnoregioinvacanza.it/cosa-vedere/ponte-pedonale-civita). 마지막 좌표는 정확한 매표소 건물 좌표가 아닌 접근부 주변 표시용이다.
+- 판단: 가까운 주차장 먼저, 불가하면 Battaglini. 주차 약 3시간은 일정에 따른 권장치이고, 실제 이용 시간·요금 및 주차장·입장 완료 여부는 확인되지 않았다. 기존 치비타・오르비에토 방문 시간과 예약은 유지한다.
+
+확인일: 2026-12-30 · 현장 통제 및 운영 재확인: 도착 시.
