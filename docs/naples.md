@@ -30,7 +30,7 @@
 
 ## 이동 원칙
 
-- 12월 28일 Frecciarossa 9532(10:40→11:55)로 Napoli Centrale에서 Roma Termini로 이동합니다.
-- 캐리어가 있던 12/24 중앙역 → 숙소도 Linea 2를 이용했고, 12/28 숙소 → 중앙역도 Linea 2로 이동합니다(Piazza Amedeo 09:35 → 09:48).
+- 12월 28일 Frecciarossa 9532로 10:40쯤 Napoli Centrale을 출발해 12:00 전후 Roma Termini에 도착했습니다.
+- 캐리어가 있던 12/24 중앙역 → 숙소도 Linea 2를 이용했고, 12/28 숙소 → 중앙역도 Linea 2로 이동했습니다(Piazza Amedeo 10:10 → Napoli Centrale 10:20 전후).
 - 12/27 폼페이는 가이드 차량으로 왕복했고, 점심 식당까지도 차량으로 이동했습니다.
 - Linea 2는 [Trenitalia](https://www.trenitalia.com/it/regionale/campania/metro-napoli.html){ target="_blank" rel="noopener" } 운영입니다. 가족 승차권 4장을 자동발매기에서 카드로 구입하고 종이 승차권은 탑승 전 인증합니다.

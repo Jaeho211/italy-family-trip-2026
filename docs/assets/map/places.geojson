@@ -39,7 +39,7 @@
         "dates": [
           "12/23 Leonardo Express로 도착",
           "12/24 나폴리행 열차 출발",
-          "12/28 11:55 나폴리에서 도착 · 역에서 커피"
+          "12/28 12:00 나폴리에서 도착"
         ],
         "note": "공항철도와 나폴리 왕복 고속열차를 타고 내리는 역",
         "googleQuery": "Roma Termini railway station",
@@ -192,9 +192,9 @@
           "rome"
         ],
         "dates": [
-          "12/29 09:00 단체투어 예약 완료"
+          "12/29 방문 완료"
         ],
-        "note": "09:00 Ottaviano역 미팅 후 단체투어로 박물관과 시스티나 성당 관람",
+        "note": "오전 한국어 단체투어로 박물관과 시스티나 성당 관람",
         "googleQuery": "Vatican Museums",
         "sort": 10
       },
@@ -260,16 +260,16 @@
       "type": "Feature",
       "properties": {
         "name": "Ottaviano역 (바티칸 투어 미팅)",
-        "description": "바티칸 인근 지하철 A선 역으로, 이번 투어는 지하 1층 개찰구 밖 자판기·사진 부스 앞에서 만나요.",
+        "description": "바티칸 인근 지하철 A선 역으로, 이번 투어의 미팅 장소였어요.",
         "group": "rome",
         "region": "rome",
         "groups": [
           "rome"
         ],
         "dates": [
-          "12/29 09:00 미팅 · 08:40 도착 목표"
+          "12/29 08:40 도착 · 09:00 투어 미팅"
         ],
-        "note": "08:00 숙소에서 택시 호출 · 지상에서 지하 1층으로 내려가기 · 지하철 표 불필요",
+        "note": "숙소에서 택시로 이동한 뒤 가이드와 만남",
         "googleQuery": "Ottaviano Metro Station Roma",
         "sort": 13
       },
@@ -292,9 +292,9 @@
           "rome"
         ],
         "dates": [
-          "12/29 오전 투어 동선에 따라"
+          "12/29 방문 완료 · 쿠폴라"
         ],
-        "note": "상품 안내상 대성당 내부 입장 포함 · 연말 전례 기간 보안 통제와 실제 동선 재확인",
+        "note": "성베드로 대성당과 쿠폴라 관람 완료",
         "googleQuery": "St Peter's Basilica Vatican City",
         "sort": 20
       },
@@ -309,32 +309,32 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "비아 델라 콘칠리아치오네",
-        "description": "성베드로 대성당의 돔을 정면으로 바라보며 걸을 수 있는 넓은 대로예요.",
+        "name": "Osteria Faruso",
+        "description": "바티칸 인근의 이탈리아 식당이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
           "rome"
         ],
         "dates": [
-          "12/29 늦은 점심 후 도보 이동"
+          "12/29 16:20~17:20 늦은 점심"
         ],
-        "note": "성베드로 광장에서 산탄젤로성 방향으로 걷는 큰길",
-        "googleQuery": "Via della Conciliazione Roma",
-        "sort": 22
+        "note": "바티칸 관람 후 식사",
+        "googleQuery": "Osteria Faruso Via dei Gracchi 5 Roma",
+        "sort": 21
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.461788,
-          41.902183
+          12.45841,
+          41.90676
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "산탄젤로성·성천사의 다리",
+        "name": "산탄젤로성·성천사의 다리 주변",
         "description": "황제 하드리아누스의 무덤에서 요새로 바뀐 원형 성과 천사 조각으로 장식된 다리예요.",
         "group": "rome",
         "region": "rome",
@@ -342,9 +342,9 @@
           "rome"
         ],
         "dates": [
-          "12/29 오후 외관과 다리 도보 · 성 내부 관람 아님"
+          "12/29 성 외부를 도보로 지나감"
         ],
-        "note": "천사상이 늘어선 다리를 건너 나보나 숙소 방향으로 이동",
+        "note": "성 내부 관람 없이 숙소 방향으로 걸어감 · 핀은 성천사성 주변 표시용",
         "googleQuery": "Ponte Sant'Angelo Roma",
         "sort": 24
       },
@@ -367,9 +367,9 @@
           "rome"
         ],
         "dates": [
-          "12/29 20:00 · 아내와 딸"
+          "12/29 20:00 발레 관람"
         ],
-        "note": "《백조의 호수》 2석 예매 완료(2026-10-10 확인) · 19:15 도착 목표 · 22:35 전후 종료 예정(12/29 공식 러닝타임 확인), 택시로 복귀",
+        "note": "엄마와 딸은 《백조의 호수》 관람 · 아빠와 아들은 숙소에서 휴식",
         "googleQuery": "Teatro dell'Opera di Roma Teatro Costanzi",
         "sort": 25
       },
@@ -384,6 +384,56 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Tora Sushi Ristorante Giapponese e Cucina Asiatica",
+        "description": "나보나 광장 인근의 일본·아시아 음식점이에요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/28 점심"
+        ],
+        "note": "점심 방문 완료 · 정확한 시각 미확인",
+        "googleQuery": "Tora Sushi Corso del Rinascimento 71 Roma",
+        "sort": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4737488,
+          41.8995725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "산티냐치오 성당",
+        "description": "바로크 성당으로 천장화와 그림으로 만든 가짜 돔이 유명해요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/28 14:50~15:30 방문 완료"
+        ],
+        "note": "판테온 관람 전 방문",
+        "googleQuery": "Chiesa di Sant Ignazio di Loyola Roma",
+        "sort": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47979,
+          41.89903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "판테온",
         "description": "고대 로마 신전에서 유래한 건축물로, 거대한 원형 돔과 천장 중앙의 둥근 구멍이 유명해요.",
         "group": "rome",
@@ -392,9 +442,9 @@
           "rome"
         ],
         "dates": [
-          "12/28 16:00~17:00 입장 · 예약 완료"
+          "12/28 방문 완료"
         ],
-        "note": "나폴리에서 로마로 이동한 오후 내부 관람 · 16:00 전후 도착 목표",
+        "note": "15:30 전후 도착 · 입장 대기 후 내부 관람",
         "googleQuery": "Pantheon Rome",
         "sort": 30
       },
@@ -409,25 +459,25 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Giolitti",
-        "description": "판테온에서 걸어갈 수 있는 로마의 오래된 젤라토 가게예요.",
+        "name": "Il Corallo",
+        "description": "나보나 광장 근처의 로마식 식당이에요.",
         "group": "rome",
         "region": "rome",
         "groups": [
           "rome"
         ],
         "dates": [
-          "12/28 16:45 전후 젤라토"
+          "12/28 17:40~18:30 저녁"
         ],
-        "note": "Google Maps 월요일 영업시간 07:30~24:00(12/25 확인)",
-        "googleQuery": "Giolitti Via degli Uffici del Vicario 40 Roma",
-        "sort": 31
+        "note": "판테온 관람 후 저녁 식사",
+        "googleQuery": "Il Corallo Via del Corallo 10 Roma",
+        "sort": 32
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.477203,
-          41.901025
+          12.46982,
+          41.89898
         ]
       }
     },
@@ -442,8 +492,6 @@
           "rome"
         ],
         "dates": [
-          "12/28 17:15 전후 · 크리스마스 마켓 운영 시",
-          "12/29 저녁 자유시간 · 크리스마스 마켓 선택",
           "12/31 19:00 전후 마켓 · 23:30 가족 새해맞이"
         ],
         "note": "구시가지 산책 · 12/31 자정 새해맞이(공식 카운트다운 미확인, 안전 상황에 따라 숙소로 전환)",
@@ -647,7 +695,7 @@
         "dates": [
           "12/25 렌터카 왕복",
           "12/26 구시가지로 출발",
-          "12/28 중앙역으로 출발"
+          "12/28 10:10 중앙역으로 출발"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Napoli Piazza Amedeo station"
@@ -674,7 +722,7 @@
         "dates": [
           "12/24 나폴리 도착",
           "12/25 렌터카 왕복",
-          "12/28 로마 출발"
+          "12/28 10:40 로마 출발"
         ],
         "note": "지도 표시용 위치 · 실제 출입구는 길찾기로 확인",
         "googleQuery": "Napoli Centrale railway station"
@@ -1065,6 +1113,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "카스텔 누오보",
+        "description": "중세 왕궁이자 요새였던 항구 근처의 성으로, 거대한 탑과 개선문이 특징이에요.",
+        "group": "naples",
+        "region": "naples",
+        "groups": [
+          "naples"
+        ],
+        "dates": [
+          "가족 방문 일정에서 제외 (2026-12-25)"
+        ],
+        "note": "12월 26일 동선에서 빠져 제외",
+        "googleQuery": "Castel Nuovo Napoli",
+        "sort": 145
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2537307,
+          40.8383171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "키아이아 푸니쿨라 Parco Margherita역",
         "description": "Piazza Amedeo와 숙소에서 가까운 푸니쿨라 아래쪽 종점이에요.",
         "group": "naples",
@@ -1134,31 +1207,6 @@
         "coordinates": [
           14.236312,
           40.83591
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "카스텔 누오보",
-        "description": "중세 왕궁이자 요새였던 항구 근처의 성으로, 거대한 탑과 개선문이 특징이에요.",
-        "group": "naples",
-        "region": "naples",
-        "groups": [
-          "naples"
-        ],
-        "dates": [
-          "가족 방문 일정에서 제외 (2026-12-25)"
-        ],
-        "note": "12월 26일 동선에서 빠져 제외",
-        "googleQuery": "Castel Nuovo Napoli",
-        "sort": 145
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.2537307,
-          40.8383171
         ]
       }
     },

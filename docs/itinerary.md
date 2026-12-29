@@ -1,6 +1,6 @@
 # 날짜별 전체 일정
 
-지난 날은 계획 대신 실제로 한 일을 적습니다. 시각은 10분 단위로 줄인 값입니다. 남은 항공편·숙소·12월 28일 고속열차는 예약 완료했고, 관광 일정은 잠정안입니다. **운영 확인**은 현재 공식 규정 또는 과거 공식 특별 운영을 확인했다는 뜻이며, 2026년 연말 특별 공지는 출발 전에 다시 확인합니다.
+지난 날은 계획 대신 실제로 한 일을 적습니다. 시각은 10분 단위로 줄인 값입니다. 남은 항공편·숙소는 예약 완료했고, 관광 일정은 잠정안입니다. **운영 확인**은 현재 공식 규정 또는 과거 공식 특별 운영을 확인했다는 뜻이며, 2026년 연말 특별 공지는 출발 전에 다시 확인합니다.
 
 [주요 관광지를 지도에서 보기](map.md){ .md-button }
 
@@ -126,81 +126,54 @@
   </details>
 </div>
 
-<div class="day-card" id="day-1228">
+<div class="day-card" id="day-1228" data-state="done">
   <h3>12월 28일 월요일 · 로마 이동과 판테온</h3>
   <p class="day-card__meta">6일차 · 로마 1/5박</p>
-  <span class="status confirmed">열차·로마 숙소 예약 완료</span><span class="status verified">일반 운영 확인</span><span class="status confirmed">판테온 예매 완료</span><span class="status confirmed">13:00 짐 맡기기 가능</span><span class="status recheck">종교행사 재확인</span>
-  <p class="route">Piazza Amedeo → Napoli Centrale → Roma Termini → Navona 숙소 → Pantheon → 젤라토 → Piazza Navona → 숙소</p>
-  <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 도착 시각이 바뀌면 에어비앤비 메시지로 호스트에게 알려요.</li>
-  </ul>
+  <span class="status done">다녀왔어요</span>
+  <p class="route">나폴리 숙소 → Piazza Amedeo → Napoli Centrale → Roma Termini → 로마 숙소·점심 → 산티냐치오 성당 → 판테온 → Il Corallo → 숙소</p>
   <ul>
-    <li data-place-ids="90,92">09:20 키아이아 숙소 출발 → Piazza Amedeo에서 09:35 Linea 2 → 09:48 Napoli Centrale 도착 · 캐리어를 들고 지하철로 이동</li>
-    <li>10:40 Napoli Centrale에서 Frecciarossa 9532 출발 → 11:55 Roma Termini 도착 · 예약 완료</li>
-    <li data-place-ids="4">11:55~12:35 Roma Termini 안 Mercato Centrale에서 커피와 간식</li>
-    <li data-place-ids="7">12:35 전후 Roma Termini 공식 택시 승강장에서 짐을 실을 수 있는 큰 차량으로 출발 → 13:00 전후 숙소에 짐을 맡기고 열쇠 수령(호스트 확인)</li>
-    <li data-meal-id="1228-lunch">13:15 전후 점심 · Cantina e Cucina</li>
-    <li data-place-ids="7">14:30 전후 숙소에서 짐 정리·휴식 → 15:45 판테온으로 걸어서 출발</li>
-    <li data-place-ids="30"><strong>16:00~17:00 판테온 입장 시간대 · 예약 완료</strong> · 가능하면 16:00 전후 도착</li>
-    <li data-place-ids="31">16:45 전후 젤라토 · Giolitti(Via degli Uffici del Vicario 40)</li>
-    <li data-place-ids="40">17:15 전후 나보나 광장·크리스마스 마켓(운영 시)</li>
-    <li data-meal-id="1228-dinner" data-place-ids="7">18:30 전후 저녁 · Mimì e Cocò → 20:00 전후 숙소에서 휴식 · 다음 날 바티칸 투어 09:00</li>
+    <li data-place-ids="6,90">09:40 나폴리 숙소를 나서 Piazza Amedeo역으로 걸어갔어요</li>
+    <li data-place-ids="90,92">10:10~10:20 지하철 2호선(Linea 2)을 타고 Napoli Centrale에 도착했어요</li>
+    <li data-place-ids="92,4">10:40~12:00 고속열차를 타고 로마 테르미니역에 도착했어요</li>
+    <li data-place-ids="4,7">12:10~12:30 택시를 타고 로마 숙소로 이동했어요</li>
+    <li data-place-ids="7,28">12:30~14:50 숙소에 도착한 뒤 Tora Sushi Ristorante Giapponese e Cucina Asiatica에서 점심을 먹었어요</li>
+    <li data-place-ids="29">14:50~15:30 산티냐치오 성당에서 천장화와 그림으로 표현한 돔을 구경했어요</li>
+    <li data-place-ids="30">15:30~16:50 판테온에 도착해 입장 줄에서 기다린 뒤 내부를 관람했어요</li>
+    <li>16:50~17:40 저녁 식당까지 걸어갔어요</li>
+    <li data-place-ids="32">17:40~18:30 Il Corallo에서 저녁을 먹었어요</li>
+    <li data-place-ids="7">18:40 숙소로 돌아왔어요</li>
   </ul>
   <details class="day-details">
-    <summary>운영·티켓 확인 더보기</summary>
+    <summary>계획과 달라진 점</summary>
     <ul>
-      <li>판테온 일반 운영 09:00~19:00, 개인 마지막 입장 18:30</li>
-      <li>12월 25일과 1월 1일 휴관이며 12월 28일은 현재 일반 규정상 운영일</li>
-      <li>공식 Musei Italiani 입장권 예약 완료(2026-12-14 사용자 확인) · 어린이 무료표 포함 전원 티켓과 여권 준비</li>
-      <li>종교행사에 따른 시간 변경은 2026년 12월 공지에서 재확인</li>
-      <li>Linea 2 시각은 12/25 Google Maps 월요일 시간표 기준 · 출발 직전 다시 확인</li>
-      <li>Giolitti·Mercato Centrale·식당 시간은 Google Maps 월요일 영업시간 기준(12/25 확인)</li>
-      <li>숙소 정규 체크인은 15:00 이후 · 13:00 이후 짐 맡기기와 열쇠 수령 가능(2026-12-14 호스트 답변) · 그 시각엔 청소 중일 수 있음</li>
+      <li>테르미니역에서 커피를 마시는 대신 바로 택시로 숙소에 갔어요</li>
+      <li>판테온을 보기 전에 산티냐치오 성당에 들렀어요</li>
+      <li>점심은 Tora Sushi, 저녁은 Il Corallo에서 먹었어요. 점심의 정확한 시각은 확인되지 않았어요</li>
     </ul>
-    <p><a href="https://direzionemuseiroma.cultura.gov.it/en/pantheon/" target="_blank" rel="noopener">판테온 공식 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/pantheon-2026-12-28.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
   </details>
 </div>
 
-<div class="day-card" id="day-1229">
+<div class="day-card" id="day-1229" data-state="done">
   <h3>12월 29일 화요일 · 바티칸과 백조의 호수</h3>
   <p class="day-card__meta">7일차 · 로마 2/5박</p>
-  <span class="status tentative">일정 합의</span><span class="status verified">박물관·공연 확인</span><span class="status confirmed">바티칸 09:00 단체투어 예약 완료</span><span class="status verified">발레 2석 예매 완료</span>
-  <p class="route">숙소 → 택시 → Ottaviano역 미팅 → Vatican Museums → Sistine Chapel → St. Peter's Basilica·Square → Via della Conciliazione → Castel Sant'Angelo 외관 → Ponte Sant'Angelo → 숙소</p>
-  <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>전원 여권(사진·사본 가능), 현장 비용용 현금, 작은 가방, 접이식 우산, 3.5mm 이어폰(선택) 준비 · 무릎·어깨를 가리는 복장과 운동화</li>
-  </ul>
+  <span class="status done">다녀왔어요</span>
+  <p class="route">숙소 → Ottaviano역 → 바티칸 박물관·시스티나 성당 → 성베드로 대성당·쿠폴라 → Osteria Faruso → 산탄젤로성 옆 → 숙소 → 발레와 휴식</p>
   <ul>
-    <li data-place-ids="7,13">08:00 숙소에서 FREENOW 또는 Uber Taxi로 택시 호출 → 08:10~08:20 탑승 목표 · 목적지 Ottaviano Metro역 (Via di Tor Millina 25에서 출발) <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Ottaviano+Metro+Station+Roma" target="_blank" rel="noopener">미팅역 위치</a></li>
-    <li data-place-ids="13">08:40까지 Ottaviano역 도착 목표 · 지상에서 지하 1층으로 내려가 개찰구 밖 음료 자판기·FOTOTESSERA 사진 부스 앞에서 대기 (지하철 표 불필요)</li>
-    <li data-place-ids="13,10">09:00 바티칸 단체 정규투어 미팅·출발 · 지각 시 합류 불가 · 약 4시간 도보 투어 예상</li>
-    <li data-place-ids="10">오전 바티칸 박물관과 시스티나 성당</li>
-    <li data-place-ids="20">투어 동선에 따라 성베드로 대성당 내부와 광장 관람 · 실제 종료 시각과 보안 통제에 맞춰 조정</li>
-    <li data-meal-id="1229-lunch" data-place-ids="22,24,7">늦은 점심 후 Via della Conciliazione → 산탄젤로성 외관 → 성천사의 다리를 따라 Navona 숙소 방향으로 이동</li>
-    <li data-place-ids="7">산탄젤로성 내부 관람은 넣지 않고 15:30 전후 숙소 복귀·휴식 목표</li>
-    <li data-meal-id="1229-dinner">17:30 전후 나보나 근처에서 가족 함께 이른 저녁</li>
-    <li data-place-ids="25">18:30 전후 아내와 딸은 공식 택시로 출발 → 19:15까지 Teatro Costanzi 도착</li>
-    <li>19:00 전후부터 아빠와 아들은 자유시간 · 당일 컨디션에 따라 활동 또는 숙소 휴식</li>
-    <li data-place-ids="40" data-priority="optional">가까운 곳에서 시간을 보낼 경우 나보나 광장 크리스마스 마켓 구경 · 저녁 개별 운영은 현장 확인</li>
-    <li data-place-ids="25">20:00 아내와 딸 《백조의 호수》 관람 · 종료는 22:35 전후 예정</li>
-    <li data-place-ids="7">아빠와 아들은 자유시간 후 숙소 복귀·휴식 · 다음 날 07:30 출발</li>
-    <li data-place-ids="7">22:35 전후 공연 종료 후 아내와 딸은 FREENOW 또는 Uber Taxi로 숙소 복귀</li>
+    <li data-place-ids="7,13">08:30~08:40 택시로 Ottaviano역에 이동했어요</li>
+    <li data-place-ids="13">09:00 바티칸 투어 가이드와 만났어요</li>
+    <li data-place-ids="10,20">09:10~16:20 바티칸 박물관과 시스티나 성당을 둘러보고 성베드로 대성당을 관람했어요. 쿠폴라 전망대에도 올라갔어요</li>
+    <li data-place-ids="21">16:20~17:20 Osteria Faruso에서 늦은 점심을 먹었어요</li>
+    <li data-place-ids="24,7">17:20~17:50 산탄젤로성(성천사성) 옆을 지나 걸어서 숙소로 돌아왔어요</li>
+    <li data-place-ids="25">20:00 엄마와 딸은 Teatro Costanzi에서 《백조의 호수》를 관람했어요</li>
+    <li data-place-ids="7">20:00 전후 아빠와 아들은 숙소에서 쉬었어요</li>
   </ul>
   <details class="day-details">
-    <summary>운영·예약 확인 더보기</summary>
+    <summary>계획과 달라진 점</summary>
     <ul>
-      <li>2026년 공식 달력상 12월 29일은 바티칸 박물관 정규 개관일</li>
-      <li>09:00 단체투어 예약 확정 · 12/28 가이드 최종 미팅 안내 확인. 박물관 입장권은 단체 티켓으로 개인표를 별도 구매하지 않음</li>
-      <li>면허 택시는 ZTL에 진입 가능하나 숙소 현관 앞 정차는 보장되지 않음. 배차 지연 또는 골목 진입이 어려우면 <a href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+della+Chiesa+Nuova+27+Roma" target="_blank" rel="noopener">Piazza della Chiesa Nuova 택시 승강장</a>(도보 약 5분)으로 이동해 탑승</li>
-      <li>40×30cm 이상 배낭, 셀카봉·삼각대·유리병·손톱깎이·장우산은 숙소에 두고, 성당 예약 현장 비용은 가이드 안내에 맞춰 현금 준비</li>
-      <li>성베드로 대성당 일반 입장과 보안 통제는 2026년 공식 공지 후 재확인</li>
-      <li>상품에 대성당 내부 입장이 포함되나 실제 전용 통로 이용 및 보안검색 방식은 투어 안내에 따름</li>
-      <li>20:00 공연은 Fumi Kaneko와 Vadim Muntagirov 출연 회차</li>
-      <li>아내와 딸의 티켓 2석 예매 완료 · 2026-10-10 확인, 출발 1주 전 공연 변경 재확인</li>
-      <li>2026년 공식 공연 시간 155분(휴식 25분 포함) · 20:00 시작 기준 22:35 종료 예정(12/29 확인)</li>
-      <li>FREENOW와 Uber Taxi는 로마에서 택시 호출을 지원함(2026-12-14 공식 서비스 안내 확인) · 공연 직후 배차는 현장 상황에 따르며 필요하면 극장 직원에게 도움 요청</li>
-      <li>나보나 광장 크리스마스 마켓은 2026/12/5~2027/1/6 운영 공식 발표(12/14 확인) · 저녁 개별 운영시간은 현장 확인</li>
+      <li>바티칸 관람에 오후까지 시간을 쓰고, 새로 예약한 쿠폴라에도 올라갔어요. 개별 관람 시각은 확인되지 않았어요</li>
+      <li>성천사성은 내부에 들어가지 않고 옆을 지나갔어요</li>
+      <li>늦은 점심을 먹고 17:50쯤 숙소로 돌아왔어요. 저녁은 엄마와 딸의 발레 관람, 아빠와 아들의 휴식으로 나누었어요</li>
     </ul>
-    <p><a href="https://tickets.museivaticani.va/" target="_blank" rel="noopener">바티칸 공식 티켓 포털</a> · <a href="https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/" target="_blank" rel="noopener">발레 공식 안내</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/vatican-2026-12-29.md" target="_blank" rel="noopener">바티칸 상세 조사</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/rome-ballet-2026-12-29.md" target="_blank" rel="noopener">발레 상세 조사</a></p>
   </details>
 </div>
 

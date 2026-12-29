@@ -35,14 +35,14 @@ class BuildDataTest(unittest.TestCase):
 
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
-        self.assertEqual(sum(len(day["reminders"]) for day in days), 8)
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 6)
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
     def test_meal_recommendations(self):
         data = build_data(ROOT)
         meals = {m['id']: m for m in data['meals']}
         refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
-        self.assertEqual(len(meals), 9)
+        self.assertEqual(len(meals), 5)
         self.assertEqual(len(refs), len(meals))
         self.assertEqual({mid for mid, _ in refs}, set(meals))
         for mid, date in refs:
@@ -104,7 +104,7 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         states = [d['done'] for d in data['days']]
         self.assertEqual(states, sorted(states, reverse=True))  # Recorded in order, never ahead of the trip.
-        self.assertTrue(all(states[:5]))
+        self.assertEqual(states, [True] * 7 + [False] * 4)
         done = [d for d in data['days'] if d['done']]
         dates = {d['date'] for d in done}
         self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
@@ -135,25 +135,30 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Café Bistrot Mandara', text['2026-12-26'])
         self.assertIn('Antica Osteria Da Tonino dal 1880', text['2026-12-26'])
 
-    def test_naples_metro_plan(self):
-        days = {d['date']: d for d in build_data(ROOT)['days']}
-        self.assertIn('Linea 2', days['2026-12-28']['steps'][0]['text'])
-        self.assertNotIn('택시', days['2026-12-28']['steps'][0]['text'])
+    def test_rome_arrival_visited_day(self):
+        day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-28')
+        text = ' '.join(s['text'] for s in day['steps'])
+        self.assertTrue(day['done'])
+        for phrase in ('09:40', '10:10~10:20 지하철 2호선(Linea 2)', '10:40~12:00 고속열차',
+                       '12:10~12:30 택시', 'Tora Sushi', '산티냐치오 성당', '판테온', 'Il Corallo', '18:40 숙소'):
+            self.assertIn(phrase, text)
+        self.assertTrue({4, 28, 29, 30, 32, 90, 92} == set(day['places']))
+        self.assertNotIn(31, day['places'])
+        self.assertNotIn(40, day['places'])
 
-    def test_vatican_taxi_meeting(self):
+    def test_vatican_visited_day(self):
         data = build_data(ROOT)
         day = next(d for d in data["days"] if d["date"] == "2026-12-29")
-        self.assertIn("08:00", day["steps"][0]["text"])
-        self.assertIn("택시", day["steps"][0]["text"])
-        self.assertIn("08:40", day["steps"][1]["text"])
-        self.assertIn("FOTOTESSERA", day["steps"][1]["text"])
-        self.assertIn("09:00", day["steps"][2]["text"])
-        self.assertIn(13, day["places"])
-        self.assertIn(13, day["steps"][1]["places"])
-        self.assertTrue(day["steps"][0]["nav"][0]["url"].startswith("https://"))
+        text = ' '.join(s['text'] for s in day['steps'])
+        self.assertTrue(day['done'])
+        for phrase in ('08:30~08:40 택시', '09:00 바티칸 투어', '09:10~16:20', '시스티나 성당',
+                       '쿠폴라', '16:20~17:20 Osteria Faruso', '산탄젤로성(성천사성) 옆',
+                       '17:50', '20:00 엄마와 딸', '아빠와 아들은 숙소에서 쉬었어요'):
+            self.assertIn(phrase, text)
+        self.assertEqual(set(day['places']), {10, 13, 20, 21, 24, 25})
+        self.assertFalse(any(s.get('nav') or s.get('mealId') for s in day['steps']))
         place = next(p for p in data["places"] if p["properties"]["sort"] == 13)
-        self.assertIn("Ottaviano", place["properties"]["name"])
-        self.assertIn("12/29", place["properties"]["dates"][0])
+        self.assertIn("12/29 08:40", place["properties"]["dates"][0])
 
     def test_pompeii_visited_day(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-27')
@@ -190,7 +195,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('id="day-1225"', docs["itinerary"]["html"])
         self.assertIn('href="#/docs/itinerary/day-1225"', docs["itinerary"]["html"])
         self.assertNotIn("☑", docs["checklist"]["html"])
-        self.assertEqual(docs["checklist"]["html"].count("☐"), 11)
+        self.assertEqual(docs["checklist"]["html"].count("☐"), 10)
         self.assertNotIn("research", docs)
         self.assertTrue(all(d["html"] for d in docs.values()))
 
