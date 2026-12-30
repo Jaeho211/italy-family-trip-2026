@@ -20,6 +20,20 @@ class BuildDataTest(unittest.TestCase):
             for step in day["steps"]:
                 self.assertTrue(set(step["places"]) <= ids)
 
+    def test_final_rome_plan(self):
+        days = {d['date']: d for d in build_data(ROOT)['days']}
+        eve, newyear, departure = [days[d] for d in ('2026-12-31', '2027-01-01', '2027-01-02')]
+        self.assertIn('23:40', ' '.join(eve['items']))
+        self.assertTrue({62, 64, 220, 230} <= set(newyear['places']))
+        self.assertFalse({62, 64} & set(eve['places']))
+        self.assertFalse({220, 230} & set(departure['places']))
+        self.assertIn(210, departure['places'])
+        self.assertTrue(any('14:15' in step['text'] and {220, 230} <= set(step['places'])
+                            for step in newyear['steps']))
+        self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
+                            for step in departure['steps']))
+        self.assertIn('17:00', ' '.join(departure['items']))
+
     def test_place_introductions(self):
         data = build_data(ROOT)
         places = {p['properties']['sort']: p['properties'] for p in data['places']}

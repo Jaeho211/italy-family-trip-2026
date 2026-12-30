@@ -1,6 +1,6 @@
 # 2026-12-31 · 나보나 광장 가족 새해맞이
 
-## 확정 계획(2026-12-14 사용자 결정)
+## 기존 계획(2026-12-14 사용자 결정, 변경 전)
 
 - 17:30~19:00 이른 가족 저녁(예약 없음) → 19:00~20:30 전후 나보나 마켓 → 숙소 휴식 → 23:30 나보나 광장 도보 이동 → 00:00 가족 새해맞이 → 00:15 전후 숙소 복귀.
 - 송년 콘서트는 제외한다. 공식 카운트다운을 전제로 하지 않는다. 혼잡·폭죽·통제로 안전이 우려되면 숙소에서 새해를 맞는다.
@@ -21,3 +21,12 @@
 - **과거 사례(보도):** 2023/24(시장 명령 145호, 2023-12-29)와 2025/26 모두 12/31 00:01~1/6 24:00 로마 시 전역 폭죽·폭음탄 사용 금지, 위반 시 €25~500 과태료. 분수형 불꽃·막대 불꽃은 허용. 나보나 광장만의 별도 통제는 보도되지 않았다. ([L'Adige 2023-12-29](https://www.ladige.it/attualita/capodanno-a-roma-botti-vietati-dal-31-al-6-gennaio-gyfckvbz), [Sky TG24 2025-12-31](https://tg24.sky.it/cronaca/2025/12/31/capodanno-divieti-ordinanze))
 - **공식 사실:** [Turismo Roma · 2026 연말 교통계획](https://turismoroma.it/it/node/180612)(2026-12-13 수정): 12/31 버스·트램은 21:00 종료(13개 노선은 02:30까지), 지하철 02:30까지, 1/1 02:30~08:00 야간 노선. 나보나 주변 통제 안내는 없다.
 - **확인일:** 2026-12-15 · **재확인:** 12/29~30 로마시 조례
+
+
+## 2026-12-30 재확인 및 사용자 결정(최신 계획; 기존 계획 대체)
+
+- 나보나 광장 축제 12/5~1/6: [로마시 공식 안내](https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page). 공식 자정 카운트다운이나 전광판은 공지에서 확인되지 않았다. 시 주최 콘서트와 카운트다운은 [치르코 마시모](https://www.comune.roma.it/web/it/notizia/mannoia-noemi-mannarino-e-dagostino--concertone-circo-massimo.page). 가족은 숙소 근처 나보나에 23:40 도보 방문하는 것으로 결정하며, 안전 상황에 따라 숙소에서 맞이한다.
+- [로마시 폭죽 조례](https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page): 12/31~1/6 폭죽 제한, 예외 존재. 현장 폭죽이 없다는 보장은 아니다.
+- [ATAC 연말 교통](https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico): 버스·트램 대부분 21:00 종료, 지하철 02:30까지. 나보나는 도보.
+- [트레비 공식 안내](https://www.fontanaditrevi.roma.it/en): 분수 근접 구역 비거주자 만 6세 이상 €2, 광장 외부 관람 무료. 가까운 구역은 선택.
+- [Rome Parade 교통 안내](https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/): 1/1 15:30~18:30, 포폴로·스페인 광장·코르소 등 도심 통제. 포로·팔라티노 관람 이후 시간과 체력에 따라 후반부만 선택.

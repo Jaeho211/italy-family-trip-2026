@@ -12,9 +12,10 @@
           "rome"
         ],
         "dates": [
-          "12/23 도착"
+          "12/23 도착",
+          "1/2 17:00경 도심 출발 · 22:00 항공편"
         ],
-        "note": "도착 후 Leonardo Express로 테르미니역 이동 · 핀은 국제선 도착 구역 표시용",
+        "note": "도착 후 Leonardo Express로 테르미니역 이동 · 핀은 국제선 도착 구역 표시용 · 귀국일 공식 택시 FCO 직행",
         "googleQuery": "Fiumicino Airport Terminal 3 Arrivals",
         "sort": 3
       },
@@ -519,7 +520,8 @@
         ],
         "dates": [
           "12/30 저녁 방문 완료",
-          "12/31 19:00 전후 마켓 · 23:30 가족 새해맞이"
+          "12/31 23:40 가족 새해맞이",
+          "1/1 저녁"
         ],
         "note": "12/30 저녁 방문 · 12/31 자정 새해맞이(공식 카운트다운 미확인, 안전 상황에 따라 숙소로 전환)",
         "googleQuery": "Piazza Navona Rome",
@@ -619,7 +621,7 @@
           "rome"
         ],
         "dates": [
-          "12/31 점심 후 전망"
+          "1/1 11:30 전후 전망"
         ],
         "note": "Piazzale Napoleone I 전망 테라스 · 보르게세 공원 안쪽은 생략",
         "googleQuery": "Terrazza del Pincio Roma",
@@ -644,9 +646,9 @@
           "rome"
         ],
         "dates": [
-          "12/31 핀초 전망 후"
+          "1/1 핀초 전망 후"
         ],
-        "note": "핀초 전망대 아래 광장 · 새해 전야 행사 통제는 공식 발표 후 확인",
+        "note": "핀초 전망대 아래 광장 · 오후 퍼레이드 교통통제 확인",
         "googleQuery": "Piazza del Popolo Roma",
         "sort": 64
       },
@@ -1773,9 +1775,9 @@
           "rome"
         ],
         "dates": [
-          "1/2 10:45 목표"
+          "1/1 14:15 이후"
         ],
-        "note": "귀국일 일정에 맞춰 핵심 구역 중심",
+        "note": "24h 통합권 · 신정 16:30 폐장, 마지막 입장 15:30",
         "googleQuery": "Roman Forum Rome",
         "sort": 220
       },
@@ -1798,9 +1800,9 @@
           "rome"
         ],
         "dates": [
-          "1/2 오전 선택"
+          "1/1 오후"
         ],
-        "note": "가족 체력과 공항 이동시간에 따라 관람 범위 축소",
+        "note": "포로 로마노와 통합 구역 1회 입장 · 신정 일부 특별 구역 휴관",
         "googleQuery": "Palatine Hill Rome",
         "sort": 230
       },
@@ -1809,106 +1811,6 @@
         "coordinates": [
           12.4875,
           41.88931
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "자니콜로 언덕 전망대",
-        "description": "테베레강 서쪽 언덕에서 로마 시내를 넓게 내려다볼 수 있는 전망 명소예요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/1 대안 산책 선택 · 택시로 정상부 접근"
-        ],
-        "note": "신년 행사가 맞지 않을 때 내리막 산책 시작점",
-        "googleQuery": "Terrazza del Gianicolo Roma",
-        "sort": 240
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.460833,
-          41.891307
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "아쿠아 파올라 분수",
-        "description": "자니콜로 언덕에 있는 웅장한 흰색 분수로, 물을 공급하던 옛 수도교의 종착점을 기념해요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/1 대안 산책 선택"
-        ],
-        "note": "자니콜로에서 트라스테베레로 내려가는 길의 대형 분수",
-        "googleQuery": "Fontana dell'Acqua Paola Roma",
-        "sort": 242
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.464295,
-          41.888807
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "산타 마리아 인 트라스테베레",
-        "description": "트라스테베레 중심 광장의 오래된 성당으로, 금빛 모자이크와 중세 건축이 유명해요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/1 대안 산책 선택 · 외관과 광장 중심"
-        ],
-        "note": "트라스테베레 중심 광장과 성당 · 내부는 전례 시간 확인",
-        "googleQuery": "Basilica di Santa Maria in Trastevere",
-        "sort": 244
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.469501,
-          41.889423
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "시스토 다리",
-        "description": "트라스테베레와 로마 구시가지를 잇는 테베레강의 역사적인 보행자 다리예요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/1 대안 산책 선택 · 숙소 방향 도보"
-        ],
-        "note": "트라스테베레에서 테베레 강을 건너 나보나 숙소로 돌아오는 보행자 다리",
-        "googleQuery": "Ponte Sisto Roma",
-        "sort": 246
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.470748,
-          41.892342
         ]
       }
     }

@@ -539,7 +539,7 @@
       "date": "2026-12-31",
       "meal": "점심",
       "area": "스페인 광장 주변",
-      "time": "핀초 전망대 방문 전",
+      "time": "12:30",
       "context": "트레비·스페인 광장 산책 후",
       "city": "rome",
       "anchor": 60,
@@ -554,7 +554,7 @@
       "date": "2026-12-31",
       "meal": "저녁",
       "area": "나보나 숙소 주변",
-      "time": "17:30~19:00",
+      "time": "18:00 전후",
       "context": "사전 예약 없음 · 외식·포장·숙소 식사 중 선택",
       "city": "rome",
       "anchor": 40,
@@ -568,15 +568,15 @@
       "id": "0101-dinner",
       "date": "2027-01-01",
       "meal": "저녁",
-      "area": "트라스테베레",
-      "time": "이른 저녁",
-      "context": "대안 산책을 선택했을 때 · 시스토 다리로 복귀",
+      "area": "나보나·판테온",
+      "time": "18:00 전후",
+      "context": "포로·팔라티노 관람 후 · 신정 영업 여부 확인",
       "city": "rome",
-      "anchor": 244,
+      "anchor": 40,
       "candidates": [
-        "tonnarello",
-        "nannarella",
-        "trapizzino"
+        "cantina",
+        "virginiae",
+        "fiumi"
       ]
     },
     {

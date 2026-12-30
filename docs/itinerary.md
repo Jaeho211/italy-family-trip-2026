@@ -210,74 +210,87 @@
 </div>
 
 <div class="day-card" id="day-1231">
-  <h3>12월 31일 목요일 · 트레비·스페인·핀초와 새해 전야</h3>
+  <h3>12월 31일 목요일 · 트레비·스페인 광장과 나보나 새해맞이</h3>
   <p class="day-card__meta">9일차 · 로마 4/5박</p>
-  <span class="status confirmed">23:30 나보나 광장 새해맞이 계획</span><span class="status recheck">공식 카운트다운 미확인</span>
-  <p class="route">Navona 숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → Pincio → Piazza del Popolo → 숙소 → Piazza Navona → 숙소</p>
+  <span class="status confirmed">23:40 나보나 광장 새해맞이</span><span class="status recheck">공식 카운트다운 미확인</span>
+  <p class="route">숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → 쇼핑 → 숙소 → Piazza Navona → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 12/29~30에 로마시 새해 조례(폭죽 금지 등)를 확인해요.</li>
+    <li>방문 전 · 일찍 저녁거리 확보, 휴대폰 충전과 따뜻한 옷 준비. 자정 인파·폭죽 상황을 확인해요.</li>
   </ul>
   <ul>
-    <li data-place-ids="50">10:30 전후 숙소 출발 → 트레비 분수</li>
-    <li data-place-ids="50,60">트레비 → 스페인 광장·계단 → Trinità dei Monti를 한 방향으로 연결</li>
-    <li data-meal-id="1231-lunch" data-place-ids="62,64">점심 후 Pincio 전망대에서 가족사진 → Piazza del Popolo까지 보고 보르게세 공원 안쪽은 생략</li>
-    <li data-place-ids="7">15:30~16:00 전후 숙소 복귀 → 오후에는 쉬어 자정 행사 체력 확보</li>
-    <li data-meal-id="1231-dinner">17:30~19:00 전후 이른 저녁 · 예약 없이 외식·포장·숙소 식사 중 선택 · 혼잡에 대비해 오후에 먹을 것을 미리 확보</li>
-    <li data-place-ids="40">19:00~20:30 전후 나보나 광장 크리스마스 마켓과 연말 분위기 구경 · 가족 컨디션에 따라 짧게</li>
-    <li data-place-ids="7">20:30~23:30 숙소 휴식 · 가족끼리 한 해의 기억과 새해 소원 나누기</li>
-    <li data-place-ids="40"><strong>23:30 나보나 광장으로 도보 이동 → 00:00 가족과 2027년 새해맞이</strong> · 공식 카운트다운 행사 미확인 · 혼잡하거나 폭죽이 위험하면 숙소에서 새해맞이</li>
+    <li data-place-ids="50">10:30 숙소 출발 → 11:00 트레비 분수 · 광장 관람은 무료, 분수 가까운 유료 구역은 선택</li>
+    <li data-place-ids="60">11:40 스페인 광장·계단 → Trinità dei Monti</li>
+    <li data-meal-id="1231-lunch">12:30 점심 · 14:00 전후 쇼핑 후 숙소 방향으로 이동</li>
+    <li data-place-ids="7">14:30~17:30 숙소에서 휴식</li>
+    <li data-meal-id="1231-dinner" data-place-ids="40">18:00 저녁 · 외식·포장·숙소 식사 중 선택, 여유가 있으면 마켓 분위기 구경</li>
+    <li data-place-ids="7">19:30~23:40 숙소에서 휴식 · 새해맞이 체력 확보</li>
+    <li data-place-ids="40"><strong>23:40 나보나 광장으로 도보 이동 → 00:00 가족과 2027년 새해맞이</strong> · 공식 카운트다운이나 전광판 확인은 되지 않았어요. 휴대폰 시계로 함께 카운트다운하고 인파·폭죽이 위험하면 숙소에서 새해맞이</li>
     <li data-place-ids="7">00:15 전후 숙소 복귀 · 별도 송년 콘서트나 먼 장소 이동 없음</li>
-    <li>31일 버스·트램은 대부분 21:00 종료, 지하철은 02:30까지(로마시 연말 교통계획, 2026-12-15 확인) · 나보나는 도보라 영향 없음</li>
+    <li>31일 버스·트램은 대부분 21:00 종료, 지하철은 02:30까지(ATAC 12/30 확인) · 나보나는 도보라 영향 없음</li>
   </ul>
+  <details class="day-details">
+    <summary>연말 행사·안전 안내</summary>
+    <p>나보나 마켓은 12/5~1/6 운영하지만 광장 공식 자정 행사와 시계는 확인되지 않았어요. 공식 시 주최 콘서트·카운트다운 장소는 치르코 마시모이나 이번 일정은 나보나로 확정합니다. 로마시 폭죽 제한 조례는 12/31~1/6 적용되며 예외가 있고 실제 현장에는 폭죽이 있을 수 있어요.</p>
+    <p><a href="https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page" target="_blank" rel="noopener">나보나 축제</a> · <a href="https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page" target="_blank" rel="noopener">폭죽 제한 조례</a> · <a href="https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico" target="_blank" rel="noopener">연말 교통</a></p>
+  </details>
 </div>
 
 <div class="day-card" id="day-0101">
-  <h3>1월 1일 금요일 · 로마 신년행사 또는 트라스테베레 산책</h3>
+  <h3>1월 1일 금요일 · 핀초·포폴로 광장과 고대 로마</h3>
   <p class="day-card__meta">10일차 · 로마 5/5박</p>
-  <span class="status tentative">잠정</span><span class="status recheck">공식 프로그램 발표 대기</span>
+  <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span><span class="status recheck">날씨·퍼레이드 통제 확인</span>
+  <p class="route">숙소 → Pincio → Piazza del Popolo → 점심 → Roman Forum → Palatine Hill → 도심 저녁 → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · Rome Parade·Roma Capodarte 공식 프로그램에서 가족형 행사를 골라요.</li>
+    <li>방문 전 · 통합권과 전원 여권 지참, 1/2 비 예보와 이동시간 재확인. 저녁에 귀국 짐 정리.</li>
   </ul>
   <ul>
-    <li>전날 귀가 시간에 맞춰 늦게 시작</li>
-    <li>Rome Parade 또는 Roma Capodarte 공식 프로그램 중 가족형 행사를 우선</li>
-    <li data-place-ids="240" data-priority="backup">행사가 맞지 않으면 오후 택시로 Gianicolo 전망대까지 올라가 내리막 중심 대안 산책 시작</li>
-    <li data-place-ids="242,244,246,7" data-priority="backup">Gianicolo → Fontana dell'Acqua Paola → Santa Maria in Trastevere → Piazza Trilussa → Ponte Sisto → Navona 숙소</li>
-    <li data-meal-id="0101-dinner" data-place-ids="7" data-priority="backup">트라스테베레에서 이른 저녁을 먹고 Ponte Sisto를 건너 숙소까지 도보 복귀</li>
-    <li>신정 휴관을 고려해 예약이 필요한 핵심 유료 관광지는 넣지 않음</li>
+    <li>11:00 전후 숙소 출발 · 전날 늦은 귀가에 맞춰 천천히 시작</li>
+    <li data-place-ids="62,64">11:30 핀초 전망대 가족사진 → 포폴로 광장 · 보르게세 공원 안쪽은 생략</li>
+    <li>12:30 점심 → 13:15~13:30 포로 로마노 방향 이동 · 교통통제와 도보 소요시간에 따라 조정</li>
+    <li data-place-ids="220,230"><strong>14:15~16:10 포로 로마노·팔라티노 언덕</strong> · 다음 날 14:15 콜로세움 예약의 24h 통합권 사용. 14:15 전에 입장하지 않으며, 신정 16:30 폐장(마지막 입장 15:30)</li>
+    <li data-place-ids="64" data-priority="backup">16:10 이후 여유가 있으면 도심 Rome Parade 후반부 구경(15:30~18:30, 관람 가능 여부는 현장 판단) · 유적 관람 우선</li>
+    <li data-meal-id="0101-dinner" data-place-ids="40,7">18:00 전후 나보나 주변 저녁 → 숙소 복귀 및 귀국 짐 정리</li>
   </ul>
+  <details class="day-details">
+    <summary>통합권·신정 운영 안내</summary>
+    <ul>
+      <li>24h 기본 통합권은 예약된 콜로세움 입장 전후 24시간 이내 포로 로마노·팔라티노 통합 구역 1회 입장이 가능합니다. 1/1 14:15부터 이용할 수 있어요.</li>
+      <li>1/1 특별 개장 08:30~16:30(마지막 입장 15:30). 일부 특별 관람 구역은 휴관합니다.</li>
+      <li>Rome Parade는 15:30~18:30 포폴로·스페인 광장·코르소 거리 등을 지나며, 도로 통제로 이동이 어려울 수 있어요.</li>
+    </ul>
+    <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a></p>
+  </details>
 </div>
 
 <div class="day-card" id="day-0102">
   <h3>1월 2일 토요일 · 콜로세움과 귀국</h3>
   <p class="day-card__meta">11일차 · 기내</p>
-  <span class="status tentative">잠정</span><span class="status verified">겨울 운영 확인</span><span class="status confirmed">14:15 예약 완료</span><span class="status recheck">짐보관·택시요금 재확인</span>
+  <span class="status confirmed">14:15 예약 완료</span><span class="status recheck">비 예보 · 짐보관·택시 확인</span>
+  <p class="route">체크아웃 → 나보나 짐보관 → 실내 휴식·점심 → Colosseum → 짐 수령 → FCO</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 나보나 인근 짐보관소를 앱(Stasher·Bounce 등)으로 예약해요.</li>
-    <li>오늘 · 콜로세움 가족 4인 입장권과 여권을 챙겨요.</li>
+    <li>방문 전 · 나보나 인근 짐보관소(10:00~16:30) 예약 및 가족·짐을 실을 공식 택시 확인.</li>
+    <li>오늘 · 전원 여권·콜로세움 입장권·항공권·우산 또는 우비를 챙기고 날씨와 교통을 재확인해요.</li>
   </ul>
   <ul>
-    <li data-place-ids="7">아침은 숙소에서 여유 있게 보내고 10:00 iFlat Luxury Navona Apartment 체크아웃</li>
-    <li data-place-ids="220">Piazza Navona 인근 외부 짐보관소에 짐을 맡긴 뒤 택시로 포로 로마노 이동</li>
-    <li data-place-ids="220,230">10:45~12:30 포로 로마노와 팔라티노 언덕 · 핵심 구역 중심</li>
-    <li data-meal-id="0102-lunch">12:30~13:30 점심 · 13:45까지 콜로세움 입구 도착</li>
+    <li data-place-ids="7">10:00 숙소 체크아웃 → 나보나 인근 외부 짐보관소에 짐 맡기기</li>
+    <li>오전에는 실내 카페·쇼핑 중심으로 여유 있게 휴식 · 포로·팔라티노는 전날 관람 계획</li>
+    <li data-meal-id="0102-lunch">12:30~13:30 점심 · 비와 교통을 고려해 13:45까지 콜로세움 입구 도착</li>
     <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
-    <li>16:30 전후 Navona 복귀 → 짐 수령</li>
-    <li>17:00~17:30경 Roma Capitale 공식 택시로 FCO 직행 · Termini와 Leonardo Express는 기본 동선에서 제외</li>
-    <li>현재 공식 정액은 아우렐리아누스 성벽 내부 ↔ FCO 직행 €55 · 2027년 1월 2일 출발 전 최신 요금 재확인</li>
+    <li>16:15~16:30 나보나 복귀 → 짐 수령</li>
+    <li data-place-ids="3"><strong>17:00 Roma Capitale 공식 택시로 FCO 직행</strong> · 비·교통에 따라 더 일찍 출발 · Termini와 Leonardo Express는 기본 동선에서 제외</li>
+    <li>현재 공식 정액은 아우렐리아누스 성벽 내부 ↔ FCO 직행 €55(2026-12-30 확인) · 출발 전 조건·요금과 4인 및 짐 적재 가능 여부 확인</li>
     <li>22:00 로마 출발</li>
   </ul>
   <details class="day-details">
-    <summary>운영·예약 확인 더보기</summary>
+    <summary>운영·예약 및 비 예보</summary>
     <ul>
-      <li>겨울 운영: 콜로세움 08:30 개장, 포로·팔라티노 09:00 개장, 16:30 폐장</li>
-      <li>콜로세움 입장 시간대 예약은 의무이며 방문 30일 전 판매 시작</li>
-      <li>2026년 12월 4일 예약 확인: 2027년 1월 2일 14:15 가족 4인 발권 완료</li>
-      <li>어린이 무료표 발권 완료 · 전원 여권 지참</li>
-      <li>숙소의 체크아웃 후 짐 보관은 기본 전제로 두지 않고 Navona 인근 외부 보관소를 앱으로 예약 · 1/2 영업시간은 예약 화면에서 확인</li>
-      <li>Roma Capitale 공식 공항 정액은 중간 경유·정차 없는 직접 이동 기준이며 현재 Fiumicino Airport ↔ Aurelian Walls €55</li>
+      <li>12/30 확인 예보에서 1/2에 비, 특히 오후 강수 가능성이 있어 야외 유적을 금요일로 앞당겼습니다. 예보는 변동될 수 있어요.</li>
+      <li>금요일 관람이 불가능했을 경우에만, 토요일 오전 날씨·시간이 충분하면 포로·팔라티노를 짧게 방문합니다. 콜로세움과 공항 이동 우선.</li>
+      <li>2026년 12월 4일 예약 확인: 2027년 1월 2일 14:15 가족 4인 발권 완료 · 어린이 무료표 포함, 전원 여권 지참.</li>
+      <li>숙소 체크아웃 후 짐 보관은 기본 전제로 두지 않고 외부 보관소를 앱으로 예약 · 1/2 영업시간은 예약 화면에서 확인.</li>
+      <li>공식 공항 정액은 중간 경유·정차 없는 직접 이동 기준.</li>
     </ul>
-    <p><a href="https://colosseo.it/en/opening-times-and-tickets/" target="_blank" rel="noopener">공식 운영·티켓 안내</a> · <a href="https://ticketing.colosseo.it/en" target="_blank" rel="noopener">공식 예매처</a> · <a href="https://www.comune.roma.it/web-resources/cms/documents/Taxi_Tariffario_ITA_ENG_SPA.pdf" target="_blank" rel="noopener">Roma Capitale 공식 택시 요금표</a> · <a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/colosseum-2027-01-02.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
+    <p><a href="https://colosseo.it/en/opening-times-and-tickets/" target="_blank" rel="noopener">공식 운영·티켓 안내</a> · <a href="https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf" target="_blank" rel="noopener">공식 택시 요금표</a> · <a href="https://www.turismoroma.it/3bmeteo/?lang=it" target="_blank" rel="noopener">로마 날씨</a></p>
   </details>
 </div>
 
@@ -286,5 +299,5 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·볼세나·오르비에토 렌터카 일정을 다시 판단합니다.
-- 12월 31일 23:30 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일은 공식 행사에 따라 세부 동선을 정합니다.
-- 1월 2일 일정이 밀리면 포로·팔라티노 범위를 줄이고 17:00~17:30경 Navona에서 FCO로 출발하는 공항 이동 여유를 우선합니다.
+- 12월 31일 23:40 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일은 포로·팔라티노를 우선하고 퍼레이드는 선택입니다.
+- 1월 2일 비가 예상되어 포로·팔라티노를 1/1로 이동합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 17:00경 FCO로 출발하는 공항 이동 여유를 우선합니다.
