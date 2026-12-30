@@ -32,7 +32,10 @@ class BuildDataTest(unittest.TestCase):
                             for step in newyear['steps']))
         self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
                             for step in departure['steps']))
-        self.assertIn('17:00', ' '.join(departure['items']))
+        self.assertIn('16:35', ' '.join(departure['items']))
+        self.assertTrue({3, 4} <= set(departure['places']))
+        self.assertTrue(any('Leonardo Express' in step['text'] and {3, 4} <= set(step['places'])
+                            for step in departure['steps']))
 
     def test_place_introductions(self):
         data = build_data(ROOT)

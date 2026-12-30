@@ -118,3 +118,14 @@
 - [로마 관광청 날씨](https://www.turismoroma.it/3bmeteo/?lang=it) 12/30 확인: 1/1 대체로 맑고 1/2 비(특히 오후) 가능성. 예보는 변동 가능하므로 당일 확인. 금요일 유적 관람이 불가했을 때만 토요일 오전을 대안으로 검토한다.
 - 1/2 콜로세움 14:15 예약 및 22:00 항공편 유지. 10:00 체크아웃 이후 외부 짐보관(예약은 아직 미확인), 실내 휴식·점심 후 13:45 입구 도착, 16:15~16:30 짐 수령, 17:00 공식 택시 FCO 직행(교통·날씨에 따라 앞당김).
 - [로마시 2026년 6월 택시 요금표](https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf): 성벽 내부~FCO 직접 이동 정액 €55. 차량의 가족·짐 적재 가능 여부와 최신 요금 조건을 출발 전 확인.
+
+## 2026-12-31 · 짐보관·공항 이동 변경(최신 계획; 위의 나보나 짐보관·택시 직행안 대체)
+
+- **사용자 결정:** 짐은 테르미니역에 맡기고 Leonardo Express로 FCO에 간다.
+- **공식 사실:** [Trenitalia 시간표 PDF](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf)(2026-12-13~2027-06-12 겨울판): Roma Termini 16:05부터 15분 간격으로 16:20·16:35·16:50·17:05·17:20 출발, 소요 32분. 16:35 → 17:07, 16:50 → 17:22. 전용 승강장 23·24번. 일반 €14, 만 4세 이상 12세 미만은 유료 성인 1명당 1명 무료, 4인권 Minigruppi €40, 수하물 무료.
+- **운영처 안내:** 역 안 공식 보관소 [KiPoint/Kibag](https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/): Via Giolitti 쪽 24번 승강장 부근, 가방당 €6부터, 매일 07:00~21:00, 온라인 예약 시 우선 접수. 12/31에는 운영처 페이지가 열리지 않아 검색 결과에 보이는 내용만 확인했다. **1/2 영업은 미확인**이므로 예약 화면에서 확인한다.
+- **운영처 안내:** [Stow Your Bags 테르미니점](https://stowyourbags.com/en/shop/rome/luggage-storage-termini-train-station-rome): Via Filippo Turati 52, 365일 07:00~23:00, 무인 보관함. Maxi 칸은 가방 최대 4개. 자리가 없을 수 있다.
+- **보도:** 성탄 파업 금지 기간은 1/7까지다([fermitutti.com](https://fermitutti.com/scioperi/gennaio-2027/)). 1/2 지하철 B선 공사·중단 공지는 찾지 못했다.
+- **추론:** 숙소 → 테르미니역 택시 약 20분, 콜로세움 → 테르미니역 지하철과 도보 약 20~30분, 짐 수령 약 15분으로 잡았다. 실제 대기에 따라 달라진다.
+- **예비안:** 열차에 문제가 있으면 테르미니역에서 공식 택시로 FCO 직행(성벽 내부 정액 €55, 2026-12-30 확인).
+- **확인일:** 2026-12-31 · **재확인:** 1/1 저녁 짐보관 예약 상태·영업시간, 1/2 오전 열차 운행

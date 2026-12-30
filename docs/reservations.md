@@ -30,6 +30,9 @@
 
 - **12/23 수 · 현장 구매:** FCO 도착 후 [Leonardo Express](https://www.trenitalia.com/en/services/connections-to-and-from-rome-fiumicino-airport.html){ target="_blank" rel="noopener" } 승차권을 구매합니다. 사전 예약 대상이 아니며 겨울 시간표(12/13~)상 공항발 막차는 23:23입니다(2026-12-15 확인).
 
+- **1/2 토 · 짐보관:** 테르미니역 [KiPoint](https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/){ target="_blank" rel="noopener" } 온라인 예약 전입니다(10:30 맡김, 16:15~16:30 수령). 1/2 영업시간은 예약 화면에서 확인합니다. 예비는 [Stow Your Bags](https://stowyourbags.com/en/shop/rome/luggage-storage-termini-train-station-rome){ target="_blank" rel="noopener" }입니다.
+- **1/2 토 · 공항 열차:** [Leonardo Express](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf){ target="_blank" rel="noopener" } Roma Termini 16:35 또는 16:50 출발. 승차권은 아직 구매 전이며 앱·자동발매기·매표소에서 삽니다(시간표 2026-12-31 확인).
+
 ## 예매 대상에서 제외
 
 - **12/31 새해 전야 저녁:** 사전 예약 계획 제외(2026-12-14 사용자 결정). 이른 외식·포장·숙소 식사 중 현장에서 선택합니다.

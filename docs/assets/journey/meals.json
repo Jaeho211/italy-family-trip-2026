@@ -583,15 +583,15 @@
       "id": "0102-lunch",
       "date": "2027-01-02",
       "meal": "점심",
-      "area": "콜로세움·포로 로마노",
-      "time": "12:30~13:30",
-      "context": "13:45까지 콜로세움 입구 도착",
+      "area": "테르미니역",
+      "time": "12:00~13:00",
+      "context": "짐을 맡긴 뒤 · 13:15 지하철로 콜로세움 이동",
       "city": "rome",
-      "anchor": 210,
+      "anchor": 4,
       "candidates": [
-        "ristoro",
-        "piazzetta",
-        "suburra"
+        "mercato",
+        "lupa",
+        "alfredo"
       ]
     }
   ],
