@@ -177,35 +177,36 @@
   </details>
 </div>
 
-<div class="day-card" id="day-1230">
+<div class="day-card" id="day-1230" data-state="done">
   <h3>12월 30일 수요일 · 치비타·볼세나 호수·오르비에토</h3>
   <p class="day-card__meta">8일차 · 로마 3/5박</p>
-  <span class="status tentative">일정 합의</span><span class="status confirmed">렌터카 예약 완료</span><span class="status recheck">겨울 특별 운영 재확인</span>
-  <p class="route">로마 → 치비타 디 바뇨레조 → 볼세나 호수 → 오르비에토 → 로마</p>
-  <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>전날 저녁 · 날씨를 보고 치비타 입장권 4장을 온라인 구매하거나 현장에서 구매해요.</li>
-    <li>출발 전 · 비·안개·결빙 우려가 크면 운전 일정을 조정해요.</li>
-  </ul>
+  <span class="status done">다녀왔어요</span>
+  <p class="route">숙소 → Roma Termini 렌터카 → 치비타 디 바뇨레조·Il Pozzo dei Desideri → 볼세나 호수 → 오르비에토 두오모·성 패트릭 우물 → 로마 → 기인 → 나보나 광장·숙소</p>
   <ul>
-    <li>07:30 숙소에서 택시 출발 → 08:00 Noleggiare Roma Termini에서 차량 수령</li>
-    <li data-place-ids="67">차량 확인 후 08:30 출발 → 10:00~10:15 치비타 도착 목표 · <strong>알베르토 리치 주차장(Piazza Alberto Ricci)</strong> 우선, 현장 요금·표지 확인 후 약 3시간 결제 권장 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio+Alberto+Ricci+Bagnoregio" target="_blank" rel="noopener">1순위 주차장</a></li>
-    <li data-place-ids="68" data-priority="optional">만차 또는 구시가지 진입 통제 시 <strong>피아짤레 바탈리니(Piazzale Battaglini)</strong> 주차장으로 이동 · 다리 입구까지 도보 약 15분 또는 운행 시 Belvedere 셔틀 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio+Battaglini+Bagnoregio" target="_blank" rel="noopener">대체 주차장</a></li>
-    <li data-place-ids="69">주차 후 Belvedere 전망대에서 다리 방향으로 내려가 <strong>Mercatello 매표소</strong>에서 입장권 구매(1인 €5, 가족 4인 €20) · 겨울 08:00~19:00 · 온라인 구매 시 다리 입구에서 QR/티켓 제시 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Biglietteria+Mercatello+Civita+di+Bagnoregio" target="_blank" rel="noopener">다리 근처 매표소</a></li>
-    <li data-place-ids="70">10:15~12:15 치비타 · 보행자 다리를 건너 Porta Santa Maria로 입장, 광장·골목 산책 및 전망대 사진 · 다리 앞 ZTL은 차량 진입 금지</li>
-    <li><strong>점심 식사 완료</strong> · 사용자 확인(식당명·시각 미확인)</li>
-    <li data-place-ids="75">점심 후 볼세나 호수로 출발 · <strong>Parcheggio Largo Fratelli Mariottini</strong> 주차 후 호숫가·항구 산책과 사진 20~30분 · 산책 후 오르비에토로 이동(지연 시 산책 단축 또는 생략) <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio+Largo+Fratelli+Mariottini+Bolsena" target="_blank" rel="noopener">볼세나 호수 주차장</a></li>
-    <li data-place-ids="79">볼세나에서 약 26분 이동 → 오르비에토 도착 · <strong>Parcheggio Campo della Fiera (Foro Boario)</strong> 주차 · 구시가지 ZTL 진입 금지 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio+Campo+della+Fiera+Orvieto" target="_blank" rel="noopener">오르비에토 주차장</a></li>
-    <li>주차 후 Scale Mobili(에스컬레이터)로 Piazza Ranieri까지 올라가기 · 오늘 엘리베이터는 교체 공사로 중단 · 대안: 주차장 출구 Via della Segheria 교차로에서 무료 셔틀(20분 간격, 새벽 02:00까지 연장) · 두오모까지 약 800m 도보</li>
-    <li data-place-ids="80">오르비에토 도착 후 바로 두오모 관람 · 오늘 특별 운영 19:00 폐관(마지막 입장 18:30) · 16:30 차량 출발을 위해 관람·산책을 조절</li>
-    <li>16:30 로마로 출발 → 계약 조건에 맞게 주유 후 <strong>19:30 도착 권장 · 20:00까지 반납. 차량 진입로는 Via Marsala 51 (Park in Station)</strong> <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Marsala+51+Roma" target="_blank" rel="noopener">렌터카 반납 진입로</a></li>
-    <li>반납 주차장: 첫 차단기(안 열리면 인터폰으로 Noleggiare 반납 안내) → 1° Piano(한국식 2층) → 우회전·두 번째 차단기 → 바닥 출구 방향 → <strong>341~364번 전용 주차구역</strong> → 직원에게 차량 확인 및 열쇠 반납</li>
-    <li>반납 전 · 연료계·주행거리와 차량 외관/실내 사진 촬영, 여권·국제/국내 운전면허증 등 개인 소지품 모두 회수. 평일 20:00~다음 날 01:00에는 현장 Keybox 이용 가능(예약 반납 기한 20:00은 그대로).</li>
+    <li data-place-ids="7,4">07:50~08:50 숙소를 나서 로마 테르미니역으로 이동했어요</li>
+    <li data-place-ids="4">08:50~09:20 Noleggiare Roma Termini에서 렌터카를 수령했어요</li>
+    <li data-place-ids="67">09:20~11:00 렌터카로 치비타 디 바뇨레조에 이동해 알베르토 리치 주차장에 주차했어요</li>
+    <li data-place-ids="70">11:00~13:10 절벽 마을 치비타 디 바뇨레조를 둘러보고 Il Pozzo dei Desideri에서 점심을 먹었어요</li>
+    <li data-place-ids="67">13:10~13:30 알베르토 리치 주차장으로 돌아와 출발했어요</li>
+    <li data-place-ids="75,79">13:30~14:40 볼세나 호수에 들른 뒤 오르비에토로 이동해 Campo della Fiera 주차장에 주차했어요</li>
+    <li data-place-ids="80,81">14:40~16:40 오르비에토 두오모 내부의 프레스코화를 보고 성 패트릭 우물(Pozzo di San Patrizio) 내부까지 관람했어요</li>
+    <li data-place-ids="79">16:40~17:10 A번 시내버스와 도보로 주차장에 돌아왔어요</li>
+    <li>17:10~18:50 렌터카로 로마까지 돌아와 Esso 주유소에 도착했어요</li>
+    <li>18:50~19:00 주유했어요</li>
+    <li data-place-ids="4">19:00~19:10 테르미니역으로 이동해 렌터카를 정상 반납했어요</li>
+    <li data-place-ids="33">19:10~19:40 걸어서 저녁 식당으로 이동했어요</li>
+    <li data-place-ids="33">19:40~20:30 한식당 Gainn(기인)에서 저녁을 먹었어요</li>
+    <li data-place-ids="40,7">20:30 이후 버스와 도보로 이동해 21:30쯤 숙소에 도착했어요. 저녁에 나보나 광장도 다녀왔어요(광장 방문 시각은 미확인)</li>
   </ul>
-  <p><strong>치비타 현장 안내:</strong> 평일에도 연말 혼잡 시 구시가지 진입이 통제될 수 있어요. 주차 요금·빈자리·셔틀 운행은 현장 확인. 매표소 시간 및 입장료는 2026-12-30 공식 안내 확인 · <a href="https://www.casacivitabagnoregio.it/biglietteria/" target="_blank" rel="noopener">매표소 공식 안내</a> · <a href="https://www.casacivitabagnoregio.it/ticket-dingresso/" target="_blank" rel="noopener">공식 입장권 안내</a></p>
-  <p><strong>오르비에토 주차 안내:</strong> 주차 요금·빈자리·셔틀 승차 위치는 도착 시 확인. 에스컬레이터·무료 셔틀은 12/28~1/10 새벽 02:00까지 연장 운영(2026-12-30 확인) · <a href="https://www.comune.orvieto.tr.it/it/news/da-venerdi-11-dicembre-attivo-il-servizio-di-bus-navetta-gratuito-dal-parcheggio-di-foro-boario-al-centro-storico" target="_blank" rel="noopener">오르비에토 시청 공지</a> · <a href="https://www.duomodiorvieto.eu/en/visit/how-to-get-there" target="_blank" rel="noopener">두오모 공식 주차 안내</a></p>
-  <p><strong>두오모 특별 운영:</strong> 12/30 09:30~19:00, 마지막 입장 18:30(2026-12-30 확인 · <a href="https://www.duomoorvieto.it/news-media/orari-per-il-periodo-di-natale-2026" target="_blank" rel="noopener">두오모 공식 공지</a>). 16:30 로마 출발 및 20:00 반납은 유지합니다.</p>
-  <p><strong>재확인:</strong> 볼세나 주차 요금·빈자리, 두오모 전례·현장 통제를 현장에서 확인합니다. 성 패트릭 우물은 2026-12-14에 일정에서 뺐습니다.</p>
-  <p><a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/civita-orvieto-2026-12-30.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
+  <details class="day-details">
+    <summary>계획과 달라진 점</summary>
+    <ul>
+      <li>점심은 오르비에토가 아니라 치비타에서 먹었고 볼세나 호수에도 들렀어요.</li>
+      <li>원래 일정에서 뺐던 성 패트릭 우물도 내부까지 관람했어요.</li>
+      <li>점심·호수·두오모·우물의 개별 시각은 확인하지 못해 이동·관람 시간 구간으로 기록했어요.</li>
+      <li>로마행 렌터카 이동은 타임라인에서 버스로 분류됐지만 실제 주유·반납 기록에 맞춰 렌터카로 적었어요.</li>
+    </ul>
+  </details>
 </div>
 
 <div class="day-card" id="day-1231">

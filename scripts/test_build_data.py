@@ -35,7 +35,7 @@ class BuildDataTest(unittest.TestCase):
 
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
-        self.assertEqual(sum(len(day["reminders"]) for day in days), 6)
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 4)
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
     def test_meal_recommendations(self):
@@ -104,7 +104,7 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         states = [d['done'] for d in data['days']]
         self.assertEqual(states, sorted(states, reverse=True))  # Recorded in order, never ahead of the trip.
-        self.assertEqual(states, [True] * 7 + [False] * 4)
+        self.assertEqual(states, [True] * 8 + [False] * 3)
         done = [d for d in data['days'] if d['done']]
         dates = {d['date'] for d in done}
         self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
@@ -160,28 +160,26 @@ class BuildDataTest(unittest.TestCase):
         place = next(p for p in data["places"] if p["properties"]["sort"] == 13)
         self.assertIn("12/29 08:40", place["properties"]["dates"][0])
 
-    def test_civita_parking_and_entry(self):
-        day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-30')
-        self.assertFalse(day['done'])
-        self.assertEqual(set(day['places']), {67, 68, 69, 70, 75, 79, 80})
-        steps = {pid: step for step in day['steps'] for pid in step['places']}
-        self.assertIn('Alberto Ricci', steps[67]['text'])
-        self.assertIn('Battaglini', steps[68]['text'])
-        self.assertEqual(steps[68]['priority'], 'optional')
-        self.assertIn('Mercatello', steps[69]['text'])
-        self.assertTrue(all(steps[pid].get('nav') for pid in (67, 68, 69)))
-        self.assertEqual(steps[80]['places'], [80])
-        self.assertTrue(any('점심 식사 완료' in s['text'] for s in day['steps']))
-        self.assertFalse(any(s.get('mealId') == '1230-lunch' for s in day['steps']))
-        self.assertIn('Largo Fratelli Mariottini', steps[75]['text'])
-        self.assertIn('볼세나 호수', steps[75]['text'])
-        self.assertIn('Parcheggio+Largo+Fratelli+Mariottini+Bolsena', steps[75]['nav'][0]['url'])
-        self.assertLess(day['steps'].index(steps[75]), day['steps'].index(steps[79]))
-        self.assertIn('Campo della Fiera', steps[79]['text'])
-        self.assertIn('Parcheggio+Campo+della+Fiera+Orvieto', steps[79]['nav'][0]['url'])
+    def test_civita_orvieto_visited_day(self):
+        data = build_data(ROOT)
+        day = next(d for d in data['days'] if d['date'] == '2026-12-30')
+        self.assertTrue(day['done'])
+        self.assertEqual(set(day['places']), {4, 33, 40, 67, 70, 75, 79, 80, 81})
         text = ' '.join(s['text'] for s in day['steps'])
-        for phrase in ('엘리베이터는 교체 공사로 중단', 'Piazza Ranieri', 'Via della Segheria', '02:00', '19:00 폐관', '16:30 로마로 출발'):
+        for phrase in ('07:50~08:50', '09:20~11:00', '알베르토 리치', 'Il Pozzo dei Desideri',
+                       '볼세나 호수', 'Campo della Fiera', '오르비에토 두오모', '성 패트릭 우물',
+                       'A번 시내버스', '렌터카를 정상 반납', '19:40~20:30 한식당 Gainn', '나보나 광장', '21:30쯤 숙소'):
             self.assertIn(phrase, text)
+        self.assertFalse(any(s.get('nav') or s.get('mealId') for s in day['steps']))
+        steps = {pid: step for step in day['steps'] for pid in step['places']}
+        self.assertLess(day['steps'].index(steps[70]), day['steps'].index(steps[75]))
+        self.assertLess(day['steps'].index(steps[75]), day['steps'].index(steps[81]))
+        self.assertEqual(steps[81]['places'], [80, 81])
+        places = {p['properties']['sort']: p['properties'] for p in data['places']}
+        self.assertIn('내부 관람 완료', places[81]['dates'][0])
+        self.assertNotIn(68, places)
+        self.assertNotIn(69, places)
+        self.assertIn('실제 정차 장소', places[75]['note'])
 
     def test_pompeii_visited_day(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-27')
