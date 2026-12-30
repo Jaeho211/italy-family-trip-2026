@@ -30,3 +30,11 @@
 - [ATAC 연말 교통](https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico): 버스·트램 대부분 21:00 종료, 지하철 02:30까지. 나보나는 도보.
 - [트레비 공식 안내](https://www.fontanaditrevi.roma.it/en): 분수 근접 구역 비거주자 만 6세 이상 €2, 광장 외부 관람 무료. 가까운 구역은 선택.
 - [Rome Parade 교통 안내](https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/): 1/1 15:30~18:30, 포폴로·스페인 광장·코르소 등 도심 통제. 포로·팔라티노 관람 이후 시간과 체력에 따라 후반부만 선택.
+
+## 2026-12-30 추가 확인 · We Run Rome 교통통제
+
+- **공식 사실:** [로마 모빌리티 통제 안내](https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/): 12/31 14:00 출발, 15:00경 종료 예상. 13:00부터 코스 전체 통제(포르타 카페나 광장 교차로는 13:30). 10km 코스 중 이번 동선과 겹치는 구간은 베네치아 광장 → 코르소 거리 → 트리토네 거리 → 두에 마첼리 거리 → 스페인 광장 → 바부이노 거리 → 포폴로 광장. 이 구간의 해제 시각은 안내에 없다.
+- **공식 사실:** [ATAC 안내](https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico): 대회 시간 약 14:00~15:30, 12:30부터 도로가 다시 열릴 때까지 여러 버스 노선 우회·중단.
+- **추론:** 코스가 코르소 거리에서 트리토네 거리로 꺾이므로 그 북쪽인 콘도티 거리 쪽에서 코르소를 건너 서쪽으로 걸으면 코스를 피해 나보나로 갈 수 있다. 공식 보행 우회로로 안내된 길은 아니므로 현장 통제를 따른다.
+- **일정 반영:** 10:30 출발~12:30 점심 순서는 유지. 스페인 광장은 13:00 전에 마치고 숙소 복귀는 도보로 한다.
+- **확인일:** 2026-12-30 · **재확인:** 12/31 오전

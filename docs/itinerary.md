@@ -219,8 +219,9 @@
   </ul>
   <ul>
     <li data-place-ids="50">10:30 숙소 출발 → 11:00 트레비 분수 · 광장 관람은 무료, 분수 가까운 유료 구역은 선택</li>
-    <li data-place-ids="60">11:40 스페인 광장·계단 → Trinità dei Monti</li>
-    <li data-meal-id="1231-lunch">12:30 점심 · 14:00 전후 쇼핑 후 숙소 방향으로 이동</li>
+    <li data-place-ids="60">11:40 스페인 광장·계단 → Trinità dei Monti · 13:00 도로 통제 전에 마무리</li>
+    <li data-meal-id="1231-lunch">12:30 점심 · 14:00 전후 쇼핑 후 택시·버스 대신 걸어서 숙소로 이동(콘도티 거리에서 서쪽 방향)</li>
+    <li>We Run Rome 달리기 대회로 13:00부터 코르소 거리 남쪽·트리토네 거리·스페인 광장·바부이노 거리·포폴로 광장 통제, 14:00 출발 · 버스는 12:30부터 우회·중단(12/30 확인)</li>
     <li data-place-ids="7">14:30~17:30 숙소에서 휴식</li>
     <li data-meal-id="1231-dinner" data-place-ids="40">18:00 저녁 · 외식·포장·숙소 식사 중 선택, 여유가 있으면 마켓 분위기 구경</li>
     <li data-place-ids="7">19:30~23:40 숙소에서 휴식 · 새해맞이 체력 확보</li>
@@ -231,7 +232,7 @@
   <details class="day-details">
     <summary>연말 행사·안전 안내</summary>
     <p>나보나 마켓은 12/5~1/6 운영하지만 광장 공식 자정 행사와 시계는 확인되지 않았어요. 공식 시 주최 콘서트·카운트다운 장소는 치르코 마시모이나 이번 일정은 나보나로 확정합니다. 로마시 폭죽 제한 조례는 12/31~1/6 적용되며 예외가 있고 실제 현장에는 폭죽이 있을 수 있어요.</p>
-    <p><a href="https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page" target="_blank" rel="noopener">나보나 축제</a> · <a href="https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page" target="_blank" rel="noopener">폭죽 제한 조례</a> · <a href="https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico" target="_blank" rel="noopener">연말 교통</a></p>
+    <p><a href="https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page" target="_blank" rel="noopener">나보나 축제</a> · <a href="https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page" target="_blank" rel="noopener">폭죽 제한 조례</a> · <a href="https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico" target="_blank" rel="noopener">연말 교통</a> · <a href="https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/" target="_blank" rel="noopener">We Run Rome 통제</a></p>
   </details>
 </div>
 
