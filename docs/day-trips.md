@@ -40,7 +40,16 @@
 
 [주차 공식 안내](https://www.casacivitabagnoregio.it/dove-parcheggiare-per-visitare-civita-di-bagnoregio/?lang=en){ target="_blank" rel="noopener" } · [매표소 공식 안내](https://www.casacivitabagnoregio.it/biglietteria/){ target="_blank" rel="noopener" } · [공식 입장권 안내](https://www.casacivitabagnoregio.it/ticket-dingresso/){ target="_blank" rel="noopener" } (2026-12-30 확인, 현장 통제·변경 재확인)
 
-Noleggiare Roma Termini에서 08:00 수령하고 같은 날 20:00 반납하는 예약을 완료했습니다. 수령 사무실은 Via Giovanni Giolitti 34, 차량 인수는 Via Giovanni Giolitti 48의 1층, 반납은 Via Marsala 53의 Park in Station 1층입니다. 예약번호·가격·결제정보는 공개 문서에 기록하지 않습니다.
+### 렌터카 수령·반납 안내
+
+- 예약: Noleggiare Roma Termini 08:00 수령·20:00 반납. 수령 사무실은 Via Giovanni Giolitti 34, 차량 인수는 Via Giovanni Giolitti 48의 1° Piano(한국식 2층).
+- **반납 차량 진입로:** [Via Marsala 51, Park in Station](https://www.google.com/maps/search/?api=1&query=Via+Marsala+51+Roma){ target="_blank" rel="noopener" }. 기존 공식 웹 안내의 53번지와 달리 현장에서 받은 안내문에 표시된 51번지를 차량 진입 목적지로 사용합니다.
+- 첫 차단기가 자동으로 열리지 않으면 인터폰으로 Noleggiare 차량 반납임을 알립니다.
+- 1° Piano(한국식 2층)로 올라가 우회전 → 두 번째 차단기 통과 → 바닥의 출구 표시를 따라 건물 반대편 **341~364번** 전용 구역에 주차 → 직원이 차량 상태를 확인하고 열쇠를 가져갈 때까지 기다립니다.
+- 오늘은 평일이므로 직원 근무 08:00~20:00, Keybox 이용 가능 05:00~07:00 및 20:00~다음 날 01:00. Keybox 이용 가능 시간은 예약 반납 기한을 연장하지 않습니다. 19:30 전후 도착 권장.
+- 반납 전에 계약 조건에 맞게 주유하고 연료계·주행거리·외관/실내 사진을 촬영합니다. 여권, 국제/국내 운전면허증, 지갑, 휴대폰 등 개인 소지품을 모두 회수합니다.
+
+근거: 2026-12-30 수령 시 제공된 Noleggiare 현장 반납 안내문. 이후 방문 시 업체 안내 재확인. 예약번호·가격·결제정보는 공개 문서에 기록하지 않습니다.
 
 12월 26일 공휴일에서 30일 평일로 이동했으므로 렌터카와 식당 영업은 더 단순해졌습니다. 오르비에토 두오모의 현재 11~12월 평일 운영은 09:30~17:00입니다. 기존에 검증한 26일 성탄 특별행사 근거는 30일 운영을 직접 증명하지 않으므로, 두오모 전례와 특별시간을 다시 확인합니다. 2026-12-14에 성 패트릭 우물을 빼고 그 시간을 치비타에 더 쓰기로 했습니다. 치비타 입장권은 1인 €5(6세 미만 무료)이며 공식 사이트나 앱에서 미리 살 수 있습니다.
 

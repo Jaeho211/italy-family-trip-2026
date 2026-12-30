@@ -194,7 +194,9 @@
     <li data-place-ids="70">10:15~12:15 치비타 · 보행자 다리를 건너 Porta Santa Maria로 입장, 광장·골목 산책 및 전망대 사진 · 다리 앞 ZTL은 차량 진입 금지</li>
     <li data-meal-id="1230-lunch" data-place-ids="80">12:15 치비타 출발 → 13:00 전후 오르비에토 도착 · 13:15 점심 · 후보 2곳(예약 없음)은 식당 찾기 지도의 오르비에토에서 확인</li>
     <li data-place-ids="80">14:30 전후 두오모 관람 · 겨울 평일 17:00 폐관</li>
-    <li>16:30 로마로 출발 → 연료 보충 후 20:00까지 Roma Termini 반납</li>
+    <li>16:30 로마로 출발 → 계약 조건에 맞게 주유 후 <strong>19:30 도착 권장 · 20:00까지 반납. 차량 진입로는 Via Marsala 51 (Park in Station)</strong> <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Marsala+51+Roma" target="_blank" rel="noopener">렌터카 반납 진입로</a></li>
+    <li>반납 주차장: 첫 차단기(안 열리면 인터폰으로 Noleggiare 반납 안내) → 1° Piano(한국식 2층) → 우회전·두 번째 차단기 → 바닥 출구 방향 → <strong>341~364번 전용 주차구역</strong> → 직원에게 차량 확인 및 열쇠 반납</li>
+    <li>반납 전 · 연료계·주행거리와 차량 외관/실내 사진 촬영, 여권·국제/국내 운전면허증 등 개인 소지품 모두 회수. 평일 20:00~다음 날 01:00에는 현장 Keybox 이용 가능(예약 반납 기한 20:00은 그대로).</li>
   </ul>
   <p><strong>치비타 현장 안내:</strong> 평일에도 연말 혼잡 시 구시가지 진입이 통제될 수 있어요. 주차 요금·빈자리·셔틀 운행은 현장 확인. 매표소 시간 및 입장료는 2026-12-30 공식 안내 확인 · <a href="https://www.casacivitabagnoregio.it/biglietteria/" target="_blank" rel="noopener">매표소 공식 안내</a> · <a href="https://www.casacivitabagnoregio.it/ticket-dingresso/" target="_blank" rel="noopener">공식 입장권 안내</a></p>
   <p><strong>재확인:</strong> 오르비에토 두오모 전례·특별시간, 차량 등급·보장·보증금과 점심 식당 영업을 출발 전에 확인합니다. 성 패트릭 우물은 2026-12-14에 일정에서 뺐습니다.</p>
