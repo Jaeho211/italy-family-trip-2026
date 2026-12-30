@@ -192,13 +192,16 @@
     <li data-place-ids="68" data-priority="optional">만차 또는 구시가지 진입 통제 시 <strong>피아짤레 바탈리니(Piazzale Battaglini)</strong> 주차장으로 이동 · 다리 입구까지 도보 약 15분 또는 운행 시 Belvedere 셔틀 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio+Battaglini+Bagnoregio" target="_blank" rel="noopener">대체 주차장</a></li>
     <li data-place-ids="69">주차 후 Belvedere 전망대에서 다리 방향으로 내려가 <strong>Mercatello 매표소</strong>에서 입장권 구매(1인 €5, 가족 4인 €20) · 겨울 08:00~19:00 · 온라인 구매 시 다리 입구에서 QR/티켓 제시 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Biglietteria+Mercatello+Civita+di+Bagnoregio" target="_blank" rel="noopener">다리 근처 매표소</a></li>
     <li data-place-ids="70">10:15~12:15 치비타 · 보행자 다리를 건너 Porta Santa Maria로 입장, 광장·골목 산책 및 전망대 사진 · 다리 앞 ZTL은 차량 진입 금지</li>
-    <li data-meal-id="1230-lunch" data-place-ids="80">12:15 치비타 출발 → 13:00 전후 오르비에토 도착 · 13:15 점심 · 후보 2곳(예약 없음)은 식당 찾기 지도의 오르비에토에서 확인</li>
+    <li data-place-ids="79">12:15 치비타 출발 → 13:00 전후 오르비에토 도착 · <strong>Parcheggio Campo della Fiera (Foro Boario)</strong> 주차 · 구시가지 ZTL 진입 금지 <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio+Campo+della+Fiera+Orvieto" target="_blank" rel="noopener">오르비에토 주차장</a></li>
+    <li>주차 후 Scale Mobili(에스컬레이터)로 Piazza Ranieri까지 올라가기 · 오늘 엘리베이터는 교체 공사로 중단 · 대안: 주차장 출구 Via della Segheria 교차로에서 무료 셔틀(20분 간격, 새벽 02:00까지 연장) · 두오모까지 약 800m 도보</li>
+    <li data-meal-id="1230-lunch" data-place-ids="80">13:15 점심 · 후보 2곳(예약 없음)은 식당 찾기 지도의 오르비에토에서 확인</li>
     <li data-place-ids="80">14:30 전후 두오모 관람 · 겨울 평일 17:00 폐관</li>
     <li>16:30 로마로 출발 → 계약 조건에 맞게 주유 후 <strong>19:30 도착 권장 · 20:00까지 반납. 차량 진입로는 Via Marsala 51 (Park in Station)</strong> <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Marsala+51+Roma" target="_blank" rel="noopener">렌터카 반납 진입로</a></li>
     <li>반납 주차장: 첫 차단기(안 열리면 인터폰으로 Noleggiare 반납 안내) → 1° Piano(한국식 2층) → 우회전·두 번째 차단기 → 바닥 출구 방향 → <strong>341~364번 전용 주차구역</strong> → 직원에게 차량 확인 및 열쇠 반납</li>
     <li>반납 전 · 연료계·주행거리와 차량 외관/실내 사진 촬영, 여권·국제/국내 운전면허증 등 개인 소지품 모두 회수. 평일 20:00~다음 날 01:00에는 현장 Keybox 이용 가능(예약 반납 기한 20:00은 그대로).</li>
   </ul>
   <p><strong>치비타 현장 안내:</strong> 평일에도 연말 혼잡 시 구시가지 진입이 통제될 수 있어요. 주차 요금·빈자리·셔틀 운행은 현장 확인. 매표소 시간 및 입장료는 2026-12-30 공식 안내 확인 · <a href="https://www.casacivitabagnoregio.it/biglietteria/" target="_blank" rel="noopener">매표소 공식 안내</a> · <a href="https://www.casacivitabagnoregio.it/ticket-dingresso/" target="_blank" rel="noopener">공식 입장권 안내</a></p>
+  <p><strong>오르비에토 주차 안내:</strong> 주차 요금·빈자리·셔틀 승차 위치는 도착 시 확인. 에스컬레이터·무료 셔틀은 12/28~1/10 새벽 02:00까지 연장 운영(2026-12-30 확인) · <a href="https://www.comune.orvieto.tr.it/it/news/da-venerdi-11-dicembre-attivo-il-servizio-di-bus-navetta-gratuito-dal-parcheggio-di-foro-boario-al-centro-storico" target="_blank" rel="noopener">오르비에토 시청 공지</a> · <a href="https://www.duomodiorvieto.eu/en/visit/how-to-get-there" target="_blank" rel="noopener">두오모 공식 주차 안내</a></p>
   <p><strong>재확인:</strong> 오르비에토 두오모 전례·특별시간, 차량 등급·보장·보증금과 점심 식당 영업을 출발 전에 확인합니다. 성 패트릭 우물은 2026-12-14에 일정에서 뺐습니다.</p>
   <p><a href="https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/civita-orvieto-2026-12-30.md" target="_blank" rel="noopener">상세 조사 보기</a></p>
 </div>

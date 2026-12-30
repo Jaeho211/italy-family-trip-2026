@@ -91,3 +91,12 @@
 - 첫 차단기가 자동으로 열리지 않으면 인터폰으로 Noleggiare 반납임을 알린다. 1° Piano(한국식 2층)에서 우회전해 두 번째 차단기를 지나 바닥 출구 표시를 따라 건물 반대편 341~364번 전용 구역으로 이동하고 직원에게 차량 확인 및 열쇠 인계를 한다.
 - 현장 안내문 근무시간: 월~금 08:00~20:00, 토~일 08:00~16:00. Keybox 이용시간은 월~금 05:00~07:00 및 20:00~01:00, 토~일 05:00~07:00 및 16:00~01:00. 오늘(수요일) 예약 반납 기한은 20:00이며, Keybox 시간은 기한 연장이 아니다. 이후 사용 시 영업 및 Keybox 운영시간 재확인.
 - 실행 권장: 19:30 도착 목표, 계약에 맞게 주유하고 차량 사진과 주행거리·연료계를 기록하며 여권·운전면허증 등 소지품을 모두 회수한다. 실제 반납 완료 여부는 아직 확인되지 않았다.
+
+## 2026-12-30 · 오르비에토 주차 및 구시가지 이동 당일 확인
+
+- [오르비에토 두오모 공식 접근 안내](https://www.duomodiorvieto.eu/en/visit/how-to-get-there): Campo della Fiera 실내 주차장을 추천한다. 남서쪽 Porta Romana/Via Garibaldi 방향 접근, 주차 후 에스컬레이터 또는 엘리베이터로 구시가지에 올라가며, 상부 출구에서 Via Garibaldi → Corso Cavour → Via del Duomo로 약 800m 걸으면 두오모 광장이다.
+- [오르비에토 시청 2026-12-10 공지](https://www.comune.orvieto.tr.it/it/news/da-venerdi-11-dicembre-attivo-il-servizio-di-bus-navetta-gratuito-dal-parcheggio-di-foro-boario-al-centro-storico): 12/11부터 Foro Boario–Campo della Fiera 엘리베이터 교체로 운행 중단, 무료 셔틀 대체(07:00~21:00, 20분 간격; 12/28~1/10 새벽 02:00까지 연장). 주차장 출구 Via della Segheria 교차로 ↔ Piazza Ranieri 에스컬레이터 출구. 공사 기간 에스컬레이터 역시 새벽 02:00까지 연장 운영.
+- 지도 표시용 좌표(경도, 위도): 12.1051, 42.71676 ([OpenStreetMap 기반 Mapcarta](https://mapcarta.com/W30627124)). 차량 진입로는 Google Maps와 현장 교통 표지로 재확인.
+- 판단: 치비타 이후 Campo della Fiera에 주차하고 ZTL 진입은 피하며, 에스컬레이터 또는 무료 셔틀로 구시가지에 올라간다. 주차 요금과 빈자리, 실제 이용 여부는 미확인. 기존 점심·두오모·렌터카 반납 계획은 유지.
+
+확인일: 2026-12-30 · 운영·요금·현장 통제 재확인: 도착 시.

@@ -40,6 +40,15 @@
 
 [주차 공식 안내](https://www.casacivitabagnoregio.it/dove-parcheggiare-per-visitare-civita-di-bagnoregio/?lang=en){ target="_blank" rel="noopener" } · [매표소 공식 안내](https://www.casacivitabagnoregio.it/biglietteria/){ target="_blank" rel="noopener" } · [공식 입장권 안내](https://www.casacivitabagnoregio.it/ticket-dingresso/){ target="_blank" rel="noopener" } (2026-12-30 확인, 현장 통제·변경 재확인)
 
+### 오르비에토 주차·구시가지 이동
+
+1. **추천 주차장:** [Parcheggio Campo della Fiera (Foro Boario)](https://www.google.com/maps/search/?api=1&query=Parcheggio+Campo+della+Fiera+Orvieto){ target="_blank" rel="noopener" }. 구시가지 서쪽 외곽 실내 주차장으로, Porta Romana 방향에서 접근하고 ZTL 진입은 피합니다.
+2. **오늘 엘리베이터는 교체 공사로 중단:** Scale Mobili(에스컬레이터) 표지판을 따라 Piazza Ranieri까지 올라갑니다.
+3. **무료 셔틀 대안:** 주차장 출구 Via della Segheria 교차로에서 탑승 → Piazza Ranieri 하차. 약 20분 간격이며 12/28~1/10에는 셔틀과 에스컬레이터를 새벽 02:00까지 연장 운영합니다.
+4. Via Garibaldi → Corso Cavour → Via del Duomo를 따라 두오모 광장까지 약 800m 도보. 빈자리·주차 요금 및 진입로는 현장 확인합니다.
+
+[두오모 공식 주차 안내](https://www.duomodiorvieto.eu/en/visit/how-to-get-there){ target="_blank" rel="noopener" } · [시청 공사·셔틀 공지](https://www.comune.orvieto.tr.it/it/news/da-venerdi-11-dicembre-attivo-il-servizio-di-bus-navetta-gratuito-dal-parcheggio-di-foro-boario-al-centro-storico){ target="_blank" rel="noopener" } (2026-12-30 확인, 도착 시 재확인)
+
 ### 렌터카 수령·반납 안내
 
 - 예약: Noleggiare Roma Termini 08:00 수령·20:00 반납. 수령 사무실은 Via Giovanni Giolitti 34, 차량 인수는 Via Giovanni Giolitti 48의 1° Piano(한국식 2층).
