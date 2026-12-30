@@ -535,20 +535,6 @@
       ]
     },
     {
-      "id": "1230-lunch",
-      "date": "2026-12-30",
-      "meal": "점심",
-      "area": "오르비에토 중심부",
-      "time": "13:45 전후",
-      "context": "15:00 전후 두오모 관람 · 기존 두 후보 유지 · 주방 마감 및 대기 현장 확인",
-      "city": "civita",
-      "anchor": 80,
-      "candidates": [
-        "etrusca",
-        "taverna"
-      ]
-    },
-    {
       "id": "1231-lunch",
       "date": "2026-12-31",
       "meal": "점심",

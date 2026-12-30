@@ -25,9 +25,9 @@
 1. 07:30 숙소에서 택시 출발 · 08:00 Noleggiare Roma Termini 차량 수령
 2. 차량 확인 후 08:30 로마 출발 · 교통에 따라 10:00~10:15 도착 목표
 3. 아래 주차·매표 동선에 따라 이동한 뒤 10:15~12:15 [치비타 디 바뇨레조](https://www.google.com/maps/search/?api=1&query=Civita+di+Bagnoregio){ target="_blank" rel="noopener" } · 다리 왕복 포함 약 2시간
-4. 12:15 치비타 출발 · 12:35 전후 볼세나 호수 주차, 호숫가 20~30분 산책 · 13:00 전후 출발
-5. 13:30 전후 오르비에토 주차 · 13:45 전후 점심 · 예약 없이 [식당 찾기](restaurants.md) 지도의 오르비에토 후보 2곳 중 현장 선택(주방 마감 확인)
-6. 15:00 전후 [오르비에토 두오모](https://www.google.com/maps/search/?api=1&query=Duomo+di+Orvieto){ target="_blank" rel="noopener" }
+4. 점심 식사 완료(사용자 확인, 식당명·시각 미확인) · 이제 볼세나 호수로 출발, 주차 후 호숫가 20~30분 산책
+5. 볼세나에서 약 26분 이동하여 오르비에토 주차
+6. 도착 후 바로 [오르비에토 두오모](https://www.google.com/maps/search/?api=1&query=Duomo+di+Orvieto){ target="_blank" rel="noopener" }
 7. 두오모 후 구시가지 산책 또는 휴식 · 차량까지 돌아오는 시간 확보
 8. 16:30 로마 복귀 시작 · 연료 보충 후 20:00까지 Roma Termini 반납
 

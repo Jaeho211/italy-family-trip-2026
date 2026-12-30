@@ -742,7 +742,7 @@
           "day-trip"
         ],
         "dates": [
-          "12/30 12:35–13:00 목표"
+          "12/30 점심 후 호숫가 산책"
         ],
         "note": "호숫가 산책 20~30분 · 실제 진입·요금·빈자리 현장 확인 · 지연 시 단축 또는 생략",
         "googleQuery": "Parcheggio Largo Fratelli Mariottini Bolsena",
@@ -767,7 +767,7 @@
           "day-trip"
         ],
         "dates": [
-          "12/30 13:30 전후 주차"
+          "12/30 볼세나 이후 주차"
         ],
         "note": "12/30 엘리베이터 교체 공사로 중단 · 에스컬레이터 또는 무료 셔틀 이용(02:00까지) · 빈자리·요금 및 진입로 현장 확인",
         "googleQuery": "Parcheggio Campo della Fiera Orvieto",
@@ -792,9 +792,9 @@
           "day-trip"
         ],
         "dates": [
-          "12/30 15:00 전후"
+          "12/30 오르비에토 도착 후"
         ],
-        "note": "오르비에토 점심 후 관람",
+        "note": "도착 후 바로 관람 · 16:30 차량 출발 우선",
         "googleQuery": "Duomo di Orvieto",
         "sort": 80
       },

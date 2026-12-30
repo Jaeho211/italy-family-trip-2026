@@ -42,14 +42,14 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         meals = {m['id']: m for m in data['meals']}
         refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
-        self.assertEqual(len(meals), 5)
+        self.assertEqual(len(meals), 4)
         self.assertEqual(len(refs), len(meals))
         self.assertEqual({mid for mid, _ in refs}, set(meals))
         for mid, date in refs:
             self.assertEqual(meals[mid]['date'], date)
             self.assertNotIn(date, {d['date'] for d in data['days'] if d['done']})
             self.assertTrue(2 <= len(meals[mid]['candidates']) <= 5)
-        self.assertEqual(len(meals['1230-lunch']['candidates']), 2)
+        self.assertNotIn('1230-lunch', meals)
         self.assertIn('예약 없음', meals['1231-dinner']['context'])
 
     def test_independent_restaurant_catalog(self):
@@ -171,6 +171,8 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Mercatello', steps[69]['text'])
         self.assertTrue(all(steps[pid].get('nav') for pid in (67, 68, 69)))
         self.assertEqual(steps[80]['places'], [80])
+        self.assertTrue(any('점심 식사 완료' in s['text'] for s in day['steps']))
+        self.assertFalse(any(s.get('mealId') == '1230-lunch' for s in day['steps']))
         self.assertIn('Largo Fratelli Mariottini', steps[75]['text'])
         self.assertIn('볼세나 호수', steps[75]['text'])
         self.assertIn('Parcheggio+Largo+Fratelli+Mariottini+Bolsena', steps[75]['nav'][0]['url'])
