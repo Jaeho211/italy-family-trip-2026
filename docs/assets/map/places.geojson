@@ -547,9 +547,9 @@
           "rome"
         ],
         "dates": [
-          "가족 방문 일정에서 제외 (2026-12-25)"
+          "12/31 14:45"
         ],
-        "note": "다음 날 이른 바티칸 투어를 고려해 12월 28일 저녁 산책 제외",
+        "note": "트라스테베레로 가는 길에 들르는 광장 · 아이들이 지치면 여기서 숙소로 복귀",
         "googleQuery": "Campo de' Fiori Roma",
         "sort": 42
       },
@@ -1803,7 +1803,7 @@
         "dates": [
           "1/1 오후"
         ],
-        "note": "포로 로마노와 통합 구역 1회 입장 · 신정 일부 특별 구역 휴관",
+        "note": "포로 로마노와 통합 구역 1회 입장 · 신정 일부 특별 구역 휴관 · 15:50까지 관람",
         "googleQuery": "Palatine Hill Rome",
         "sort": 230
       },
@@ -1812,6 +1812,106 @@
         "coordinates": [
           12.4875,
           41.88931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "트라스테베레",
+        "description": "테베레강 서쪽의 오래된 동네로, 좁은 골목과 작은 식당이 모여 있어요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/31 15:10~16:15"
+        ],
+        "note": "핀은 산타 마리아 인 트라스테베레 광장 표시용 · 골목 산책 중심",
+        "googleQuery": "Piazza di Santa Maria in Trastevere Roma",
+        "sort": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4697,
+          41.8895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "자니콜로 언덕·파올라 분수",
+        "description": "트라스테베레 위쪽 언덕의 큰 분수로, 앞 광장에서 로마 시내가 내려다보여요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/31 15:40 선택"
+        ],
+        "note": "체력에 따라 생략 가능 · 트라스테베레에서 오르막 약 15분(추정)",
+        "googleQuery": "Fontana dell'Acqua Paola Roma",
+        "sort": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4644,
+          41.88885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "캄피돌리오 언덕",
+        "description": "미켈란젤로가 설계한 광장이 있는 언덕으로, 뒤편에서 포로 로마노가 내려다보여요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 16:00~16:20"
+        ],
+        "note": "광장과 전망만 관람 · 박물관 입장 없음",
+        "googleQuery": "Piazza del Campidoglio Roma",
+        "sort": 240
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.482802,
+          41.893359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "비토리아노 전망대",
+        "description": "베네치아 광장의 흰 대리석 기념관으로, 옥상에서 콜로세움과 시내가 내려다보여요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 16:30~17:15"
+        ],
+        "note": "신정 특별 개장 09:30~17:30, 마지막 입장 16:45 · 요금은 현장 확인",
+        "googleQuery": "Terrazza Panoramica Vittoriano Roma",
+        "sort": 250
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4831,
+          41.8946
         ]
       }
     }

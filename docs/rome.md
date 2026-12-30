@@ -31,8 +31,9 @@
 <span class="status confirmed">23:40 나보나 광장 새해맞이</span><span class="status recheck">공식 카운트다운 미확인</span>
 
 - 10:30 출발 → 11:00 트레비 분수 → 11:40 스페인 계단·Trinità dei Monti → 12:30 점심.
-- We Run Rome 대회로 13:00부터 스페인 광장·코르소 거리 남쪽·트리토네 거리 등이 통제되므로 스페인 광장은 그 전에 마치고, 숙소까지는 콘도티 거리에서 서쪽으로 걸어서 돌아옴. [통제 안내](https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/) (12/30 확인).
-- 14:00 쇼핑 후 복귀, 14:30~17:30 숙소 휴식, 18:00 저녁(외식·포장·숙소 식사 중 선택), 19:30~23:40 휴식.
+- We Run Rome 대회로 13:00부터 스페인 광장·코르소 거리 남쪽·트리토네 거리 등이 통제되므로 스페인 광장은 그 전에 마치고, 이후에는 콘도티 거리에서 서쪽으로 걸어서 이동. [통제 안내](https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/) (12/30 확인).
+- 13:30 짧게 쇼핑, 14:15 도보 출발 → 14:45 캄포 데 피오리 → 15:10~16:15 트라스테베레. 여유가 있으면 15:40 자니콜로 언덕 파올라 분수 전망(선택).
+- 16:45~18:00 숙소 휴식, 18:00 저녁(외식·포장·숙소 식사 중 선택), 19:30~23:40 휴식.
 - **23:40 나보나 광장으로 도보 이동 → 00:00 가족과 새해맞이 → 00:15 숙소 복귀.** 공식 카운트다운 및 전광판 미확인으로 휴대폰 시계 사용. 혼잡·폭죽이 위험하면 숙소에서 새해맞이.
 - 나보나 마켓 12/5~1/6 운영. 시 공식 콘서트·카운트다운은 치르코 마시모이나 선택하지 않음. 폭죽 제한 조례(12/31~1/6)가 적용되나 현장 안전 확인 필수.
 - [나보나 축제](https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page) · [폭죽 조례](https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page) · [ATAC 연말 교통](https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico) (12/30 확인).
@@ -42,8 +43,8 @@
 <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span>
 
 - 11:00 출발, 11:30 핀초 전망대·포폴로 광장, 12:30 점심, 13:15~13:30 포로 로마노로 이동.
-- **14:15~16:10 포로 로마노·팔라티노**: 1/2 14:15 콜로세움 예약 전 24시간 이내 통합 구역 1회 입장 가능. 1/1 14:15 이후 입장해야 하며 마지막 입장 15:30, 폐장 16:30. 일부 특별 구역 휴관.
-- Rome Parade 15:30~18:30, 유적 관람 후 여유가 있으면 후반부 구경(교통 통제 고려). 18:00 전후 나보나 근처 저녁 후 숙소에서 짐 정리.
+- **14:15~15:50 팔라티노 → 포로 로마노**: 1/2 14:15 콜로세움 예약 전 24시간 이내 통합 구역 1회 입장 가능. 1/1 14:15 이후 입장해야 하며 마지막 입장 15:30, 폐장 16:30. 일부 특별 구역 휴관.
+- 16:00~16:20 캄피돌리오 언덕 → **16:30~17:15 [비토리아노 전망대](https://vive.cultura.gov.it/it/info-e-orari-3)**(신정 09:30~17:30, 마지막 입장 16:45, 12/31 확인). 퍼레이드는 관람하지 않고 교통통제만 고려. 18:00 전후 나보나 근처 저녁 후 숙소에서 짐 정리.
 - [통합권 규정](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/) · [특별 개장](https://colosseo.it/en/event/special-opening-on-january-1-2027/) · [퍼레이드 교통 안내](https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/) (12/30 확인).
 
 ## 1월 2일 · 콜로세움과 귀국
