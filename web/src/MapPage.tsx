@@ -58,7 +58,7 @@ const regions = [
   { id: 'naples', name: '나폴리' },
   { id: 'amalfi', name: '아말피' },
   { id: 'pompeii', name: '폼페이' },
-  { id: 'civita', name: '치비타·오르비에토' }
+  { id: 'civita', name: '치비타·볼세나·오르비에토' }
 ];
 
 const photoIndex = placePhotos as Record<string, {file: string; alt: string; heading?: string}>;

@@ -734,6 +734,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "볼세나 호수 · Largo Fratelli Mariottini 주차장",
+        "description": "볼세나 호숫가와 항구에 가까운 공개 주차장으로, 짧은 호숫가 산책과 사진 촬영에 편리해요.",
+        "group": "day-trip",
+        "region": "civita",
+        "groups": [
+          "day-trip"
+        ],
+        "dates": [
+          "12/30 12:35–13:00 목표"
+        ],
+        "note": "호숫가 산책 20~30분 · 실제 진입·요금·빈자리 현장 확인 · 지연 시 단축 또는 생략",
+        "googleQuery": "Parcheggio Largo Fratelli Mariottini Bolsena",
+        "sort": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.980764,
+          42.643175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "오르비에토 Campo della Fiera 주차장",
         "description": "구시가지 서쪽 외곽의 공용 실내 주차장이에요. 에스컬레이터로 Piazza Ranieri까지 올라갈 수 있어요.",
         "group": "day-trip",
@@ -742,7 +767,7 @@
           "day-trip"
         ],
         "dates": [
-          "12/30 오르비에토 주차"
+          "12/30 13:30 전후 주차"
         ],
         "note": "12/30 엘리베이터 교체 공사로 중단 · 에스컬레이터 또는 무료 셔틀 이용(02:00까지) · 빈자리·요금 및 진입로 현장 확인",
         "googleQuery": "Parcheggio Campo della Fiera Orvieto",
@@ -767,7 +792,7 @@
           "day-trip"
         ],
         "dates": [
-          "12/30 14:30 전후"
+          "12/30 15:00 전후"
         ],
         "note": "오르비에토 점심 후 관람",
         "googleQuery": "Duomo di Orvieto",

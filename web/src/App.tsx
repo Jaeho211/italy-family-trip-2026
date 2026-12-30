@@ -37,7 +37,7 @@ const weekdays = ['일', '월', '화', '수', '목', '금', '토'];
 const TRIP_START = '2026-12-23';
 
 const regionNames: Record<string, string> = {
-  rome: '로마', naples: '나폴리', amalfi: '아말피 해안', pompeii: '폼페이', civita: '치비타·오르비에토',
+  rome: '로마', naples: '나폴리', amalfi: '아말피 해안', pompeii: '폼페이', civita: '치비타·볼세나·오르비에토',
 };
 const statusIcons: Record<string, string> = {
   confirmed: 'check', verified: 'check', recheck: 'recheck', weather: 'weather',

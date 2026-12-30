@@ -7,7 +7,7 @@
 지도 오른쪽 위 위치 버튼을 누르면 브라우저 권한 확인 후 **현재 위치를 한 번** 표시합니다. 사이트에 위치 좌표를 저장하지 않으며 이동 중 자동으로 따라가지 않습니다.
 
 <nav class="region-jump" aria-label="권역별 지도 열기">
-  <a href="../assets/map/map.html?region=naples">나폴리</a><a href="../assets/map/map.html?region=pompeii">폼페이</a><a href="../assets/map/map.html?region=amalfi">아말피</a><a href="../assets/map/map.html?region=rome">로마</a><a href="../assets/map/map.html?region=civita">치비타·오르비에토</a>
+  <a href="../assets/map/map.html?region=naples">나폴리</a><a href="../assets/map/map.html?region=pompeii">폼페이</a><a href="../assets/map/map.html?region=amalfi">아말피</a><a href="../assets/map/map.html?region=rome">로마</a><a href="../assets/map/map.html?region=civita">치비타·볼세나·오르비에토</a>
 </nav>
 
 ## 나폴리 {#naples}
@@ -30,10 +30,10 @@
 <iframe class="trip-map-frame" src="../assets/map/map.html?region=rome" title="로마 여행 장소 지도" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="geolocation" allowfullscreen></iframe>
 [로마 지도 크게 보기](assets/map/map.html?region=rome){ .md-button }
 
-## 치비타·오르비에토 {#civita}
+## 치비타·볼세나·오르비에토 {#civita}
 
-<iframe class="trip-map-frame" src="../assets/map/map.html?region=civita" title="치비타와 오르비에토 관광지 지도" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="geolocation" allowfullscreen></iframe>
-[치비타·오르비에토 지도 크게 보기](assets/map/map.html?region=civita){ .md-button }
+<iframe class="trip-map-frame" src="../assets/map/map.html?region=civita" title="치비타·볼세나·오르비에토 관광지 지도" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="geolocation" allowfullscreen></iframe>
+[치비타·볼세나·오르비에토 지도 크게 보기](assets/map/map.html?region=civita){ .md-button }
 
 !!! info "지도 관리 원칙"
     관광지와 확정 숙소는 일정 문서와 같은 저장소의 GeoJSON 데이터로 관리합니다. 현재 위치는 사용자가 버튼을 누를 때 해당 화면에만 표시합니다. 예약 식당, 가족 개인정보, 객실·출입정보는 기록하지 않습니다. 지도 로딩이 실패해도 각 지도 안의 장소 목록에서 Google Maps 링크를 이용할 수 있습니다.

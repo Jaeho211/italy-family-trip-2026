@@ -163,7 +163,7 @@ class BuildDataTest(unittest.TestCase):
     def test_civita_parking_and_entry(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-30')
         self.assertFalse(day['done'])
-        self.assertEqual(set(day['places']), {67, 68, 69, 70, 79, 80})
+        self.assertEqual(set(day['places']), {67, 68, 69, 70, 75, 79, 80})
         steps = {pid: step for step in day['steps'] for pid in step['places']}
         self.assertIn('Alberto Ricci', steps[67]['text'])
         self.assertIn('Battaglini', steps[68]['text'])
@@ -171,10 +171,14 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Mercatello', steps[69]['text'])
         self.assertTrue(all(steps[pid].get('nav') for pid in (67, 68, 69)))
         self.assertEqual(steps[80]['places'], [80])
+        self.assertIn('Largo Fratelli Mariottini', steps[75]['text'])
+        self.assertIn('볼세나 호수', steps[75]['text'])
+        self.assertIn('Parcheggio+Largo+Fratelli+Mariottini+Bolsena', steps[75]['nav'][0]['url'])
+        self.assertLess(day['steps'].index(steps[75]), day['steps'].index(steps[79]))
         self.assertIn('Campo della Fiera', steps[79]['text'])
         self.assertIn('Parcheggio+Campo+della+Fiera+Orvieto', steps[79]['nav'][0]['url'])
         text = ' '.join(s['text'] for s in day['steps'])
-        for phrase in ('엘리베이터는 교체 공사로 중단', 'Piazza Ranieri', 'Via della Segheria', '02:00'):
+        for phrase in ('엘리베이터는 교체 공사로 중단', 'Piazza Ranieri', 'Via della Segheria', '02:00', '19:00 폐관', '16:30 로마로 출발'):
             self.assertIn(phrase, text)
 
     def test_pompeii_visited_day(self):
