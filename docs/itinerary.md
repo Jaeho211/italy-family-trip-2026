@@ -181,7 +181,7 @@
   <h3>12월 30일 수요일 · 치비타·볼세나 호수·오르비에토</h3>
   <p class="day-card__meta">8일차 · 로마 3/5박</p>
   <span class="status done">다녀왔어요</span>
-  <p class="route">숙소 → Roma Termini 렌터카 → 치비타 디 바뇨레조·Il Pozzo dei Desideri → 볼세나 호수 → 오르비에토 두오모·성 패트릭 우물 → 로마 → 기인 → 나보나 광장·숙소</p>
+  <p class="route">숙소 → Roma Termini 렌터카 → 치비타 디 바뇨레조·Il Pozzo dei Desideri → 볼세나 호수 → 오르비에토 두오모·성 패트릭 우물 → 로마 → 가인 → 폼피 젤라또·나보나 광장·숙소</p>
   <ul>
     <li data-place-ids="7,4">07:50~08:50 숙소를 나서 로마 테르미니역으로 이동했어요</li>
     <li data-place-ids="4">08:50~09:20 Noleggiare Roma Termini에서 렌터카를 수령했어요</li>
@@ -195,8 +195,8 @@
     <li>18:50~19:00 주유했어요</li>
     <li data-place-ids="4">19:00~19:10 테르미니역으로 이동해 렌터카를 정상 반납했어요</li>
     <li data-place-ids="33">19:10~19:40 걸어서 저녁 식당으로 이동했어요</li>
-    <li data-place-ids="33">19:40~20:30 한식당 Gainn(기인)에서 저녁을 먹었어요</li>
-    <li data-place-ids="40,7">20:30 이후 버스와 도보로 이동해 21:30쯤 숙소에 도착했어요. 저녁에 나보나 광장도 다녀왔어요(광장 방문 시각은 미확인)</li>
+    <li data-place-ids="33">19:40~20:30 한식당 가인(Gainn)에서 저녁을 먹었어요</li>
+    <li data-place-ids="40,7">20:30 이후 버스와 도보로 숙소 방향으로 이동했어요. 숙소에 들어가기 직전 폼피(Pompi)에서 젤라또를 먹고 21:30쯤 숙소에 도착했어요. 저녁에 나보나 광장도 다녀왔어요(광장·젤라또의 개별 시각은 미확인)</li>
   </ul>
   <details class="day-details">
     <summary>계획과 달라진 점</summary>

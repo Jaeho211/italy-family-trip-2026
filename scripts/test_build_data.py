@@ -168,7 +168,7 @@ class BuildDataTest(unittest.TestCase):
         text = ' '.join(s['text'] for s in day['steps'])
         for phrase in ('07:50~08:50', '09:20~11:00', '알베르토 리치', 'Il Pozzo dei Desideri',
                        '볼세나 호수', 'Campo della Fiera', '오르비에토 두오모', '성 패트릭 우물',
-                       'A번 시내버스', '렌터카를 정상 반납', '19:40~20:30 한식당 Gainn', '나보나 광장', '21:30쯤 숙소'):
+                       'A번 시내버스', '렌터카를 정상 반납', '19:40~20:30 한식당 가인(Gainn)', '나보나 광장', '폼피(Pompi)에서 젤라또', '21:30쯤 숙소'):
             self.assertIn(phrase, text)
         self.assertFalse(any(s.get('nav') or s.get('mealId') for s in day['steps']))
         steps = {pid: step for step in day['steps'] for pid in step['places']}
