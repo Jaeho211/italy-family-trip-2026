@@ -664,6 +664,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "트리니타 데이 몬티 성당",
+        "description": "스페인 계단 꼭대기에 있는 두 종탑의 성당으로, 다니엘레 다 볼테라의 십자가에서 내려지는 그리스도 그림이 유명해요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/31 내부 관람 완료"
+        ],
+        "note": "스페인 계단에 이어 내부 관람 · 정확한 시각 미확인",
+        "googleQuery": "Chiesa della Santissima Trinità dei Monti Roma",
+        "sort": 61
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.482852,
+          41.907063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "알베르토 리치 주차장",
         "description": "치비타 전망대에 가까운 공개 유료 주차장이에요.",
         "group": "day-trip",

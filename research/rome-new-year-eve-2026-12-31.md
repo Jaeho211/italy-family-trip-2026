@@ -66,3 +66,9 @@
 - **사용자 확인:** 트레비 분수와 함께 산티 빈첸초 에 아나스타시오 성당 내부를 방문했다. 제공한 사진의 중앙 제단·금빛 장식·천장 돔을 공개 내부 사진과 대조해 식별했다. 개별 시각은 미확인이며 원본 사진은 공개 저장소에 넣지 않는다.
 - **공식 자료:** [Turismo Roma · Chiesa dei Santi Vincenzo e Anastasio a Fontana di Trevi](https://www.turismoroma.it/it/luoghi/chiesa-dei-santi-vincenzo-e-anastasio-fontana-di-trevi): 트레비 광장 소재, 17세기 중반 재건, 공식 안내 좌표 41.9007617, 12.4833133.
 - **확인일:** 2026-12-31.
+
+## 2026-12-31 · 스페인 계단 위 성당 추가 방문 확인
+
+- **사용자 확인 및 당일 대화:** 트리니타 데이 몬티 성당의 사진 설명 및 왜상화 위치 문의, 성당 내부에서의 대화를 확인했다. 사용자가 방문 기록 추가를 요청했다. 수도원 왜상화의 실제 관람 여부와 개별 방문 시각은 미확인이다.
+- **공식 자료:** [Turismo Roma · The Church of the Santissima Trinità dei Monti](https://turismoroma.it/en/node/778): 공식 안내 좌표 41.907063, 12.482852. [Piazza della Trinità dei Monti](https://www.turismoroma.it/it/luoghi/piazza-della-trinit%C3%A0-dei-monti): 스페인 계단과 연결된 광장, 성당 및 수도원 예술작품과 왜상화 소개.
+- **확인일:** 2026-12-31.

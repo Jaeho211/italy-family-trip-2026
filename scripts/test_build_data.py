@@ -27,11 +27,15 @@ class BuildDataTest(unittest.TestCase):
         self.assertTrue({42, 44, 46, 220, 230, 240, 250} <= set(newyear['places']))
         self.assertFalse({42, 44, 46, 62, 64} & set(eve['places']))
         self.assertFalse({60, 62, 64} & set(newyear['places']))
-        self.assertTrue({50, 51, 65} <= set(eve['places']))
+        self.assertTrue({50, 51, 60, 61, 65} <= set(eve['places']))
         trevi = next(i for i, step in enumerate(eve['steps']) if 50 in step['places'])
         church = next(i for i, step in enumerate(eve['steps']) if 51 in step['places'])
         self.assertEqual(church, trevi + 1)
         self.assertIn('내부를 관람', eve['steps'][church]['text'])
+        spanish_steps = next(i for i, step in enumerate(eve['steps']) if 60 in step['places'])
+        monti = next(i for i, step in enumerate(eve['steps']) if 61 in step['places'])
+        self.assertEqual(monti, spanish_steps + 1)
+        self.assertIn('내부를 관람', eve['steps'][monti]['text'])
         self.assertFalse(eve['done'])  # Countdown is still planned.
         for phrase in ("Molly's Garden", 'Legami', '보르게세 공원', '자전거 반납', 'Trentaquattro Roma', '예정'):
             self.assertIn(phrase, ' '.join(eve['items']))

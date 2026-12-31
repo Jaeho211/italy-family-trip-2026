@@ -213,7 +213,7 @@
   <h3>12월 31일 목요일 · 트레비·보르게세 공원과 나보나 새해맞이</h3>
   <p class="day-card__meta">9일차 · 로마 4/5박</p>
   <span class="status done">낮 일정·저녁 식사 기록 완료</span><span class="status confirmed">23:40 나보나 광장 새해맞이 예정</span>
-  <p class="route">Molly's Garden → Trevi Fountain → Santi Vincenzo e Anastasio → Spanish Steps → Legami → Villa Borghese → Trentaquattro Roma · Navona → Piazza Navona(예정)</p>
+  <p class="route">Molly's Garden → Trevi Fountain → Santi Vincenzo e Anastasio → Spanish Steps → Trinità dei Monti → Legami → Villa Borghese → Trentaquattro Roma · Navona → Piazza Navona(예정)</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>밤 외출 전 · 휴대폰 충전과 따뜻한 옷 준비, 광장 인파·폭죽 확인.</li>
   </ul>
@@ -222,6 +222,7 @@
     <li data-place-ids="50">오전 트레비 분수를 둘러봤어요.</li>
     <li data-place-ids="51">오전 산티 빈첸초 에 아나스타시오 성당(Santi Vincenzo e Anastasio a Trevi) 내부를 관람했어요.</li>
     <li data-place-ids="60">오전 스페인 광장과 계단을 둘러봤어요.</li>
+    <li data-place-ids="61">스페인 계단 꼭대기의 트리니타 데이 몬티 성당(Trinità dei Monti) 내부를 관람했어요.</li>
     <li>정오 무렵 Legami 매장에서 쇼핑했어요. 리나센테 백화점에는 가지 않았고 점심은 먹지 않았어요.</li>
     <li data-place-ids="65">오후 보르게세 공원에서 자전거를 탔어요. We Run Rome 마라톤 도로 통제로 자전거 반납이 늦어졌어요.</li>
     <li>저녁 Trentaquattro Roma · Navona(Via della Pace 26)에서 식사했어요. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Trentaquattro+Roma+Navona+Via+della+Pace+26" target="_blank" rel="noopener">저녁 식당</a></li>
