@@ -246,14 +246,15 @@
   <h3>1월 1일 금요일 · 핀초·포폴로 광장과 고대 로마</h3>
   <p class="day-card__meta">10일차 · 로마 5/5박</p>
   <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span><span class="status recheck">날씨·교통통제 확인</span>
-  <p class="route">숙소 → Pincio → Piazza del Popolo → 점심 → Palatine Hill → Roman Forum → Piazza del Campidoglio → Vittoriano → 나보나 저녁 → 숙소</p>
+  <p class="route">숙소 → Pincio → Piazza del Popolo → Piazza di Spagna → 점심 → Palatine Hill → Roman Forum → Piazza del Campidoglio → Vittoriano → 나보나 저녁 → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · 통합권과 전원 여권 지참, 1/2 비 예보와 이동시간 재확인. 저녁에 귀국 짐 정리.</li>
   </ul>
   <ul>
     <li>10:00 숙소 출발</li>
     <li data-place-ids="62">10:30 핀초 전망대 · 정원 산책과 가족사진</li>
-    <li data-place-ids="64">11:20 포폴로 광장</li>
+    <li data-place-ids="64">11:20 포폴로 광장 → 11:40 바부이노 거리로 스페인 광장까지 도보 이동</li>
+    <li data-place-ids="60"><strong>12:00~12:30 스페인 광장 신년 음악회</strong> · 로마시 경찰 악대 약 80명의 무료 연주. 비가 오면 갈레리아 알베르토 소르디에서 진행</li>
     <li>12:30 점심</li>
     <li>13:15 포로 로마노로 이동</li>
     <li data-place-ids="230,220"><strong>14:15~15:50 팔라티노 언덕 → 포로 로마노</strong> · 다음 날 14:15 콜로세움 예약의 24h 통합권 사용. 14:15 전에 입장하지 않으며, 신정 16:30 폐장(마지막 입장 15:30)</li>
@@ -267,9 +268,10 @@
       <li>24h 기본 통합권은 예약된 콜로세움 입장 전후 24시간 이내 포로 로마노·팔라티노 통합 구역 1회 입장이 가능합니다. 1/1 14:15부터 이용할 수 있어요.</li>
       <li>1/1 특별 개장 08:30~16:30(마지막 입장 15:30). 일부 특별 관람 구역은 휴관합니다.</li>
       <li>Rome Parade는 15:30~18:30 포폴로·스페인 광장·코르소 거리 등을 지나며, 도로 통제로 이동이 어려울 수 있어요. 퍼레이드 구경은 일정에서 제외합니다.</li>
+      <li>스페인 광장 음악회는 12:00 시작하며 끝나는 시각은 안내에 없어요. 12:30까지 보고 점심으로 이동해요(12/31 확인, 프로그램 변경 가능).</li>
       <li>비토리아노와 베네치아 궁전은 1/1 09:30~17:30 특별 개장, 마지막 입장 16:45(12/31 확인). 전망대는 유료이며 요금과 당일 운영은 현장에서 확인해요.</li>
     </ul>
-    <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a> · <a href="https://vive.cultura.gov.it/it/info-e-orari-3" target="_blank" rel="noopener">비토리아노 신정 개장</a></p>
+    <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a> · <a href="https://vive.cultura.gov.it/it/info-e-orari-3" target="_blank" rel="noopener">비토리아노 신정 개장</a> · <a href="https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/" target="_blank" rel="noopener">스페인 광장 음악회(Roma Capodarte)</a></p>
   </details>
 </div>
 

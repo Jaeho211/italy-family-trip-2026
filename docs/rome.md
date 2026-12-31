@@ -42,7 +42,7 @@
 
 <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span>
 
-- 11:00 출발, 11:30 핀초 전망대·포폴로 광장, 12:30 점심, 13:15~13:30 포로 로마노로 이동.
+- 10:00 출발, 10:30 핀초 전망대, 11:20 포폴로 광장 → **12:00~12:30 [스페인 광장 신년 음악회](https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/)**(로마시 경찰 악대, 무료, 비가 오면 갈레리아 알베르토 소르디, 12/31 확인) → 12:30 점심, 13:15 포로 로마노로 이동.
 - **14:15~15:50 팔라티노 → 포로 로마노**: 1/2 14:15 콜로세움 예약 전 24시간 이내 통합 구역 1회 입장 가능. 1/1 14:15 이후 입장해야 하며 마지막 입장 15:30, 폐장 16:30. 일부 특별 구역 휴관.
 - 16:00~16:20 캄피돌리오 언덕 → **16:30~17:15 [비토리아노 전망대](https://vive.cultura.gov.it/it/info-e-orari-3)**(신정 09:30~17:30, 마지막 입장 16:45, 12/31 확인). 퍼레이드는 관람하지 않고 교통통제만 고려. 18:00 전후 나보나 근처 저녁 후 숙소에서 짐 정리.
 - [통합권 규정](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/) · [특별 개장](https://colosseo.it/en/event/special-opening-on-january-1-2027/) · [퍼레이드 교통 안내](https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/) (12/30 확인).
