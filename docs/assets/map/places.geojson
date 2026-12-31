@@ -614,6 +614,31 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "산티 빈첸초 에 아나스타시오 성당",
+        "description": "트레비 분수 맞은편의 17세기 바로크 성당으로, 코린트식 기둥과 화려한 중앙 제단이 돋보여요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/31 오전 내부 관람 완료"
+        ],
+        "note": "트레비 분수 방문 후 내부 관람 완료 · 정확한 시각 미확인",
+        "googleQuery": "Chiesa dei Santi Vincenzo e Anastasio a Trevi Roma",
+        "sort": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4833133,
+          41.9007617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "스페인 계단",
         "description": "스페인 광장에서 언덕 위 성당으로 이어지는 로마의 대표적인 계단이에요.",
         "group": "rome",

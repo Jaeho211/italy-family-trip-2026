@@ -60,3 +60,9 @@
 - **공식 자료:** [Turismo Roma 보르게세 공원](https://www.turismoroma.it/it/luoghi/villa-borghese)과 [공원 안 Viale Goethe 위치](https://www.turismoroma.it/it/accoglienza/trenino-di-villa-borghese)(41.911400, 12.487586). 지도 핀은 공원 내 표시용 위치로 사용자 실제 자전거 대여·반납 지점은 아니다.
 - **예정:** 23:40 나보나 광장 이동 → 00:00 새해맞이. 실제 완료 여부 미확인.
 - **확인일:** 2026-12-31.
+
+## 2026-12-31 · 트레비 분수 옆 성당 추가 방문 확인
+
+- **사용자 확인:** 트레비 분수와 함께 산티 빈첸초 에 아나스타시오 성당 내부를 방문했다. 제공한 사진의 중앙 제단·금빛 장식·천장 돔을 공개 내부 사진과 대조해 식별했다. 개별 시각은 미확인이며 원본 사진은 공개 저장소에 넣지 않는다.
+- **공식 자료:** [Turismo Roma · Chiesa dei Santi Vincenzo e Anastasio a Fontana di Trevi](https://www.turismoroma.it/it/luoghi/chiesa-dei-santi-vincenzo-e-anastasio-fontana-di-trevi): 트레비 광장 소재, 17세기 중반 재건, 공식 안내 좌표 41.9007617, 12.4833133.
+- **확인일:** 2026-12-31.
