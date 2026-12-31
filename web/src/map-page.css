@@ -33,6 +33,7 @@
 .travel-map-pin[data-group="rome"] { background: var(--rome); }
 .travel-map-pin[data-group="amalfi"] { background: var(--amalfi); }
 .travel-map-pin[data-group="day-trip"] { background: var(--civita); }
+.travel-map-pin.is-lodging-label { border-radius: 999px; padding: 2px 8px; }
 .travel-map-pin:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .travel-map-popup { font-family: inherit; color: #202522; padding: 4px 2px; }
 .travel-map-popup-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; margin-bottom: 9px; background: #e8e3d8; }
@@ -124,7 +125,14 @@
 }
 .track-name { flex: 1; min-width: 0; font-weight: 650; line-height: 1.4; }
 .track-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+/* The same route inside the day page */
+.day-track { margin-top: 20px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px 28px; }
+.day-track .travel-map-canvas-shell { border-radius: var(--radius-sm); overflow: hidden; }
+.day-track .travel-map-canvas { height: clamp(340px, 52vh, 480px); min-height: 0; }
+.day-track .track-legend { margin-top: 14px; }
+.day-track .track-note { margin-top: 8px; }
 @media (max-width: 720px) {
+  .day-track { padding: 20px 18px; }
   .track-panel { padding: 18px 16px; }
   .track-stops { columns: 1; }
 }

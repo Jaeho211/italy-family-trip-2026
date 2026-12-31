@@ -3,6 +3,7 @@ import placePhotos from './place-photos.json';
 import dayPhotos from './day-photos.json';
 import PwaControls from './PwaControls';
 import MapPage from './MapPage';
+import DayTrack from './DayTrack';
 import ReservationsPage from './ReservationsPage';
 import DocumentsPage from './DocumentsPage';
 import Icon from './Icon';
@@ -527,12 +528,13 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
           {route.map((stop, i) => <li key={i}>{stop}</li>)}
         </ol>}
         <nav className="summary-actions" aria-label="이날 바로가기">
-          <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />{day.track?.length ? '돌아다닌 경로' : '이날 지도'}</a>
+          {!day.track?.length && <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />이날 지도</a>}
           <a href="#steps" onClick={event => { event.preventDefault(); scrollToSection('steps'); }}><Icon name="down" size={18} />{day.done ? '한 일' : '이동 순서'}</a>
           {day.reminders.length > 0 && <a href="#checks" onClick={event => { event.preventDefault(); scrollToSection('checks'); }}><Icon name="check" size={18} />확인사항</a>}
         </nav>
       </section>
 
+      {!!day.track?.length && <DayTrack day={day} places={data.places} />}
       <Checks reminders={day.reminders} />
       <WalkCandidates day={day} data={data} />
       <Steps day={day} data={data} />

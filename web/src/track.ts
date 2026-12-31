@@ -3,6 +3,7 @@
 export type TrackStop = { place: number; move: string | null };
 type TrackDay = { track?: TrackStop[] };
 type Point = [number, number];
+export type TrackLeg = { kind: MoveKind; coordinates: Point[] };
 
 export const moveStyles = {
   walk: { label: '도보·근처 이동', color: '#b4532a' },
@@ -39,7 +40,7 @@ function arc(from: Point, to: Point): Point[] {
 }
 
 /** One line per move between two different stops of the given days. */
-export function trackLegs(days: TrackDay[], locate: (place: number) => Point | undefined) {
+export function trackLegs(days: TrackDay[], locate: (place: number) => Point | undefined): TrackLeg[] {
   return days.flatMap(day => (day.track ?? []).slice(1).flatMap((stop, i) => {
     const from = locate(day.track![i].place);
     const to = locate(stop.place);
