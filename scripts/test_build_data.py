@@ -37,6 +37,13 @@ class BuildDataTest(unittest.TestCase):
         forum = next(i for i, step in enumerate(newyear['steps']) if 220 in step['places'])
         self.assertLess(terrace, forum)
         self.assertTrue(any('10:45~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
+        lunch = next(step for step in newyear['steps'] if 'DONTS Trastevere' in step['text'])
+        self.assertIn('12:00', lunch['text'])
+        self.assertIn('13분', lunch['text'])
+        self.assertEqual(lunch['nav'][0]['label'], '전망대→식당')
+        transfer = next(step for step in newyear['steps'] if '12:35' in step['text'])
+        self.assertIn('22분', transfer['text'])
+        self.assertEqual(transfer['nav'][0]['label'], '식당→비토리아노')
         self.assertTrue(any('19:00' in step['text'] and 41 in step['places'] for step in newyear['steps']))
         self.assertFalse({220, 230} & set(departure['places']))
         self.assertIn(210, departure['places'])
@@ -96,6 +103,8 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(by_id['igio-trastevere']['checked'], '2026-12-28')
         self.assertIn('한식', by_id['igio-trastevere']['categories'])
         self.assertIn('햄버거', by_id['camillo-navona']['categories'])
+        self.assertIn('햄버거', by_id['donts-trastevere']['categories'])
+        self.assertEqual(by_id['donts-trastevere']['checked'], '2026-12-31')
         active_ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
         self.assertFalse(active_ids & set(source['additionalRestaurants']))
         self.assertIn('sorbillo', ids - active_ids)  # Completed-day candidates stay independently searchable.

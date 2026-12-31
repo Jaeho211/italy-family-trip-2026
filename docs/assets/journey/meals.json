@@ -566,6 +566,21 @@
     }
   ],
   "additionalRestaurants": {
+    "donts-trastevere": {
+      "name": "DONTS Trastevere",
+      "address": "Via di San Cosimato 4, Roma, Italy",
+      "city": "rome",
+      "area": "트라스테베레",
+      "categories": [
+        "햄버거",
+        "간편식"
+      ],
+      "menu": "스매시버거 · 감자튀김 · 치킨버거",
+      "reason": "신정 점심으로 선택했어요. 공식 안내상 연중무휴 12:00~02:00이며 방문 당일 영업·가격을 확인해요.",
+      "source": "https://dontsofficial.com/store",
+      "sourceType": "official",
+      "checked": "2026-12-31"
+    },
     "camillo-navona": {
       "name": "Camillo a Piazza Navona",
       "address": "Piazza Navona 79, Roma, Italy",

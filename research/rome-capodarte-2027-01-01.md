@@ -24,3 +24,10 @@
 
 - 사용자 결정: 정오 스페인 광장 음악회와 핀초·포폴로 방문은 생략하고 전날 미방문한 캄포 데 피오리·트라스테베레·자니콜로를 오전에 방문한다. 19:00 Teatro Valle 공연은 유지한다.
 - [로마시 문화국 공식 공연 안내](https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/): 1/1 19:00 무료 선착순 확인(12/31). 캄피돌리오에서 Teatro Valle까지 도보 경로 약 0.9km, 순수 이동 약 10분으로 산정했다. 입장 시각은 현장 재확인.
+
+## 1/1 점심 · DONTS Trastevere
+
+- **사용자 결정:** 12:00 점심으로 DONTS Trastevere(Via di San Cosimato 4)를 선택한다. 예약은 하지 않았다.
+- **공식 매장 안내:** [DONTS 매장](https://dontsofficial.com/store)은 연중 365일, 12:00~02:00 영업이라고 안내한다. [공식 메뉴](https://dontsofficial.com/menu): 스매시버거 €6.90~9.50, 세트 약 €14~16(12/31 조사 기준). 신정 별도 할증·당일 메뉴는 미확인.
+- **경로 추정:** 자니콜로 전망대(가리발디 기마상, 41.89146/12.46077; [위치 자료](https://mapcarta.com/W86251603)) → DONTS 도보 약 1.1km·13분 → 비토리아노(Piazza Venezia, [로마 관광청](https://www.turismoroma.it/en/places/monument-vittorio-emanuele-ii-vittoriano)) 도보 약 1.8km·22분. 지도 경로 산정값이며 식사·대기시간은 제외된다. 12:35 식당 출발 목표로 13:00 비토리아노 방문 유지. [간편 길찾기](https://www.google.com/maps/dir/?api=1&origin=DONTS+Trastevere+Via+di+San+Cosimato+4+Roma&destination=Vittoriano+Piazza+Venezia+Roma&travelmode=walking).
+- **확인일:** 2026-12-31 · **재확인:** 1/1 방문 직전(영업, 가격, 도보 경로).

@@ -242,7 +242,7 @@
   <h3>1월 1일 금요일 · 트라스테베레·고대 로마와 Teatro Valle</h3>
   <p class="day-card__meta">10일차 · 로마 5/5박</p>
   <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span><span class="status recheck">날씨·교통통제 확인</span>
-  <p class="route">숙소 → Campo de’ Fiori → Ponte Sisto → Trastevere → Fontana dell’Acqua Paola → 점심 → Vittoriano → Palatine Hill → Roman Forum → Piazza del Campidoglio → Teatro Valle → 나보나 저녁 → 숙소</p>
+  <p class="route">숙소 → Campo de’ Fiori → Ponte Sisto → Trastevere → Fontana dell’Acqua Paola → DONTS Trastevere → Vittoriano → Palatine Hill → Roman Forum → Piazza del Campidoglio → Teatro Valle → 나보나 저녁 → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · 통합권과 전원 여권 지참, 저녁에 귀국 짐 정리.</li>
   </ul>
@@ -251,7 +251,8 @@
     <li data-place-ids="42">10:10 캄포 데 피오리 광장</li>
     <li data-place-ids="44">10:35 시스토 다리 → 트라스테베레 골목과 산타 마리아 성당</li>
     <li data-place-ids="46">11:15 자니콜로 언덕·파올라 분수에서 로마 시내 전망</li>
-    <li>12:00 점심</li>
+    <li><strong>12:00 DONTS Trastevere 점심</strong> · 스매시버거(Via di San Cosimato 4). 자니콜로 전망대에서 내리막 도보 약 1.1km·13분. <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;origin=41.89146%2C12.46077&amp;destination=DONTS+Trastevere+Via+di+San+Cosimato+4+Roma&amp;travelmode=walking" target="_blank" rel="noopener">전망대→식당</a></li>
+    <li>12:35 식당 출발 · 가리발디 다리와 유대인 지구를 지나 비토리아노까지 도보 약 1.8km·22분. <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;origin=DONTS+Trastevere+Via+di+San+Cosimato+4+Roma&amp;destination=Vittoriano+Piazza+Venezia+Roma&amp;travelmode=walking" target="_blank" rel="noopener">식당→비토리아노</a></li>
     <li data-place-ids="250"><strong>13:00 비토리아노 옥상 전망대</strong> · 조국의 제단 기념관과 로마 전경. 신정 09:30~17:30, 마지막 입장 16:45(12/31 확인)</li>
     <li>13:40 팔라티노 입구(Via di San Gregorio 30)로 이동</li>
     <li data-place-ids="230,220"><strong>14:15~16:15 팔라티노 언덕 → 포로 로마노</strong> · 다음 날 14:15 콜로세움 예약의 24h 통합권 사용. 14:15 전에 입장하지 않으며, 신정 16:30 폐장(마지막 입장 15:30)</li>
@@ -268,6 +269,7 @@
       <li>1/1 특별 개장 08:30~16:30(마지막 입장 15:30). 일부 특별 관람 구역은 휴관합니다.</li>
       <li>Rome Parade는 15:30~18:30 포폴로·스페인 광장·코르소 거리 등을 지나며 도로 통제가 있어요. 정오 스페인 광장 음악회와 퍼레이드는 관람하지 않아요.</li>
       <li>Teatro Valle(Via del Teatro Valle 21) 공연은 약 75분이며 좌석이 찰 때까지 무료입장이에요(12/31 확인). 입장 시작 시각·별도 표 배부 여부는 현장에서 확인.</li>
+      <li>DONTS 공식 매장 안내: 연중무휴 12:00~다음 날 02:00(12/31 확인). 당일 영업·가격 재확인. <a href="https://dontsofficial.com/store" target="_blank" rel="noopener">매장 안내</a> · <a href="https://dontsofficial.com/menu" target="_blank" rel="noopener">메뉴</a></li>
       <li>비토리아노 전망대는 유료이며 가족과 함께 옥상까지 올라가요. 신정 특별 개장 09:30~17:30, 마지막 입장 16:45(12/31 확인).</li>
     </ul>
     <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://colosseo.it/come-arrivare/" target="_blank" rel="noopener">팔라티노 입구</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a> · <a href="https://vive.cultura.gov.it/en/info-and-timetables-1" target="_blank" rel="noopener">비토리아노 전망대</a> · <a href="https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/" target="_blank" rel="noopener">Teatro Valle 공연</a></p>

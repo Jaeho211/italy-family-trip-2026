@@ -39,7 +39,7 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 스페인 광장·계
 
 <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span>
 
-- 10:00 출발 → 10:10 캄포 데 피오리 → 10:35 시스토 다리·트라스테베레 → 11:15 자니콜로 언덕·파올라 분수 → 12:00 점심. 핀초·포폴로 광장과 정오 스페인 광장 음악회는 생략.
+- 10:00 출발 → 10:10 캄포 데 피오리 → 10:35 시스토 다리·트라스테베레 → 11:15 자니콜로 언덕·파올라 분수 → **12:00 [DONTS Trastevere](https://dontsofficial.com/store){ target="_blank" rel="noopener" } 점심**(Via di San Cosimato 4, 연중무휴 12:00~02:00 공식 안내, 12/31 확인·당일 재확인). 전망대에서 도보 약 13분. 12:35 식당 출발, 가리발디 다리를 건너 비토리아노까지 도보 약 22분. 핀초·포폴로 광장과 정오 스페인 광장 음악회는 생략.
 - **13:00 [비토리아노 옥상 전망대](https://vive.cultura.gov.it/en/info-and-timetables-1){ target="_blank" rel="noopener" }**: 신정 09:30~17:30, 마지막 입장 16:45(12/31 확인). 13:40 팔라티노 입구로 이동.
 - **14:15~16:15 팔라티노 → 포로 로마노**: 1/2 14:15 콜로세움 예약 전 24시간 이내 통합 구역 1회 입장 가능. 1/1 14:15 이후 입장해야 하며 마지막 입장 15:30, 폐장 16:30. 일부 특별 구역 휴관.
 - 16:20 캄피돌리오 언덕 → 17:00 카페·간식 → 17:35 Teatro Valle 줄 확인, 18:15 도착 → **19:00~20:15 [《Dialoghi sinfonici》](https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/){ target="_blank" rel="noopener" }**(무료 선착순, 12/31 확인). 20:30 전후 나보나 근처 저녁 후 숙소에서 짐 정리.
