@@ -11,13 +11,14 @@ import RestaurantRecommendationsPage from './RestaurantRecommendationsPage';
 import type { RestaurantRecommendation } from './RestaurantRecommendationsPage';
 import type { Meal } from './MealPage';
 import type { Walk } from './MapPage';
+import type { TrackStop } from './track';
 import './styles.css';
 
 type TripStep = { text: string; places: number[]; priority: string; mealId?: string; nav?: { label: string; url: string }[] };
 type TripDay = {
   id: string; date: string; title: string; subtitle: string; city: string;
   region: string; meta: string; route: string; steps: TripStep[];
-  lodging?: number; places?: number[]; done?: boolean;
+  lodging?: number; places?: number[]; done?: boolean; track?: TrackStop[];
   reminders: string[]; details: string;
   statuses: { kind: string; text: string }[];
 };
@@ -526,7 +527,7 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
           {route.map((stop, i) => <li key={i}>{stop}</li>)}
         </ol>}
         <nav className="summary-actions" aria-label="이날 바로가기">
-          <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />이날 지도</a>
+          <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />{day.track?.length ? '돌아다닌 경로' : '이날 지도'}</a>
           <a href="#steps" onClick={event => { event.preventDefault(); scrollToSection('steps'); }}><Icon name="down" size={18} />{day.done ? '한 일' : '이동 순서'}</a>
           {day.reminders.length > 0 && <a href="#checks" onClick={event => { event.preventDefault(); scrollToSection('checks'); }}><Icon name="check" size={18} />확인사항</a>}
         </nav>

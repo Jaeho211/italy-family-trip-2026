@@ -73,6 +73,24 @@ def step_text(li):
                    if not (isinstance(c, Element) and 'step-nav' in c.attrs.get('class', '').split())).strip()
 
 
+# How the family reached a stop. Unstated short hops stay 'walk' (shown as 도보·근처 이동).
+MOVES = {'walk', 'metro', 'bus', 'funicular', 'taxi', 'car', 'train'}
+
+
+def build_track(key, steps, start, end):
+    """Visited stops in order, joined on the map. Schematic: never a GPS trace."""
+    stops = [dict(place=start, move=None)] if start else []
+    for step in steps:
+        for pid in step['places']:
+            if not stops or stops[-1]['place'] != pid:
+                stops.append(dict(place=pid, move=step['moves'].get(pid, 'walk') if stops else None))
+            elif pid in step['moves']:
+                raise ValueError(f'Move without a change of place in {key}: {pid}')
+    if end and stops and stops[-1]['place'] != end:
+        stops.append(dict(place=end, move='walk'))
+    return stops
+
+
 def build_data(root):
     places = json.loads((root / 'docs/assets/map/places.geojson').read_text(encoding="utf-8"))['features']
     guides = json.loads((root / 'docs/assets/journey/guides.json').read_text(encoding="utf-8"))
@@ -81,7 +99,8 @@ def build_data(root):
     days = []
     done_dates = set()  # Days rewritten as a record of what actually happened.
     tree = Tree((root / 'docs/itinerary.md').read_text(encoding="utf-8"))
-    for card in tree.root.find('div', 'day-card'):
+    cards = tree.root.find('div', 'day-card')
+    for card in cards:
         key = card.attrs['id'].removeprefix('day-')
         region, lodging, city, subtitle = CONTEXT[key]
         month, day = int(key[:2]), int(key[2:])
@@ -93,6 +112,7 @@ def build_data(root):
         selected = [p['properties']['sort'] for p in places if p['properties']['group'] != 'lodging' and any(marker.search(d) for d in p['properties']['dates'])]
         title = card.find('h3')[0].text().split(' · ', 1)[-1]
         steps = []
+        step_moves = []
         for ul in [c for c in card.children if isinstance(c, Element) and c.tag == 'ul' and 'day-reminders' not in c.attrs.get('class', '').split()]:
             for c in ul.children:
                 if isinstance(c, Element) and c.tag == 'li':
@@ -100,6 +120,11 @@ def build_data(root):
                     if not set(place_ids) <= {p['properties']['sort'] for p in places}:
                         raise ValueError(f'Unknown place reference in {key}: {place_ids}')
                     step = dict(text=step_text(c), places=place_ids, priority=c.attrs.get('data-priority', 'main'))
+                    moves = {int(pid): move for pid, _, move in
+                             (value.partition(':') for value in c.attrs.get('data-move', '').split(',') if value)}
+                    if not set(moves) <= set(place_ids) or not set(moves.values()) <= MOVES:
+                        raise ValueError(f'Invalid move in {key}: {moves}')
+                    step_moves.append(dict(places=place_ids, moves=moves))
                     nav = [dict(label=a.text(), url=a.attrs.get('href', '')) for a in c.find('a', 'step-nav')]
                     if any(not n['label'] or not n['url'].startswith('https://') for n in nav):
                         raise ValueError(f'Invalid navigation link in {key}: {nav}')
@@ -119,10 +144,13 @@ def build_data(root):
                 place_priorities[str(pid)] = 'optional' if ('선택' in annotations or '조건부' in annotations) else 'main'
         if key == '1231':
             place_priorities['60'] = 'main'
+        # Only recorded days get a route; it starts and ends at that night's lodging.
+        track = build_track(key, step_moves, days[-1]['lodging'] if days else None,
+                            lodging if card is not cards[-1] else None) if done else []
         details = card.find('details')
         direct_notes = [c.text() for c in card.children if isinstance(c, Element) and c.tag == 'p' and not c.attrs.get('class')]
         days.append(dict(id=key, date=date, title=title, subtitle=subtitle, city=city, region=region, lodging=lodging,
-                         done=done, meta=card.find('p', 'day-card__meta')[0].text(), places=selected, items=items, steps=steps, placePriorities=place_priorities,
+                         done=done, track=track, meta=card.find('p', 'day-card__meta')[0].text(), places=selected, items=items, steps=steps, placePriorities=place_priorities,
                          statuses=[dict(kind=s.attrs['class'].split()[-1], text=s.text()) for s in card.find('span', 'status')],
                          reminders=[li.text() for group in card.find('ul', 'day-reminders') for li in group.find('li')],
                          details=''.join(d.html() for d in details), notes=direct_notes,

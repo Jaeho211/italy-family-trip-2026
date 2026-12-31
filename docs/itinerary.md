@@ -15,7 +15,7 @@
   <p class="route">로마 FCO 공항 → Leonardo Express → Roma Termini → The RomeHello</p>
   <ul>
     <li data-place-ids="3">20:00 전후 로마 피우미치노 공항에 도착했어요</li>
-    <li data-place-ids="4">21:20 공항에서 Leonardo Express를 타고 22:00쯤 테르미니역에 내렸어요</li>
+    <li data-place-ids="4" data-move="4:train">21:20 공항에서 Leonardo Express를 타고 22:00쯤 테르미니역에 내렸어요</li>
     <li data-place-ids="5">22:10 전후 The RomeHello에 체크인하고 쉬었어요</li>
   </ul>
 </div>
@@ -30,7 +30,7 @@
     <li data-place-ids="9,8">11:10~11:50 산타 마리아 델리 안젤리 성당과 레푸블리카 광장을 둘러봤어요</li>
     <li data-place-ids="12">12:00~13:00 테르미니역 Eataly에서 점심을 먹었어요</li>
     <li data-place-ids="4">14:30 전후 테르미니역에서 나폴리행 고속열차가 출발했어요</li>
-    <li data-place-ids="92,6">15:40 나폴리 중앙역에 도착해 지하철 2호선으로 이동하고 16:30쯤 숙소에 들어갔어요</li>
+    <li data-place-ids="92,6" data-move="92:train,6:metro">15:40 나폴리 중앙역에 도착해 지하철 2호선으로 이동하고 16:30쯤 숙소에 들어갔어요</li>
     <li>17:20~17:50 숙소 근처에서 장을 봤어요</li>
     <li data-place-ids="158">18:20 숙소를 나서 비아 키아이아를 산책했어요</li>
     <li data-place-ids="160,150">18:50~19:10 플레비시토 광장과 움베르토 1세 갤러리를 둘러봤어요</li>
@@ -52,15 +52,15 @@
   <p class="route">나폴리 → 포지타노 → 푸로레 협곡 → 아말피 → 소렌토 → 나폴리</p>
   <ul>
     <li data-place-ids="90">07:20 숙소를 나서 Piazza Amedeo역에서 지하철 2호선을 탔어요</li>
-    <li data-place-ids="92">08:30 나폴리 중앙역에서 렌터카로 출발했어요</li>
-    <li data-place-ids="180">10:00~11:10 포지타노를 산책했어요</li>
-    <li data-place-ids="185">11:40~12:00 푸로레 협곡에 들렀어요</li>
-    <li data-place-ids="190">12:20 아말피에 도착해 두오모 주변을 산책했어요</li>
+    <li data-place-ids="92" data-move="92:metro">08:30 나폴리 중앙역에서 렌터카로 출발했어요</li>
+    <li data-place-ids="180" data-move="180:car">10:00~11:10 포지타노를 산책했어요</li>
+    <li data-place-ids="185" data-move="185:car">11:40~12:00 푸로레 협곡에 들렀어요</li>
+    <li data-place-ids="190" data-move="190:car">12:20 아말피에 도착해 두오모 주변을 산책했어요</li>
     <li data-place-ids="191">12:50~13:50 아말피 Gran Caffè에서 점심을 먹었어요</li>
-    <li data-place-ids="206">15:40~16:10 소렌토 Fauno Bar에서 이른 저녁을 먹었어요</li>
+    <li data-place-ids="206" data-move="206:car">15:40~16:10 소렌토 Fauno Bar에서 이른 저녁을 먹었어요</li>
     <li data-place-ids="205">16:10~16:50 소렌토 시내를 산책했어요</li>
-    <li data-place-ids="92">18:00 전후 나폴리 중앙역에 돌아와 차를 반납했어요</li>
-    <li data-place-ids="90,6">19:20 지하철 2호선을 타고 19:40쯤 숙소로 돌아왔어요</li>
+    <li data-place-ids="92" data-move="92:car">18:00 전후 나폴리 중앙역에 돌아와 차를 반납했어요</li>
+    <li data-place-ids="90,6" data-move="90:metro">19:20 지하철 2호선을 타고 19:40쯤 숙소로 돌아왔어요</li>
   </ul>
   <details class="day-details">
     <summary>건너뛴 곳과 바뀐 점</summary>
@@ -78,16 +78,16 @@
   <span class="status done">다녀왔어요</span>
   <p class="route">나폴리 대성당 → 산 그레고리오 아르메노 거리 → Gino Sorbillo 점심 → 비아 톨레도 → Café Bistrot Mandara → 톨레도 지하철역 → 산텔모 성 → 키아이아 푸니쿨라 → 숙소 → 저녁</p>
   <ul>
-    <li data-place-ids="90,94">10:00 숙소를 나서 지하철 2호선으로 Piazza Cavour역에 갔어요</li>
+    <li data-place-ids="90,94" data-move="94:metro">10:00 숙소를 나서 지하철 2호선으로 Piazza Cavour역에 갔어요</li>
     <li data-place-ids="122">10:40~11:20 나폴리 대성당을 둘러봤어요</li>
     <li data-place-ids="124">11:30~11:50 산 그레고리오 아르메노 크리스마스 거리를 구경했어요</li>
     <li data-place-ids="125">12:00~13:00 Gino Sorbillo에서 점심을 먹었어요</li>
     <li data-place-ids="140">13:40 비아 톨레도를 산책했어요</li>
     <li data-place-ids="141">14:00~14:30 카페 Café Bistrot Mandara에 들렀어요</li>
     <li data-place-ids="142">14:30~14:50 톨레도 지하철역을 둘러봤어요</li>
-    <li data-place-ids="143">14:50 지하철 1호선을 타고 Vanvitelli역으로 올라갔어요</li>
+    <li data-place-ids="143" data-move="143:metro">14:50 지하철 1호선을 타고 Vanvitelli역으로 올라갔어요</li>
     <li data-place-ids="175">15:10~16:20 산텔모 성 안을 둘러봤어요</li>
-    <li data-place-ids="144,146">16:40 키아이아 푸니쿨라를 타고 내려왔어요</li>
+    <li data-place-ids="144,146" data-move="146:funicular">16:40 키아이아 푸니쿨라를 타고 내려왔어요</li>
     <li data-place-ids="6">17:30 전후 숙소에서 쉬었어요</li>
     <li data-place-ids="147">18:50~19:40 Antica Osteria Da Tonino dal 1880에서 저녁을 먹었어요</li>
   </ul>
@@ -109,10 +109,10 @@
   <ul>
     <li data-place-ids="6">08:30 숙소를 나섰어요</li>
     <li>08:40 가이드 차량에 타고 폼페이로 출발했어요</li>
-    <li data-place-ids="110">09:10~11:40 폼페이 유적을 한국어 가이드와 함께 둘러봤어요. 만족스러운 투어였어요</li>
+    <li data-place-ids="110" data-move="110:car">09:10~11:40 폼페이 유적을 한국어 가이드와 함께 둘러봤어요. 만족스러운 투어였어요</li>
     <li>11:40~13:20 가이드 차량으로 나폴리 해안의 점심 식당까지 돌아왔어요</li>
     <li>13:20~15:00 Scicchitano Ristorante Napoli - Lungomare에서 점심을 먹었어요</li>
-    <li data-place-ids="152,170">15:00~17:10 나폴리 시내와 해안을 산책하며 산카를로 극장, 카스텔 델로보, NAPOLI 사인 등에서 사진을 찍었어요</li>
+    <li data-place-ids="152,170" data-move="152:car">15:00~17:10 나폴리 시내와 해안을 산책하며 산카를로 극장, 카스텔 델로보, NAPOLI 사인 등에서 사진을 찍었어요</li>
     <li data-place-ids="6">17:10 숙소로 돌아와 쉬었어요</li>
     <li data-place-ids="149,6">19:30 전후 Pizza 3.0 Ciro Cascella에서 피자를 포장해 숙소에서 저녁을 먹었어요</li>
   </ul>
@@ -133,9 +133,9 @@
   <p class="route">나폴리 숙소 → Piazza Amedeo → Napoli Centrale → Roma Termini → 로마 숙소·점심 → 산티냐치오 성당 → 판테온 → Il Corallo → 숙소</p>
   <ul>
     <li data-place-ids="6,90">09:40 나폴리 숙소를 나서 Piazza Amedeo역으로 걸어갔어요</li>
-    <li data-place-ids="90,92">10:10~10:20 지하철 2호선(Linea 2)을 타고 Napoli Centrale에 도착했어요</li>
-    <li data-place-ids="92,4">10:40~12:00 고속열차를 타고 로마 테르미니역에 도착했어요</li>
-    <li data-place-ids="4,7">12:10~12:30 택시를 타고 로마 숙소로 이동했어요</li>
+    <li data-place-ids="90,92" data-move="92:metro">10:10~10:20 지하철 2호선(Linea 2)을 타고 Napoli Centrale에 도착했어요</li>
+    <li data-place-ids="92,4" data-move="4:train">10:40~12:00 고속열차를 타고 로마 테르미니역에 도착했어요</li>
+    <li data-place-ids="4,7" data-move="7:taxi">12:10~12:30 택시를 타고 로마 숙소로 이동했어요</li>
     <li data-place-ids="7,28">12:30~14:50 숙소에 도착한 뒤 Tora Sushi Ristorante Giapponese e Cucina Asiatica에서 점심을 먹었어요</li>
     <li data-place-ids="29">14:50~15:30 산티냐치오 성당에서 천장화와 그림으로 표현한 돔을 구경했어요</li>
     <li data-place-ids="30">15:30~16:50 판테온에 도착해 입장 줄에서 기다린 뒤 내부를 관람했어요</li>
@@ -159,7 +159,7 @@
   <span class="status done">다녀왔어요</span>
   <p class="route">숙소 → Ottaviano역 → 바티칸 박물관·시스티나 성당 → 성베드로 대성당·쿠폴라 → Osteria Faruso → 산탄젤로성 옆 → 숙소 → 발레와 휴식</p>
   <ul>
-    <li data-place-ids="7,13">08:30~08:40 택시로 Ottaviano역에 이동했어요</li>
+    <li data-place-ids="7,13" data-move="13:taxi">08:30~08:40 택시로 Ottaviano역에 이동했어요</li>
     <li data-place-ids="13">09:00 바티칸 투어 가이드와 만났어요</li>
     <li data-place-ids="10,20">09:10~16:20 바티칸 박물관과 시스티나 성당을 둘러보고 성베드로 대성당을 관람했어요. 쿠폴라 전망대에도 올라갔어요</li>
     <li data-place-ids="21">16:20~17:20 Osteria Faruso에서 늦은 점심을 먹었어요</li>
@@ -185,18 +185,18 @@
   <ul>
     <li data-place-ids="7,4">07:50~08:50 숙소를 나서 로마 테르미니역으로 이동했어요</li>
     <li data-place-ids="4">08:50~09:20 Noleggiare Roma Termini에서 렌터카를 수령했어요</li>
-    <li data-place-ids="67">09:20~11:00 렌터카로 치비타 디 바뇨레조에 이동해 알베르토 리치 주차장에 주차했어요</li>
+    <li data-place-ids="67" data-move="67:car">09:20~11:00 렌터카로 치비타 디 바뇨레조에 이동해 알베르토 리치 주차장에 주차했어요</li>
     <li data-place-ids="70">11:00~13:10 절벽 마을 치비타 디 바뇨레조를 둘러보고 Il Pozzo dei Desideri에서 점심을 먹었어요</li>
     <li data-place-ids="67">13:10~13:30 알베르토 리치 주차장으로 돌아와 출발했어요</li>
-    <li data-place-ids="75,79">13:30~14:40 볼세나 호수에 들른 뒤 오르비에토로 이동해 Campo della Fiera 주차장에 주차했어요</li>
+    <li data-place-ids="75,79" data-move="75:car,79:car">13:30~14:40 볼세나 호수에 들른 뒤 오르비에토로 이동해 Campo della Fiera 주차장에 주차했어요</li>
     <li data-place-ids="80,81">14:40~16:40 오르비에토 두오모 내부의 프레스코화를 보고 성 패트릭 우물(Pozzo di San Patrizio) 내부까지 관람했어요</li>
-    <li data-place-ids="79">16:40~17:10 A번 시내버스와 도보로 주차장에 돌아왔어요</li>
+    <li data-place-ids="79" data-move="79:bus">16:40~17:10 A번 시내버스와 도보로 주차장에 돌아왔어요</li>
     <li>17:10~18:50 렌터카로 로마까지 돌아와 Esso 주유소에 도착했어요</li>
     <li>18:50~19:00 주유했어요</li>
-    <li data-place-ids="4">19:00~19:10 테르미니역으로 이동해 렌터카를 정상 반납했어요</li>
+    <li data-place-ids="4" data-move="4:car">19:00~19:10 테르미니역으로 이동해 렌터카를 정상 반납했어요</li>
     <li data-place-ids="33">19:10~19:40 걸어서 저녁 식당으로 이동했어요</li>
     <li data-place-ids="33">19:40~20:30 한식당 가인(Gainn)에서 저녁을 먹었어요</li>
-    <li data-place-ids="40,7">20:30 이후 버스와 도보로 숙소 방향으로 이동했어요. 숙소에 들어가기 직전 폼피(Pompi)에서 젤라또를 먹고 21:30쯤 숙소에 도착했어요. 저녁에 나보나 광장도 다녀왔어요(광장·젤라또의 개별 시각은 미확인)</li>
+    <li data-place-ids="40,7" data-move="40:bus">20:30 이후 버스와 도보로 숙소 방향으로 이동했어요. 숙소에 들어가기 직전 폼피(Pompi)에서 젤라또를 먹고 21:30쯤 숙소에 도착했어요. 저녁에 나보나 광장도 다녀왔어요(광장·젤라또의 개별 시각은 미확인)</li>
   </ul>
   <details class="day-details">
     <summary>계획과 달라진 점</summary>

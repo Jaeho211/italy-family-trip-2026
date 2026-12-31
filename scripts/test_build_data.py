@@ -165,6 +165,23 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('Café Bistrot Mandara', text['2026-12-26'])
         self.assertIn('Antica Osteria Da Tonino dal 1880', text['2026-12-26'])
 
+    def test_visited_track(self):
+        """Recorded days join their stops in order; planned days have no route."""
+        days = {d['date']: d for d in build_data(ROOT)['days']}
+        for day in days.values():
+            self.assertEqual(bool(day['track']), day['done'])
+            for before, stop in zip(day['track'], day['track'][1:]):
+                self.assertNotEqual(before['place'], stop['place'])
+                self.assertTrue(stop['move'])
+        route = lambda date: [(s['place'], s['move']) for s in days[date]['track']]
+        self.assertEqual(route('2026-12-23'), [(3, None), (4, 'train'), (5, 'walk')])
+        # Starts at the previous night's lodging and returns to that night's.
+        self.assertEqual(route('2026-12-25')[:4], [(6, None), (90, 'walk'), (92, 'metro'), (180, 'car')])
+        self.assertEqual(route('2026-12-26')[-1], (6, 'walk'))
+        self.assertIn((146, 'funicular'), route('2026-12-26'))
+        self.assertIn((4, 'train'), route('2026-12-28'))
+        self.assertIn((79, 'bus'), route('2026-12-30'))
+
     def test_rome_arrival_visited_day(self):
         day = next(d for d in build_data(ROOT)['days'] if d['date'] == '2026-12-28')
         text = ' '.join(s['text'] for s in day['steps'])

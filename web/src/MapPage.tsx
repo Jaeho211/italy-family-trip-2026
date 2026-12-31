@@ -3,6 +3,8 @@ import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './map-page.css';
 import placePhotos from './place-photos.json';
+import { arrowImage, moveInfo, moveStyles, trackLegs } from './track';
+import type { MoveKind, TrackStop } from './track';
 
 type Place = {
   properties: {
@@ -23,6 +25,8 @@ type Day = {
   lodging?: number;
   places?: number[];
   steps: { places: number[] }[];
+  /** Visited stops in order; empty until the day is recorded as done. */
+  track?: TrackStop[];
 };
 export type Walk = {
   properties: {
@@ -140,14 +144,28 @@ export default function MapPage({data, date, goDay}: {
       const ids = new Set<number>([
         ...(selectedDay.places || []),
         ...selectedDay.steps.flatMap(step => step.places),
-        ...(selectedDay.lodging ? [selectedDay.lodging] : [])
+        ...(selectedDay.lodging ? [selectedDay.lodging] : []),
+        ...(selectedDay.track || []).map(stop => stop.place)
       ]);
+      // A recorded day is numbered in the order the family visited.
+      const visited = [...new Set((selectedDay.track || []).map(stop => stop.place))];
+      const rank = (place: Place) => {
+        const order = visited.indexOf(place.properties.sort);
+        return order < 0 ? visited.length : order;
+      };
       return data.places.filter(place => ids.has(place.properties.sort))
-        .sort((a, b) => a.properties.sort - b.properties.sort);
+        .sort((a, b) => rank(a) - rank(b) || a.properties.sort - b.properties.sort);
     }
     return data.places.filter(place => region === 'all' || place.properties.region === region)
       .sort((a, b) => a.properties.sort - b.properties.sort);
   }, [data, selectedDay, region]);
+
+  const track = selectedDay?.track ?? [];
+  const legs = useMemo(() => {
+    const shown = new Map(places.map(place => [place.properties.sort, place.geometry.coordinates]));
+    return trackLegs(selectedDay ? [selectedDay] : data.days, id => shown.get(id));
+  }, [data, places, selectedDay]);
+  const legKinds = (Object.keys(moveStyles) as MoveKind[]).filter(kind => legs.some(leg => leg.kind === kind));
 
   useEffect(() => {
     if (!mapElement.current) return;
@@ -238,6 +256,42 @@ export default function MapPage({data, date, goDay}: {
     };
   }, [places, ready, selectedDay]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Visited route: arcs between the recorded stops, under the place pins.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const collection = {
+      type: 'FeatureCollection' as const,
+      features: legs.map(leg => ({
+        type: 'Feature' as const,
+        geometry: { type: 'LineString' as const, coordinates: leg.coordinates },
+        properties: { kind: leg.kind, color: moveStyles[leg.kind].color, arrow: !!selectedDay },
+      })),
+    };
+    const source = map.getSource('track') as maplibregl.GeoJSONSource | undefined;
+    if (source) {
+      source.setData(collection as GeoJSON.FeatureCollection);
+      return;
+    }
+    map.addSource('track', { type: 'geojson', data: collection as GeoJSON.FeatureCollection });
+    map.addLayer({ id: 'track-casing', type: 'line', source: 'track',
+      layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: { 'line-color': '#ffffff', 'line-width': 7, 'line-opacity': .8 } });
+    map.addLayer({ id: 'track-line', type: 'line', source: 'track',
+      filter: ['!=', ['get', 'kind'], 'walk'],
+      layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: { 'line-color': ['get', 'color'], 'line-width': 3.5 } });
+    map.addLayer({ id: 'track-walk', type: 'line', source: 'track',
+      filter: ['==', ['get', 'kind'], 'walk'],
+      layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: { 'line-color': ['get', 'color'], 'line-width': 4.5, 'line-dasharray': [0, 1.8] } });
+    map.addImage('track-arrow', arrowImage(), { pixelRatio: 2 });
+    map.addLayer({ id: 'track-arrows', type: 'symbol', source: 'track',
+      filter: ['==', ['get', 'arrow'], true],
+      layout: { 'symbol-placement': 'line-center', 'icon-image': 'track-arrow',
+        'icon-allow-overlap': true, 'icon-ignore-placement': true } });
+  }, [legs, ready, selectedDay]);
+
   // Walking-route candidates: drawn as lines under the place pins.
   useEffect(() => {
     const map = mapRef.current;
@@ -296,6 +350,15 @@ export default function MapPage({data, date, goDay}: {
   const chooseWalkRef = useRef(chooseWalk);
   chooseWalkRef.current = chooseWalk;
 
+  // A day spanning two cities collapses each city into a dot, so offer both ends.
+  const dayRegions = regions.filter(item => places.some(place => place.properties.region === item.id));
+  const zoomTo = (id: string) => {
+    const bounds = new maplibregl.LngLatBounds();
+    places.filter(place => id === 'all' || place.properties.region === id)
+      .forEach(place => bounds.extend(place.geometry.coordinates));
+    mapRef.current?.fitBounds(bounds, { padding: {top: 65, right: 60, bottom: 65, left: 60}, maxZoom: 15, duration: 600 });
+  };
+
   const focusPlace = (place: Place) => {
     const map = mapRef.current;
     const marker = markersRef.current.get(place.properties.sort);
@@ -312,7 +375,7 @@ export default function MapPage({data, date, goDay}: {
     <header className="travel-map-heading">
       <p className="overline">ITALIA · 여행 지도</p>
       <h1>방문 장소 지도</h1>
-      <p>여행 일정에 포함된 장소와 숙소 위치입니다. 지도에서 위치를 확인하고 Google Maps로 연결할 수 있습니다.</p>
+      <p>여행 일정에 포함된 장소와 숙소 위치입니다. 다녀온 날은 방문한 순서대로 이동 경로를 이어서 보여 줍니다.</p>
     </header>
 
     <section className="travel-map-filters" aria-label="지도 필터">
@@ -372,10 +435,42 @@ export default function MapPage({data, date, goDay}: {
       </article>
     </section>}
 
+    {track.length > 0 && dayRegions.length > 1 && <div className="travel-map-region-tabs track-zoom" role="group" aria-label="지도 확대">
+      {[regions[0], ...dayRegions].map(item => <button key={item.id} type="button" disabled={!ready}
+        onClick={() => zoomTo(item.id)}>{item.id === 'all' ? '전체 보기' : item.name + ' 확대'}</button>)}
+    </div>}
+
     <div className="travel-map-canvas-shell">
       <div className="travel-map-canvas" ref={mapElement} aria-label="여행지 위치 지도" />
       {error && <p className="travel-map-error" role="status">{error}</p>}
     </div>
+
+    {legs.length > 0 && <section className="track-panel" aria-labelledby="track-title">
+      <h2 id="track-title">{selectedDay ? '이날 돌아다닌 순서' : '돌아다닌 경로'}</h2>
+      <ul className="track-legend" aria-label="선 종류">
+        {legKinds.map(kind => <li key={kind} className={'track-key-' + kind}
+          style={{'--move': moveStyles[kind].color} as React.CSSProperties}>{moveStyles[kind].label}</li>)}
+      </ul>
+      {track.length > 0 && <ol className="track-stops">
+        {track.map((stop, i) => {
+          const index = places.findIndex(place => place.properties.sort === stop.place);
+          const place = places[index];
+          if (!place) return null;
+          const move = moveInfo(stop.move);
+          return <li key={i}>
+            {stop.move && <span className={'track-move track-key-' + move.kind}
+              style={{'--move': moveStyles[move.kind].color} as React.CSSProperties}>
+              <span className={move.kind === 'walk' ? 'sr-only' : undefined}>{move.label}</span>
+            </span>}
+            <button type="button" disabled={!ready} onClick={() => focusPlace(place)}>
+              <span className="track-number">{index + 1}</span>
+              <span className="track-name">{place.properties.name}</span>
+            </button>
+          </li>;
+        })}
+      </ol>}
+      <p className="track-note">{selectedDay ? '' : '날짜를 고르면 그날의 방문 순서가 나옵니다. '}선은 기록한 장소를 순서대로 이은 것으로, 실제로 지나간 길과는 다릅니다.</p>
+    </section>}
 
     <section className="travel-map-list" aria-labelledby="travel-map-list-title">
       <div className="travel-map-list-heading">
