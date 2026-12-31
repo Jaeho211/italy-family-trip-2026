@@ -213,15 +213,16 @@
   <h3>12월 31일 목요일 · 트레비·스페인 광장과 나보나 새해맞이</h3>
   <p class="day-card__meta">9일차 · 로마 4/5박</p>
   <span class="status confirmed">23:40 나보나 광장 새해맞이</span><span class="status recheck">공식 카운트다운 미확인</span>
-  <p class="route">숙소 → Trevi Fountain → Spanish Steps → Trinità dei Monti → 점심 → 쇼핑 → Campo de’ Fiori → Trastevere → 숙소 → Piazza Navona → 숙소</p>
+  <p class="route">숙소 → Pompi Navona → Trevi Fountain → Spanish Steps → Trinità dei Monti → 쇼핑 → 점심 → Campo de’ Fiori → Trastevere → 숙소 → Piazza Navona → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · 일찍 저녁거리 확보, 휴대폰 충전과 따뜻한 옷 준비. 자정 인파·폭죽 상황을 확인해요.</li>
   </ul>
   <ul>
-    <li data-place-ids="50">10:30 숙소 출발 → 11:00 트레비 분수 · 광장 관람은 무료, 분수 가까운 유료 구역은 선택</li>
+    <li>10:00~10:35 숙소 옆 Pompi Navona(Via di Tor Millina 33)에서 브런치 · 티라미수와 커피, 12/31 영업 09:30~20:00(구글 지도 12/31 확인) <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Pompi+Via+di+Tor+Millina+33+Roma" target="_blank" rel="noopener">Pompi Navona</a></li>
+    <li data-place-ids="50">10:35 출발 → 11:00 트레비 분수 · 광장 관람은 무료, 분수 가까운 유료 구역은 선택</li>
     <li data-place-ids="60">11:40 스페인 광장·계단 → Trinità dei Monti · 13:00 도로 통제 전에 마무리</li>
-    <li data-meal-id="1231-lunch">12:30 점심</li>
-    <li>13:30~14:15 스페인 광장 일대 자유 쇼핑 · 콘도티 거리(명품 브랜드), 코르소 거리(의류·잡화), 주변 기념품·초콜릿 가게</li>
+    <li>12:30~13:15 스페인 광장 일대 자유 쇼핑 · 콘도티 거리(명품 브랜드), 코르소 거리(의류·잡화), 주변 기념품·초콜릿 가게</li>
+    <li data-meal-id="1231-lunch">13:15~14:15 점심</li>
     <li>14:15 콘도티 거리에서 서쪽으로 도보 출발(교통 통제로 택시·버스 대신 도보)</li>
     <li>We Run Rome 달리기 대회로 13:00부터 코르소 거리 남쪽·트리토네 거리·스페인 광장·바부이노 거리·포폴로 광장 통제, 14:00 출발 · 버스는 12:30부터 우회·중단(12/30 확인)</li>
     <li data-place-ids="42">14:45 캄포 데 피오리 → 시스토 다리</li>
