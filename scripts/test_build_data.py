@@ -24,12 +24,19 @@ class BuildDataTest(unittest.TestCase):
         days = {d['date']: d for d in build_data(ROOT)['days']}
         eve, newyear, departure = [days[d] for d in ('2026-12-31', '2027-01-01', '2027-01-02')]
         self.assertIn('23:40', ' '.join(eve['items']))
-        self.assertTrue({62, 64, 220, 230} <= set(newyear['places']))
-        self.assertFalse({62, 64} & set(eve['places']))
-        self.assertTrue({42, 44, 46} <= set(eve['places']))
-        self.assertEqual(eve['placePriorities']['46'], 'optional')
-        self.assertTrue({240, 250} <= set(newyear['places']))
-        self.assertTrue(any('12:00' in step['text'] and 60 in step['places'] for step in newyear['steps']))
+        self.assertTrue({42, 44, 46, 220, 230, 240, 250} <= set(newyear['places']))
+        self.assertFalse({42, 44, 46, 62, 64} & set(eve['places']))
+        self.assertFalse({60, 62, 64} & set(newyear['places']))
+        self.assertIn(65, eve['places'])
+        self.assertFalse(eve['done'])  # Countdown is still planned.
+        for phrase in ("Molly's Garden", 'Legami', '보르게세 공원', '자전거 반납', 'Trentaquattro Roma', '예정'):
+            self.assertIn(phrase, ' '.join(eve['items']))
+        self.assertFalse(any('mealId' in step for step in eve['steps']))
+        self.assertTrue(any('14:15' in step['text'] and {220,230} <= set(step['places']) for step in newyear['steps']))
+        terrace = next(i for i, step in enumerate(newyear['steps']) if 250 in step['places'])
+        forum = next(i for i, step in enumerate(newyear['steps']) if 220 in step['places'])
+        self.assertLess(terrace, forum)
+        self.assertTrue(any('10:45~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
         self.assertTrue(any('19:00' in step['text'] and 41 in step['places'] for step in newyear['steps']))
         self.assertFalse({220, 230} & set(departure['places']))
         self.assertIn(210, departure['places'])
@@ -64,7 +71,7 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         meals = {m['id']: m for m in data['meals']}
         refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
-        self.assertEqual(len(meals), 4)
+        self.assertEqual(len(meals), 2)
         self.assertEqual(len(refs), len(meals))
         self.assertEqual({mid for mid, _ in refs}, set(meals))
         for mid, date in refs:
@@ -72,7 +79,8 @@ class BuildDataTest(unittest.TestCase):
             self.assertNotIn(date, {d['date'] for d in data['days'] if d['done']})
             self.assertTrue(2 <= len(meals[mid]['candidates']) <= 5)
         self.assertNotIn('1230-lunch', meals)
-        self.assertIn('예약 없음', meals['1231-dinner']['context'])
+        self.assertFalse({'1231-lunch', '1231-dinner'} & set(meals))
+        self.assertEqual(meals['0102-lunch']['time'], '12:10~13:00')
 
     def test_independent_restaurant_catalog(self):
         data = build_data(ROOT)

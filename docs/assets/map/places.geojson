@@ -521,10 +521,10 @@
         ],
         "dates": [
           "12/30 저녁 방문 완료",
-          "12/31 23:40 가족 새해맞이",
+          "12/31 23:40 가족 새해맞이 예정",
           "1/1 20:30 전후 저녁"
         ],
-        "note": "12/30 저녁 방문 · 12/31 자정 새해맞이(공식 카운트다운 미확인, 안전 상황에 따라 숙소로 전환)",
+        "note": "12/30 저녁 방문 · 12/31 자정 새해맞이 예정(공식 카운트다운 미확인)",
         "googleQuery": "Piazza Navona Rome",
         "sort": 40
       },
@@ -572,9 +572,9 @@
           "rome"
         ],
         "dates": [
-          "12/31 14:45"
+          "1/1 10:10"
         ],
-        "note": "트라스테베레로 가는 길에 들르는 광장 · 아이들이 지치면 여기서 숙소로 복귀",
+        "note": "12/31 미방문 · 새해 첫날 트라스테베레로 가는 길에 들르는 광장",
         "googleQuery": "Campo de' Fiori Roma",
         "sort": 42
       },
@@ -597,9 +597,9 @@
           "rome"
         ],
         "dates": [
-          "12/31"
+          "12/31 오전 방문 완료"
         ],
-        "note": "새해 전야 늦은 오전 야외 동선",
+        "note": "트레비 분수 관람 완료",
         "googleQuery": "Trevi Fountain Rome",
         "sort": 50
       },
@@ -622,10 +622,9 @@
           "rome"
         ],
         "dates": [
-          "12/31",
-          "1/1 12:00 신년 음악회"
+          "12/31 오전 방문 완료"
         ],
-        "note": "가족 체력에 따라 구시가지 동선에서 생략 가능",
+        "note": "스페인 광장·계단 관람 완료 · 1/1 정오 음악회는 생략",
         "googleQuery": "Spanish Steps Rome",
         "sort": 60
       },
@@ -634,56 +633,6 @@
         "coordinates": [
           12.48278,
           41.90599
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "핀초 언덕 전망대",
-        "description": "포폴로 광장과 로마 시내 지붕, 성베드로 대성당 돔을 내려다볼 수 있는 전망 테라스예요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/1 10:30 전망·정원 산책"
-        ],
-        "note": "Piazzale Napoleone I 전망 테라스",
-        "googleQuery": "Terrazza del Pincio Roma",
-        "sort": 62
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.478442,
-          41.911197
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "포폴로 광장",
-        "description": "오벨리스크와 쌍둥이 성당이 있는 넓은 광장으로, 핀초 언덕 바로 아래에 있어요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/1 11:20"
-        ],
-        "note": "핀초 전망대 아래 광장 · 오후 퍼레이드 교통통제 확인",
-        "googleQuery": "Piazza del Popolo Roma",
-        "sort": 64
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.476365,
-          41.910748
         ]
       }
     },
@@ -1827,9 +1776,9 @@
           "rome"
         ],
         "dates": [
-          "1/1 오후"
+          "1/1 14:15~16:15"
         ],
-        "note": "포로 로마노와 통합 구역 1회 입장 · 신정 일부 특별 구역 휴관 · 15:50까지 관람",
+        "note": "포로 로마노와 통합 구역 1회 입장 · 신정 16:30 폐장",
         "googleQuery": "Palatine Hill Rome",
         "sort": 230
       },
@@ -1852,9 +1801,9 @@
           "rome"
         ],
         "dates": [
-          "12/31 15:10~16:15"
+          "1/1 10:35"
         ],
-        "note": "핀은 산타 마리아 인 트라스테베레 광장 표시용 · 골목 산책 중심",
+        "note": "12/31 미방문 · 산타 마리아 광장·성당과 골목 산책",
         "googleQuery": "Piazza di Santa Maria in Trastevere Roma",
         "sort": 44
       },
@@ -1877,9 +1826,9 @@
           "rome"
         ],
         "dates": [
-          "12/31 15:40 선택"
+          "1/1 11:15"
         ],
-        "note": "체력에 따라 생략 가능 · 트라스테베레에서 오르막 약 15분(추정)",
+        "note": "12/31 미방문 · 트라스테베레에서 올라가는 언덕과 파올라 분수",
         "googleQuery": "Fontana dell'Acqua Paola Roma",
         "sort": 46
       },
@@ -1902,9 +1851,9 @@
           "rome"
         ],
         "dates": [
-          "1/1 16:00~16:20"
+          "1/1 16:20"
         ],
-        "note": "광장과 전망만 관람 · 박물관 입장 없음",
+        "note": "광장과 전망 관람 · 박물관 입장 없음",
         "googleQuery": "Piazza del Campidoglio Roma",
         "sort": 240
       },
@@ -1927,9 +1876,9 @@
           "rome"
         ],
         "dates": [
-          "1/1 16:30~17:15"
+          "1/1 13:00"
         ],
-        "note": "신정 특별 개장 09:30~17:30, 마지막 입장 16:45 · 요금은 현장 확인",
+        "note": "포로·팔라티노 입장 전에 옥상 전망대 관람 · 신정 09:30~17:30, 마지막 입장 16:45",
         "googleQuery": "Terrazza Panoramica Vittoriano Roma",
         "sort": 250
       },
@@ -1939,6 +1888,56 @@
           12.4831,
           41.8946
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.487586,
+          41.9114
+        ]
+      },
+      "properties": {
+        "name": "보르게세 공원",
+        "description": "로마의 넓은 정원 공원으로, 산책로와 자전거를 타며 둘러볼 수 있는 녹지가 있어요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "12/31 오후 방문 완료"
+        ],
+        "note": "자전거 체험 · 지도 핀은 공원 안 Viale Goethe의 표시용 위치이며 실제 대여소는 미확인",
+        "googleQuery": "Villa Borghese Roma",
+        "sort": 65
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.498281,
+          41.901818
+        ]
+      },
+      "properties": {
+        "name": "팔라초 마시모 국립 로마 박물관",
+        "description": "고대 로마의 조각과 모자이크, 프레스코 벽화를 전시하는 국립 로마 박물관의 한 전시관이에요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/2 10:45~12:00"
+        ],
+        "note": "귀국일 실내 관람 · Largo di Villa Peretti 2, 테르미니역 인근 · 토요일 통상 개장, 당일 운영 확인",
+        "googleQuery": "Museo Nazionale Romano Palazzo Massimo alle Terme Roma",
+        "sort": 260
       }
     }
   ]
