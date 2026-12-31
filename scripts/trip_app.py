@@ -166,12 +166,13 @@ def build_data(root):
     meal_source = json.loads((root / 'docs/assets/journey/meals.json').read_text(encoding='utf-8'))
     catalog = meal_source['restaurants']
     # Independent recommendations include candidates from completed days and
-    # newly researched options that do not alter any scheduled meal.
+    # newly researched options, which can also be selected for a scheduled meal.
     additional = meal_source.get('additionalRestaurants', {})
     if set(catalog) & set(additional):
         raise ValueError('Duplicate restaurant ID in independent catalog')
+    all_restaurants = {**catalog, **additional}
     restaurant_recommendations = []
-    for rid, restaurant in {**catalog, **additional}.items():
+    for rid, restaurant in all_restaurants.items():
         required = ('name', 'address', 'city', 'area', 'categories', 'menu', 'reason', 'source', 'sourceType')
         if not all(restaurant.get(k) for k in required) or not restaurant['source'].startswith('https://'):
             raise ValueError(f'Incomplete restaurant: {rid}')
@@ -195,16 +196,16 @@ def build_data(root):
             raise ValueError(f'Invalid meal reference: {mid}')
         seen.add(mid)
         ids = slot['candidates']
-        if not 2 <= len(ids) <= 5 or len(ids) != len(set(ids)) or any(rid not in catalog for rid in ids):
+        if not 2 <= len(ids) <= 5 or len(ids) != len(set(ids)) or any(rid not in all_restaurants for rid in ids):
             raise ValueError(f'Invalid restaurant candidates: {mid}')
         anchor = place_lookup[slot['anchor']]
         if slot['city'] not in {'rome', 'naples', 'pompeii', 'civita'} or anchor['properties']['region'] != slot['city']:
             raise ValueError(f'Invalid meal anchor: {mid}')
         for rid in ids:
-            restaurant = catalog[rid]
+            restaurant = all_restaurants[rid]
             if restaurant['city'] != slot['city']:
                 raise ValueError(f'Restaurant city differs from meal: {mid}/{rid}')
-        meals.append(dict(slot, coordinates=anchor['geometry']['coordinates'], candidates=[dict(catalog[rid], id=rid) for rid in ids], checked=meal_source['checked']))
+        meals.append(dict(slot, coordinates=anchor['geometry']['coordinates'], candidates=[dict(all_restaurants[rid], id=rid) for rid in ids], checked=slot.get('checked', meal_source['checked'])))
     if len(refs) != len(seen) or {mid for mid, _ in refs} != seen:
         raise ValueError('Meal data and itinerary references differ')
     return dict(days=days, places=places, walks=walks, meals=meals, restaurantRecommendations=restaurant_recommendations)

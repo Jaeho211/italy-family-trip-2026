@@ -31,3 +31,10 @@
 - **공식 매장 안내:** [DONTS 매장](https://dontsofficial.com/store)은 연중 365일, 12:00~02:00 영업이라고 안내한다. [공식 메뉴](https://dontsofficial.com/menu): 스매시버거 €6.90~9.50, 세트 약 €14~16(12/31 조사 기준). 신정 별도 할증·당일 메뉴는 미확인.
 - **경로 추정:** 자니콜로 전망대(가리발디 기마상, 41.89146/12.46077; [위치 자료](https://mapcarta.com/W86251603)) → DONTS 도보 약 1.1km·13분 → 비토리아노(Piazza Venezia, [로마 관광청](https://www.turismoroma.it/en/places/monument-vittorio-emanuele-ii-vittoriano)) 도보 약 1.8km·22분. 지도 경로 산정값이며 식사·대기시간은 제외된다. 12:35 식당 출발 목표로 13:00 비토리아노 방문 유지. [간편 길찾기](https://www.google.com/maps/dir/?api=1&origin=DONTS+Trastevere+Via+di+San+Cosimato+4+Roma&destination=Vittoriano+Piazza+Venezia+Roma&travelmode=walking).
 - **확인일:** 2026-12-31 · **재확인:** 1/1 방문 직전(영업, 가격, 도보 경로).
+
+## 1/1 공연 후 저녁
+
+- **공식 확인:** [Virginiae 1/1 안내](https://ristorantevirginiae.it/primo-gennaio-roma-cosa-e-aperto/) · [연말연시 안내](https://ristorantevirginiae.it/capodanno/) · [마지막 주문 안내](https://ristorantevirginiae.it/contatti/): 1/1 저녁 영업, 평소 메뉴. 18:30~22:00(마지막 주문). Via di Parione 41, Piazza Navona 근처.
+- **공식 확인:** [Ginepro Trastevere](https://gineprotrastevere.it/): 공휴일 포함 매일 10:00~02:00, Via di Ponte Sisto 76. 피자·로마식 파스타·해산물. 신정 당일 메뉴·가격 및 주방 마감 시각은 미확인.
+- **실행 결론:** 20:30 전후 Virginiae 우선, Ginepro 대안. Cantina e Cucina·4 Fiumi의 1/1 저녁 별도 공지를 확인하지 못해 해당 날짜 후보에서 제외. 좌석 확보·예약은 하지 않음.
+- **확인일:** 2026-12-31 · **재확인:** 2027-01-01 공연 전 또는 식당 방문 전(좌석·영업·가격).

@@ -205,11 +205,13 @@
         "식사"
       ],
       "menu": "까르보나라 · 카초 에 페페 · 살팀보카",
-      "reason": "나보나 광장 주변에서 로마 전통 요리를 맛보기 좋아요.",
-      "source": "https://ristorantevirginiae.it/en/",
+      "reason": "나보나 광장 근처. 1/1 저녁 영업과 평소 메뉴 제공을 공식 공지로 확인했어요. 당일 좌석은 미확인입니다.",
+      "source": "https://ristorantevirginiae.it/primo-gennaio-roma-cosa-e-aperto/",
       "sourceType": "official",
       "city": "rome",
-      "area": "나보나·판테온"
+      "area": "나보나·판테온",
+      "hours": "1/1 저녁 18:30~22:00(마지막 주문 22:00) · 12/31 공식 확인",
+      "checked": "2026-12-31"
     },
     "fiumi": {
       "name": "Ristorante Pizzeria 4 Fiumi",
@@ -538,16 +540,16 @@
       "id": "0101-dinner",
       "date": "2027-01-01",
       "meal": "저녁",
-      "area": "나보나·판테온",
+      "area": "나보나·시스토 다리",
       "time": "20:30 전후",
-      "context": "Teatro Valle 공연 후 · 신정 영업·마감 시각 확인",
+      "context": "Teatro Valle 공연 후 · 신정 저녁 영업이 공식 확인된 두 곳(12/31) · Virginiae 우선, Ginepro 대안 · 좌석 미확인",
       "city": "rome",
       "anchor": 40,
       "candidates": [
-        "cantina",
         "virginiae",
-        "fiumi"
-      ]
+        "ginepro-trastevere"
+      ],
+      "checked": "2026-12-31"
     },
     {
       "id": "0102-lunch",
@@ -645,6 +647,23 @@
       "source": "https://foodmediashow.it/mamma-coreana/",
       "sourceType": "secondary",
       "checked": "2026-12-28"
+    },
+    "ginepro-trastevere": {
+      "name": "Ginepro Trastevere",
+      "address": "Via di Ponte Sisto 76, Roma, Italy",
+      "city": "rome",
+      "area": "트라스테베레·시스토 다리",
+      "categories": [
+        "피자",
+        "파스타",
+        "식사"
+      ],
+      "menu": "로마식 파스타 · 피자 · 해산물",
+      "reason": "시스토 다리 건너편의 대안이에요. 공식 홈페이지에서 신정 등 공휴일에도 영업한다고 안내해요. 당일 좌석과 메뉴·할증은 미확인입니다.",
+      "hours": "공휴일 포함 매일 10:00~다음 날 02:00 · 12/31 공식 확인",
+      "source": "https://gineprotrastevere.it/",
+      "sourceType": "official",
+      "checked": "2026-12-31"
     }
   }
 }

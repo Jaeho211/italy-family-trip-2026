@@ -88,6 +88,11 @@ class BuildDataTest(unittest.TestCase):
         self.assertNotIn('1230-lunch', meals)
         self.assertFalse({'1231-lunch', '1231-dinner'} & set(meals))
         self.assertEqual(meals['0102-lunch']['time'], '12:10~13:00')
+        dinner = meals['0101-dinner']
+        self.assertEqual(dinner['checked'], '2026-12-31')
+        self.assertEqual([r['id'] for r in dinner['candidates']], ['virginiae', 'ginepro-trastevere'])
+        self.assertTrue(all('12/31 공식 확인' in r['hours'] for r in dinner['candidates']))
+        self.assertTrue(all(r['sourceType'] == 'official' for r in dinner['candidates']))
 
     def test_independent_restaurant_catalog(self):
         data = build_data(ROOT)
@@ -106,7 +111,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('햄버거', by_id['donts-trastevere']['categories'])
         self.assertEqual(by_id['donts-trastevere']['checked'], '2026-12-31')
         active_ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
-        self.assertFalse(active_ids & set(source['additionalRestaurants']))
+        self.assertEqual(active_ids & set(source['additionalRestaurants']), {'ginepro-trastevere'})
         self.assertIn('sorbillo', ids - active_ids)  # Completed-day candidates stay independently searchable.
 
     def test_meal_photo_registry(self):

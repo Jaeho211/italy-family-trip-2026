@@ -260,7 +260,7 @@
     <li>17:00 카페·간식</li>
     <li data-place-ids="41">17:35 Teatro Valle 앞에서 줄과 입장 방법 확인</li>
     <li data-place-ids="41"><strong>18:15 Teatro Valle 도착 → 19:00~20:15 《Dialoghi sinfonici》</strong> · 오케스트라 연주와 지휘자의 해설, 관객 문답(이탈리아어). 무료 선착순</li>
-    <li data-meal-id="0101-dinner" data-place-ids="40,7">20:30 전후 나보나 주변 저녁 → 숙소 복귀 및 귀국 짐 정리</li>
+    <li data-meal-id="0101-dinner" data-place-ids="40,7">20:30 전후 저녁 · 신정 영업 확인: Virginiae 우선(18:30~22:00) / Ginepro 대안(10:00~02:00) → 숙소 복귀 및 귀국 짐 정리</li>
   </ul>
   <details class="day-details">
     <summary>통합권·신정 운영 안내</summary>
