@@ -243,10 +243,10 @@
 </div>
 
 <div class="day-card" id="day-0101">
-  <h3>1월 1일 금요일 · 핀초·포폴로 광장과 고대 로마</h3>
+  <h3>1월 1일 금요일 · 핀초·고대 로마와 Teatro Valle</h3>
   <p class="day-card__meta">10일차 · 로마 5/5박</p>
   <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span><span class="status recheck">날씨·교통통제 확인</span>
-  <p class="route">숙소 → Pincio → Piazza del Popolo → Piazza di Spagna → 점심 → Palatine Hill → Roman Forum → Piazza del Campidoglio → Vittoriano → 나보나 저녁 → 숙소</p>
+  <p class="route">숙소 → Pincio → Piazza del Popolo → Piazza di Spagna → 점심 → Palatine Hill → Roman Forum → Piazza del Campidoglio → Vittoriano → Teatro Valle → 나보나 저녁 → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>방문 전 · 통합권과 전원 여권 지참, 1/2 비 예보와 이동시간 재확인. 저녁에 귀국 짐 정리.</li>
   </ul>
@@ -260,7 +260,9 @@
     <li data-place-ids="230,220"><strong>14:15~15:50 팔라티노 언덕 → 포로 로마노</strong> · 다음 날 14:15 콜로세움 예약의 24h 통합권 사용. 14:15 전에 입장하지 않으며, 신정 16:30 폐장(마지막 입장 15:30)</li>
     <li data-place-ids="240">16:00~16:20 캄피돌리오 언덕 · 미켈란젤로 광장과 뒤편 포로 로마노 전망(무료)</li>
     <li data-place-ids="250"><strong>16:30~17:15 비토리아노 전망대</strong> · 16:45쯤 일몰. 신정 특별 개장 09:30~17:30, 마지막 입장 16:45</li>
-    <li data-meal-id="0101-dinner" data-place-ids="40,7">18:00 전후 나보나 주변 저녁 → 숙소 복귀 및 귀국 짐 정리</li>
+    <li data-place-ids="41">17:35 Teatro Valle 앞에서 줄과 입장 방법 확인 → 근처에서 간식</li>
+    <li data-place-ids="41"><strong>18:15 Teatro Valle 도착 → 19:00~20:15 《Dialoghi sinfonici》</strong> · 오케스트라 연주와 지휘자의 해설, 관객 문답(이탈리아어). 무료 선착순이며 자리가 없으면 바로 저녁으로 이동</li>
+    <li data-meal-id="0101-dinner" data-place-ids="40,7">20:30 전후 나보나 주변 저녁 → 숙소 복귀 및 귀국 짐 정리</li>
   </ul>
   <details class="day-details">
     <summary>통합권·신정 운영 안내</summary>
@@ -269,9 +271,10 @@
       <li>1/1 특별 개장 08:30~16:30(마지막 입장 15:30). 일부 특별 관람 구역은 휴관합니다.</li>
       <li>Rome Parade는 15:30~18:30 포폴로·스페인 광장·코르소 거리 등을 지나며, 도로 통제로 이동이 어려울 수 있어요. 퍼레이드 구경은 일정에서 제외합니다.</li>
       <li>스페인 광장 음악회는 12:00 시작하며 끝나는 시각은 안내에 없어요. 12:30까지 보고 점심으로 이동해요(12/31 확인, 프로그램 변경 가능).</li>
+      <li>Teatro Valle(Via del Teatro Valle 21) 공연은 약 75분이며 좌석이 찰 때까지 무료입장이에요(12/31 확인). 줄 서기·입장 시작 시각과 별도 표 배부 여부는 안내에 없어 현장에서 확인해요(검증 필요).</li>
       <li>비토리아노와 베네치아 궁전은 1/1 09:30~17:30 특별 개장, 마지막 입장 16:45(12/31 확인). 전망대는 유료이며 요금과 당일 운영은 현장에서 확인해요.</li>
     </ul>
-    <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a> · <a href="https://vive.cultura.gov.it/it/info-e-orari-3" target="_blank" rel="noopener">비토리아노 신정 개장</a> · <a href="https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/" target="_blank" rel="noopener">스페인 광장 음악회(Roma Capodarte)</a></p>
+    <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a> · <a href="https://vive.cultura.gov.it/it/info-e-orari-3" target="_blank" rel="noopener">비토리아노 신정 개장</a> · <a href="https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/" target="_blank" rel="noopener">스페인 광장 음악회(Roma Capodarte)</a> · <a href="https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/roma-capodarte-2027/" target="_blank" rel="noopener">Teatro Valle 공연</a></p>
   </details>
 </div>
 
@@ -313,5 +316,5 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·볼세나·오르비에토 렌터카 일정을 다시 판단합니다.
-- 12월 31일 23:40 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일은 포로·팔라티노를 우선하고, 늦어지면 캄피돌리오를 줄여 비토리아노 마지막 입장(16:45)을 지킵니다.
+- 12월 31일 23:40 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일은 포로·팔라티노를 우선하고, 늦어지면 캄피돌리오를 줄여 비토리아노 마지막 입장(16:45)을 지킵니다. Teatro Valle 공연에 자리가 없으면 나보나 저녁을 앞당깁니다.
 - 1월 2일 비가 예상되어 포로·팔라티노를 1/1로 이동합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 테르미니역에서 16:35~16:50 공항 열차를 타는 것을 우선합니다.

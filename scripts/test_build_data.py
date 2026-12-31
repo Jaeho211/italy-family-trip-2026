@@ -29,6 +29,8 @@ class BuildDataTest(unittest.TestCase):
         self.assertTrue({42, 44, 46} <= set(eve['places']))
         self.assertEqual(eve['placePriorities']['46'], 'optional')
         self.assertTrue({240, 250} <= set(newyear['places']))
+        self.assertTrue(any('12:00' in step['text'] and 60 in step['places'] for step in newyear['steps']))
+        self.assertTrue(any('19:00' in step['text'] and 41 in step['places'] for step in newyear['steps']))
         self.assertFalse({220, 230} & set(departure['places']))
         self.assertIn(210, departure['places'])
         self.assertTrue(any('14:15' in step['text'] and {220, 230} <= set(step['places'])

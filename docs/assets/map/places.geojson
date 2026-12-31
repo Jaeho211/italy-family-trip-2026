@@ -522,7 +522,7 @@
         "dates": [
           "12/30 저녁 방문 완료",
           "12/31 23:40 가족 새해맞이",
-          "1/1 저녁"
+          "1/1 20:30 전후 저녁"
         ],
         "note": "12/30 저녁 방문 · 12/31 자정 새해맞이(공식 카운트다운 미확인, 안전 상황에 따라 숙소로 전환)",
         "googleQuery": "Piazza Navona Rome",
@@ -533,6 +533,31 @@
         "coordinates": [
           12.47307,
           41.89916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Teatro Valle",
+        "description": "1727년에 문을 연 극장으로, 객석을 다섯 층으로 두른 박스석이 볼거리예요. 복원을 마치고 2026년 10월에 다시 열었어요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 18:15 도착 · 19:00 공연"
+        ],
+        "note": "《Dialoghi sinfonici》 약 75분 · 무료 선착순, 입장 시작 시각은 현장 확인",
+        "googleQuery": "Teatro Valle Franca Valeri Via del Teatro Valle 21 Roma",
+        "sort": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.475045,
+          41.897157
         ]
       }
     },

@@ -7,3 +7,15 @@
 - **추론:** Rome Parade 교통통제는 15:30부터라 정오 음악회와 12:30 점심 이동에는 영향이 적을 것으로 본다.
 - **미확인:** 끝나는 시각과 좌석·관람 구역. 12:30에 점심으로 이동한다.
 - **확인일:** 2026-12-31 · **재확인:** 1/1 오전 날씨와 장소 변경 여부
+
+## Teatro Valle 《Dialoghi sinfonici》(일정 반영)
+
+- **사용자 결정:** 극장 내부 관람을 위해 19:00 공연을 선택한다.
+- **공식 사실:** [Teatro di Roma 공연 안내](https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/roma-capodarte-2027/): 1/1 19:00 Teatro Valle, 약 75분. Europa InCanto 오케스트라, 지휘 Germano Neri. 좌석이 찰 때까지 무료. 연주와 해설, 관객 질문을 섞은 참여형 공연이며 곡목은 브람스 헝가리 무곡 5번, 생상스 〈백조〉, 모차르트 세레나데 13번, 바흐 〈G선상의 아리아〉, 폰키엘리 〈시간의 춤〉, 코언 〈Hallelujah〉, 로시니 타란텔라다.
+- **공식 사실:** [Turismo Roma 극장 안내](https://turismoroma.it/it/luoghi/teatro-valle-franca-valeri-teatro-di-roma): 주소 Via del Teatro Valle 21. 지도 좌표도 이 페이지의 값을 쓴다.
+- **보도:** 다른 매체는 공연 시간을 약 90분으로 적었다([CiranoPost](https://www.ciranopost.com/2026/12/30/roma-capodanno-tra-teatro-e-musica-due-spettacoli-gratuiti-allindia-e-al-valle/)). 저녁은 20:30 전후로 잡는다.
+- **2차 자료:** 좌석 수 678석([Teatro.it](https://www.teatro.it/teatri/valle-roma-cartellone)). 재개관 뒤 공식 좌석 수는 확인하지 못했다.
+- **추론:** 비토리아노 → 극장 도보 약 15분, 극장 → 숙소 약 7분은 지도 거리로 어림했다. 18:15 도착은 공식 권장이 아니라 네 명이 함께 앉기 위한 여유다. 해설 언어는 이탈리아어로 본다.
+- **미확인:** 입장 시작 시각, 표 배부 여부, 어린이 연령 제한. 예약이 필요하다는 안내는 찾지 못했다.
+- **비교 후 제외:** 브라스키 궁전 Quartetto Devienne 16:00·18:00(약 35분, 무료 선착순).
+- **확인일:** 2026-12-31 · **재확인:** 1/1 17:35 극장 앞
