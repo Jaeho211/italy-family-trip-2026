@@ -23,7 +23,10 @@ class BuildDataTest(unittest.TestCase):
     def test_final_rome_plan(self):
         days = {d['date']: d for d in build_data(ROOT)['days']}
         eve, newyear, departure = [days[d] for d in ('2026-12-31', '2027-01-01', '2027-01-02')]
-        self.assertIn('23:40', ' '.join(eve['items']))
+        self.assertIn('판테온에서 카운트다운', ' '.join(eve['items']))
+        self.assertNotIn('예정', ' '.join(eve['items']))
+        self.assertEqual(eve['steps'][-1]['places'], [30])
+        self.assertNotIn(40, eve['places'])
         self.assertEqual({41, 42, 44, 46, 47, 48, 210, 220, 240, 250, 251, 252}, set(newyear['places']))
         self.assertFalse({42, 44, 46, 62, 64} & set(eve['places']))
         self.assertFalse({60, 62, 64} & set(newyear['places']))
@@ -36,8 +39,8 @@ class BuildDataTest(unittest.TestCase):
         monti = next(i for i, step in enumerate(eve['steps']) if 61 in step['places'])
         self.assertEqual(monti, spanish_steps + 1)
         self.assertIn('내부를 관람', eve['steps'][monti]['text'])
-        self.assertFalse(eve['done'])  # Countdown is still planned.
-        for phrase in ("Molly's Garden", 'Legami', '보르게세 공원', '자전거 반납', 'Trentaquattro Roma', '예정'):
+        self.assertTrue(eve['done'])
+        for phrase in ("Molly's Garden", 'Legami', '보르게세 공원', '자전거 반납', 'Trentaquattro Roma'):
             self.assertIn(phrase, ' '.join(eve['items']))
         self.assertFalse(any('mealId' in step for step in eve['steps']))
         self.assertTrue(newyear['done'])
@@ -82,7 +85,7 @@ class BuildDataTest(unittest.TestCase):
 
     def test_day_reminders(self):
         days = build_data(ROOT)["days"]
-        self.assertEqual(sum(len(day["reminders"]) for day in days), 4)
+        self.assertEqual(sum(len(day["reminders"]) for day in days), 3)
         self.assertTrue(all(len(day["reminders"]) <= 3 for day in days))
 
     def test_meal_recommendations(self):
@@ -154,7 +157,7 @@ class BuildDataTest(unittest.TestCase):
         """Visited days hold a record only; incomplete days can remain unconfirmed."""
         data = build_data(ROOT)
         states = [d['done'] for d in data['days']]
-        self.assertEqual(states, [True] * 8 + [False, True, False])  # 12/31 countdown is unconfirmed.
+        self.assertEqual(states, [True] * 10 + [False])
         done = [d for d in data['days'] if d['done']]
         dates = {d['date'] for d in done}
         self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
@@ -164,10 +167,11 @@ class BuildDataTest(unittest.TestCase):
             for step in day['steps']:
                 self.assertEqual(step['priority'], 'main')
                 self.assertNotIn('mealId', step)
-                if day['date'] == '2027-01-01':
+                if day['date'] in ('2026-12-31', '2027-01-01'):
                     # Confirmed restaurant map links are part of the record, not navigation plans.
                     for link in step.get('nav', []):
-                        self.assertIn(link['url'], ('https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6'))
+                        self.assertIn(link['url'], ('https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6',
+                                                    'https://www.google.com/maps/search/?api=1&query=Trentaquattro+Roma+Navona+Via+della+Pace+26'))
                 else:
                     self.assertNotIn('nav', step)
                     self.assertRegex(step['text'], r'^\d{2}:\d0')  # Times are rounded to ten minutes.

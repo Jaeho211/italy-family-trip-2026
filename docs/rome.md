@@ -26,14 +26,13 @@
 
 07:50쯤 숙소를 나서 테르미니역에서 렌터카를 수령했습니다. 치비타 디 바뇨레조를 둘러보고 Il Pozzo dei Desideri에서 점심을 먹은 뒤 볼세나 호수와 오르비에토 두오모·성 패트릭 우물을 관람했습니다. 주유 후 19:10쯤 렌터카를 반납하고 19:40~20:30 한식당 가인(Gainn)에서 저녁을 먹었습니다. 버스와 도보로 이동해 숙소 직전에 폼피(Pompi)에서 젤라또를 먹고 21:30쯤 숙소에 도착했습니다. 저녁에는 나보나 광장에도 다녀왔습니다. [이날 한 일](itinerary.md#day-1230) · [근교 당일치기](day-trips.md)
 
-## 12월 31일 · 트레비·보르게세 공원과 나보나 새해맞이
+## 12월 31일 · 트레비·보르게세 공원과 판테온 새해맞이
 
-<span class="status done">낮 일정·저녁 식사 기록 완료</span><span class="status confirmed">23:40 나보나 광장 새해맞이 예정</span>
+<span class="status done">다녀왔어요</span>
 
-Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산티 빈첸초 에 아나스타시오 성당(Santi Vincenzo e Anastasio a Trevi) 내부, 스페인 광장·계단과 트리니타 데이 몬티 성당(Trinità dei Monti) 내부를 둘러봤습니다. Legami 매장에서 쇼핑하고 보르게세 공원에서 자전거를 탔습니다. We Run Rome 마라톤 도로 통제로 자전거 반납이 늦어졌습니다. 리나센테 백화점에는 가지 않았고 점심은 먹지 않았습니다. 저녁은 Trentaquattro Roma · Navona에서 먹었습니다. 캄포 데 피오리, 트라스테베레, 자니콜로 언덕·파올라 분수는 방문하지 않아 1/1 오전으로 옮겼습니다. 개별 시각은 미확인입니다.
+Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산티 빈첸초 에 아나스타시오 성당(Santi Vincenzo e Anastasio a Trevi) 내부, 스페인 광장·계단과 트리니타 데이 몬티 성당(Trinità dei Monti) 내부를 둘러봤습니다. Legami 매장에서 쇼핑하고 보르게세 공원에서 자전거를 탔습니다. We Run Rome 마라톤 도로 통제로 자전거 반납이 늦어졌습니다. 리나센테 백화점에는 가지 않았고 점심은 먹지 않았습니다. 저녁은 Trentaquattro Roma · Navona에서 먹었습니다. 캄포 데 피오리, 트라스테베레, 자니콜로 언덕·파올라 분수는 방문하지 않아 1/1 오전으로 옮겼습니다. 자정에는 판테온에서 카운트다운을 보며 새해를 맞이했습니다. 그 밖의 개별 시각은 미확인입니다.
 
-- **23:40 예정 · 나보나 광장으로 도보 이동 → 00:00 가족과 새해맞이 → 00:15 전후 숙소 복귀 예정.** 공식 카운트다운·전광판은 미확인. [나보나 축제](https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page){ target="_blank" rel="noopener" } · [폭죽 조례](https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page){ target="_blank" rel="noopener" } (12/30 확인).
-- [이날 일정](itinerary.md#day-1231)
+- [이날 한 일](itinerary.md#day-1231)
 
 ## 1월 1일 · 트라스테베레·고대 로마와 Teatro Valle 음악회
 

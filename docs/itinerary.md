@@ -209,14 +209,11 @@
   </details>
 </div>
 
-<div class="day-card" id="day-1231">
-  <h3>12월 31일 목요일 · 트레비·보르게세 공원과 나보나 새해맞이</h3>
+<div class="day-card" id="day-1231" data-state="done">
+  <h3>12월 31일 목요일 · 트레비·보르게세 공원과 판테온 새해맞이</h3>
   <p class="day-card__meta">9일차 · 로마 4/5박</p>
-  <span class="status done">낮 일정·저녁 식사 기록 완료</span><span class="status confirmed">23:40 나보나 광장 새해맞이 예정</span>
-  <p class="route">Molly's Garden → Trevi Fountain → Santi Vincenzo e Anastasio → Spanish Steps → Trinità dei Monti → Legami → Villa Borghese → Trentaquattro Roma · Navona → Piazza Navona(예정)</p>
-  <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>밤 외출 전 · 휴대폰 충전과 따뜻한 옷 준비, 광장 인파·폭죽 확인.</li>
-  </ul>
+  <span class="status done">다녀왔어요</span>
+  <p class="route">Molly's Garden → Trevi Fountain → Santi Vincenzo e Anastasio → Spanish Steps → Trinità dei Monti → Legami → Villa Borghese → Trentaquattro Roma · Navona → Pantheon 카운트다운 → 숙소</p>
   <ul>
     <li>오전 Molly's Garden에서 브런치를 먹었어요.</li>
     <li data-place-ids="50">오전 트레비 분수를 둘러봤어요.</li>
@@ -226,17 +223,16 @@
     <li>정오 무렵 Legami 매장에서 쇼핑했어요. 리나센테 백화점에는 가지 않았고 점심은 먹지 않았어요.</li>
     <li data-place-ids="65">오후 보르게세 공원에서 자전거를 탔어요. We Run Rome 마라톤 도로 통제로 자전거 반납이 늦어졌어요.</li>
     <li>저녁 Trentaquattro Roma · Navona(Via della Pace 26)에서 식사했어요. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Trentaquattro+Roma+Navona+Via+della+Pace+26" target="_blank" rel="noopener">저녁 식당</a></li>
-    <li data-place-ids="40"><strong>23:40 예정 · 나보나 광장으로 도보 이동 → 00:00 가족과 2027년 새해맞이</strong> · 공식 카운트다운과 전광판 확인은 되지 않았어요.</li>
-    <li data-place-ids="7">00:15 전후 숙소 복귀 예정</li>
+    <li data-place-ids="30">00:00 판테온에서 카운트다운을 보며 2027년 새해를 맞이했어요.</li>
   </ul>
   <details class="day-details">
-    <summary>건너뛴 곳과 연말 행사 안내</summary>
+    <summary>계획과 달라진 점</summary>
     <ul>
       <li>캄포 데 피오리, 트라스테베레, 자니콜로 언덕·파올라 분수는 방문하지 않았어요. 1/1 오전 일정으로 옮겼어요.</li>
-      <li>낮 일정과 저녁 식사는 실제 방문 기록이며 개별 방문 시각은 미확인입니다. 나보나 새해맞이는 아직 예정입니다.</li>
+      <li>새해맞이 장소는 계획했던 나보나 광장이 아니라 판테온이었어요.</li>
+      <li>자정 카운트다운 외 개별 방문 시각은 미확인이에요. 지도 선은 방문 장소를 이은 표시용 경로예요.</li>
     </ul>
-    <p>나보나 마켓은 12/5~1/6 운영하지만 광장 공식 자정 행사와 시계는 확인되지 않았어요. 로마시 폭죽 제한 조례는 12/31~1/6 적용되며 실제 현장에는 폭죽이 있을 수 있어요.</p>
-    <p><a href="https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page" target="_blank" rel="noopener">나보나 축제</a> · <a href="https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page" target="_blank" rel="noopener">폭죽 제한 조례</a> · <a href="https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/" target="_blank" rel="noopener">We Run Rome 통제</a></p>
+    <p><a href="https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/" target="_blank" rel="noopener">We Run Rome 통제</a></p>
   </details>
 </div>
 
@@ -314,5 +310,5 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·볼세나·오르비에토 렌터카 일정을 다시 판단합니다.
-- 12월 31일 23:40 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일 Teatro Valle 공연은 관람했고, 포로 로마노는 외부에서만 봤고 팔라티노에는 가지 않았습니다.
+- 12월 31일 자정은 판테온에서 카운트다운을 보며 맞이했습니다. 1월 1일 Teatro Valle 공연은 관람했고, 포로 로마노는 외부에서만 봤고 팔라티노에는 가지 않았습니다.
 - 포로·팔라티노 내부를 1월 2일 오전 박물관 대신 볼지는 날씨와 개장 시간을 확인한 뒤 정합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 테르미니역에서 16:35~16:50 공항 열차를 타는 것을 우선합니다.
