@@ -51,6 +51,9 @@ class BuildDataTest(unittest.TestCase):
         for phrase in ('캄포 데 피오리', '산타 마리아 성당', 'Tonnarello', '파올라 분수', '산 판크라치오', '자니콜로 전망대', '캄피돌리오', '비토리아노', '포로 로마노', '트라야누스 시장', '포리 임페리알리', '콜로세움 외부', 'Pizza Forum'):
             self.assertIn(phrase, ' '.join(newyear['items']))
         self.assertNotIn(260, departure['places'])
+        self.assertNotIn('박물관', departure['subtitle'])
+        for phrase in ('16:00~17:00', 'FAO Schwarz', 'Borri Books', 'Terrazza Termini'):
+            self.assertIn(phrase, ' '.join(departure['items']))
         self.assertFalse(any('DONTS' in step['text'] for step in newyear['steps']))
         self.assertEqual([n['url'] for step in newyear['steps'] for n in step.get('nav', [])], ['https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6'])
         concert = next(step for step in newyear['steps'] if 41 in step['places'])

@@ -162,3 +162,9 @@
 - 식당 후기: [Fuorinorma](https://www.tripadvisor.com/Restaurant_Review-g187791-d12729060-Reviews-Fuorinorma-Rome_Lazio.html), Via dei Serpenti 178, 작은 파니니 가게, 주문이 빠르다는 후기와 좌석 제한 있음. [La Fraschetta Der Panino](https://www.tripadvisor.com/Restaurant_Review-g187791-d26691022-Reviews-La_Fraschetta_Der_Panino-Rome_Lazio.html), Via Cavour 284/286, 여러 메뉴와 좌석 이용 후기. 토요일 일반 영업시간은 업체 목록의 10:30~22:30 및 08:30~23:30이며 1/2 예외 영업 및 실내 좌석 미확인. 콜로세움 도보 약 5~8분은 대략적인 추정.
 - 저녁: [Mercato Centrale Roma](https://www.mercatocentrale.com/rome/artisans/) 역내 푸드홀을 우선 검토. 항공편에 지장 없도록 대기 시 포장 또는 공항 식사.
 - 확인일: 2027-01-01 · 재확인: 1/2 아침 기상·유적 운영, 점심 당일 영업 및 대기.
+
+## 2027-01-01 · 테르미니역 실내 쇼핑
+
+- 사용자 결정: 콜로세움 관람 후 역으로 돌아와 16:00~17:00 장난감·문구 쇼핑, 카페 휴식.
+- 역 상업시설의 공식 안내: [FAO Schwarz](https://www.gsretail.it/en/store/fao-schwarz-roma-termini)는 승강장 층 상가 08:00~21:00, [Borri Books](https://www.gsretail.it/en/store/borri-books-roma-termini)는 승강장 층 Piazza dei Cinquecento 중앙 홀 10:00~22:00, [역 상점 목록](https://www.gsretail.it/en/shops/roma-termini)은 지하 상가 등도 안내한다. Terrazza Termini는 지상 1층 식음료 공간.
+- 확인일: 2027-01-01 · 재확인: 1/2 당일 매장 영업·카페 좌석 및 열차 운행. 쇼핑은 시간 여유에 따라 단축.

@@ -211,7 +211,7 @@
     <li data-place-ids="220,230">11:40~13:00 포로 로마노·팔라티노 언덕 내부 관람 · 같은 24h 통합권으로 통합 구역 1회 입장. 개장·현장 안전 확인 후 핵심 유적 중심으로 둘러봐요.</li>
     <li data-meal-id="0102-lunch">13:00~13:35 몬티에서 간단한 점심 · 파니니 Fuorinorma 우선, 앉을 자리가 없으면 La Fraschetta Der Panino 검토. 대기 길면 포장 또는 관람 뒤 식사 · 13:45까지 콜로세움 입구 도착</li>
     <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
-    <li data-place-ids="4">15:45 전후 지하철 B선으로 테르미니역 복귀 · 역 주변에서 휴식</li>
+    <li data-place-ids="4">15:45 전후 지하철 B선으로 테르미니역 복귀 · 16:00~17:00 역 안 쇼핑과 휴식: 지상층 상가 <a href="https://www.gsretail.it/en/store/fao-schwarz-roma-termini" target="_blank" rel="noopener">FAO Schwarz 장난감</a> → 중앙 홀 <a href="https://www.gsretail.it/en/store/borri-books-roma-termini" target="_blank" rel="noopener">Borri Books 서점</a> → 지상 1층(한국식 2층) Terrazza Termini 카페. 시간·체력에 따라 자유롭게 선택</li>
     <li>17:00~17:45 테르미니역에서 이른 저녁 식사 · Mercato Centrale Roma 푸드홀 우선 · 대기나 이동이 길어지면 포장 또는 공항에서 식사</li>
     <li data-place-ids="4">18:00 전후 KiPoint로 이동해 수령증 제시 · <strong>18:30까지 짐 수령 목표</strong> (대기 가능성 고려)</li>
     <li data-place-ids="4,3"><strong>18:50 전후 Leonardo Express로 FCO 이동 → 19:22 전후 도착 목표</strong> · 23·24번 승강장, 약 32분, 통상 15분 간격(1/1 공식 안내 확인 · 당일 열차 시각 및 운행 재확인). 짐을 먼저 찾으면 더 이른 열차 우선</li>
