@@ -786,3 +786,23 @@ p, li { line-height: 1.7; }
   .restaurant-recommendations .meal-toolbar a { width: auto; }
   .restaurant-grid .meal-actions a { flex: 1 1 30%; padding: 9px 5px; font-size: 12px; gap: 4px; white-space: nowrap; }
 }
+
+/* Field-readable route photographs for the combined Forum–Palatine visit. */
+.forum-walk-guide { margin: 20px 0 4px; padding-top: 16px; border-top: 1px solid var(--border); scroll-margin-top: 95px; }
+.forum-walk-guide h3 { font-size: 19px; line-height: 1.4; margin: 0 0 10px; }
+.forum-guide-alert { background: var(--warn-bg); color: var(--text); border-radius: 10px; padding: 10px 12px; font-size: 14px; line-height: 1.55; }
+.forum-guide-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.forum-guide-actions a, .forum-guide-map { display: inline-flex; align-items: center; gap: 5px; padding: 9px 10px; min-height: 42px; font-size: 13px; font-weight: 650; color: var(--accent-deep); text-decoration: none; border: 1px solid var(--border-strong); border-radius: 8px; }
+.forum-guide-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 0; }
+.forum-guide-list li { min-width: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.forum-guide-list figure { margin: 0; }
+.forum-guide-list figure a:first-child { display: block; }
+.forum-guide-list img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; background: var(--bg-deep); }
+.forum-guide-list figcaption { padding: 6px 10px 0; color: var(--muted); font-size: 11px; line-height: 1.4; }
+.forum-guide-list figcaption a { color: inherit; }
+.forum-guide-copy { padding: 10px; }
+.forum-guide-copy h4 { margin: 0 0 4px; font-size: 16px; line-height: 1.35; }
+.forum-guide-meta { color: var(--accent-deep); font-size: 12px; font-weight: 650; margin: 0 0 8px; }
+.forum-guide-copy p:not(.forum-guide-meta) { font-size: 14px; line-height: 1.6; margin-bottom: 8px; }
+.forum-guide-foot { font-size: 13px; line-height: 1.6; color: var(--muted); margin-top: 12px; }
+@media (max-width: 640px) { .forum-guide-list { grid-template-columns: minmax(0, 1fr); } .forum-walk-guide h3 { font-size: 17px; } }

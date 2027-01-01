@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import placePhotos from './place-photos.json';
 import dayPhotos from './day-photos.json';
+import forumGuide from './forum-guide.json';
 import PwaControls from './PwaControls';
 import MapPage from './MapPage';
 import DayTrack from './DayTrack';
@@ -379,6 +380,33 @@ function WalkCandidates({ day, data }: {day: TripDay; data: TripData}) {
     <p className="walks-note">거리는 OpenStreetMap 기반, 시간은 아이 걸음 기준 추정이에요.</p>
   </section>;
 }
+function ForumWalkGuide() {
+  return <section className="forum-walk-guide" id="forum-photo-guide" aria-labelledby="forum-guide-title">
+    <h3 id="forum-guide-title">사진으로 보는 포로 로마노·팔라티노 내부 동선</h3>
+    <p className="forum-guide-alert"><strong>한 번 입장해 두 곳을 관람해요.</strong> 밖으로 나오면 통합 구역 재입장이 불가하므로 둘 다 본 뒤 나와요. 강풍·폐쇄·현장 표지를 우선하고, 아래는 약 80분의 추천 순서예요.</p>
+    <div className="forum-guide-actions">
+      <a href="https://colosseo.it/en/how-to-get-here/" target="_blank" rel="noopener noreferrer">공식 입구 안내 <Icon name="external" size={14} /></a>
+      <a href="https://www.colosseo.it/sito/wp-content/uploads/2018/12/mappa_confini-1.pdf" target="_blank" rel="noopener noreferrer">공식 구역 지도(이전 판본·참고용) <Icon name="external" size={14} /></a>
+    </div>
+    <ol className="forum-guide-list">
+      {forumGuide.map((stop, index) => <li key={stop.file}>
+        <figure>
+          <a href={image(stop.file)} target="_blank" rel="noopener noreferrer" aria-label={stop.title + ' 사진 크게 보기'}>
+            <img src={image(stop.file)} alt={stop.alt} loading="lazy" decoding="async" />
+          </a>
+          <figcaption>{stop.alt} · <a href={stop.source} target="_blank" rel="noopener noreferrer">{stop.author}</a> / <a href={stop.licenseUrl} target="_blank" rel="noopener noreferrer">{stop.license}</a> · 축소</figcaption>
+        </figure>
+        <div className="forum-guide-copy">
+          <h4>{index + 1}. {stop.title}</h4>
+          <p className="forum-guide-meta">{stop.label} · {stop.duration}</p>
+          <p>{stop.description}</p>
+          {'map' in stop && stop.map && <a className="forum-guide-map" href={stop.map} target="_blank" rel="noopener noreferrer"><Icon name="pin" size={16} />입구 길찾기</a>}
+        </div>
+      </li>)}
+    </ol>
+    <p className="forum-guide-foot">13:00 전후 관람 종료 목표 · 13:45까지 콜로세움 Sperone Valadier 입구 도착 · 14:15 예약 입장. 동선과 출구 개방 여부는 당일 현장 안내에 따르세요.</p>
+  </section>;
+}
 function Steps({ day, data }: {day: TripDay; data: TripData}) {
   const lookup = new Map(data.places.map(place => [place.properties.sort, place.properties]));
   const mealLink = (step: TripStep) => {
@@ -464,6 +492,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
         const optional = step.priority !== 'main';
         const { time, rest } = splitTime(step.text);
         const kind = preview ? 'pin' : stepKind(step, day.lodging);
+        const showForumGuide = !day.done && day.date === '2027-01-02' && step.places.includes(220) && step.places.includes(230);
 
         if (preview) {
           const place = lookup.get(placeId!);
@@ -490,9 +519,10 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
           <div className="step-card">
             <p className="step-index">{String(index + 1).padStart(2, '0')}{time && <span className="time-chip">{time}</span>}{optional && <span className="optional-chip">선택·대안</span>}</p>
             <p className="step-text">{rest}</p>
-            {stripPhotos.has(index) && photoStrip(stripPhotos.get(index)!)}
+            {!showForumGuide && stripPhotos.has(index) && photoStrip(stripPhotos.get(index)!)}
             {placeIntros(introIds(step.places, index))}
             {navLinks(step)}
+            {showForumGuide && <ForumWalkGuide />}
             {docLink(step)}
             {placeLinks(step.places.filter(id => !stripPhotos.get(index)?.includes(id)))}
             {mealLink(step)}
@@ -536,6 +566,7 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
         <nav className="summary-actions" aria-label="이날 바로가기">
           {!day.track?.length && <a href={mapUrl(day.date)} className="primary"><Icon name="map" size={18} />이날 지도</a>}
           <a href="#steps" onClick={event => { event.preventDefault(); scrollToSection('steps'); }}><Icon name="down" size={18} />{day.done ? '한 일' : '이동 순서'}</a>
+          {!day.done && day.date === '2027-01-02' && day.steps.some(step => step.places.includes(220) && step.places.includes(230)) && <a href="#forum-photo-guide" onClick={event => { event.preventDefault(); scrollToSection('forum-photo-guide'); }}><Icon name="pin" size={18} />유적 사진 동선</a>}
           {day.reminders.length > 0 && <a href="#checks" onClick={event => { event.preventDefault(); scrollToSection('checks'); }}><Icon name="check" size={18} />확인사항</a>}
         </nav>
       </section>

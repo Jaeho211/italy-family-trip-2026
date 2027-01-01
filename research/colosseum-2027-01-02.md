@@ -175,3 +175,10 @@
 - [ATAC 노선도](https://www.atac.roma.it/docs/default-source/mappe-tpl/mappa-metropolitana-linea-b-b1.pdf): Termini → Cavour → Colosseo, Laurentina 방향.
 - 지도 번호는 사용자가 참고한 사진 기준이며 다른 공식 지도 판본에서는 번호가 다를 수 있어 입구 이름을 우선 확인한다. Colosseo역에서 티투스 개선문 방향까지 도보 약 5분은 추정. [포로 로마노 입구](https://www.google.com/maps/search/?api=1&query=Ingresso+Foro+Romano+Arco+di+Tito+Roma), [콜로세움 일반 입구](https://www.google.com/maps/search/?api=1&query=Ingresso+Colosseo+Sperone+Valadier+Roma).
 - 확인일: 2027-01-02 · 재확인: 당일 개방·별도 통제, 강풍 경보, 교통. 1/2 임시 폐쇄 여부는 공식 검색에서 확인되지 않았으므로 실제 운영은 현장에서 재확인한다.
+
+## 2027-01-02 · 내부 연결 관람 동선과 사진
+
+- [공식 티투스 개선문 안내](https://colosseo.it/en/marvels/arch-of-titus/)는 개선문이 팔라티노 오르막 Clivus Palatinus의 시작 지점에 있다고 설명. [공식 통합권](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/)은 포로 로마노·팔라티노 통합 구역 1회 입장. [구역 경계·입출구 지도(이전 판본)](https://www.colosseo.it/sito/wp-content/uploads/2018/12/mappa_confini-1.pdf)는 참고용이며 현재 통로 개방을 보장하지 않는다.
+- 권장 순서와 시간은 가족 관광을 위한 추정: 티투스 개선문 → 언덕 궁전 유적(경기장은 시간 조건부) → 포로 전망 → 포로 중심부·Via Sacra → 현장 개방 출구. 포로·팔라티노 내부 표지와 직원 안내가 우선이며 상세 통로 개방 미확인.
+- 사진 출처 및 저작권은 `web/PHOTO_CREDITS.md`와 `web/src/forum-guide.json`에 기록. 사진은 실제 유적의 모습이며 티투스 개선문 사진을 검표소 사진이라고 주장하지 않음.
+- 확인일: 2027-01-02 · 당일 강풍, 통제, 출구 운영 재확인.

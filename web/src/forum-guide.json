@@ -1,0 +1,56 @@
+[
+  {
+    "file": "titus-east",
+    "filename": "Roman Forum Arch of Titus 1.jpg",
+    "title": "티투스 개선문 쪽으로 입장",
+    "label": "Via Sacra / Arco di Tito",
+    "duration": "약 5~10분",
+    "alt": "콜로세움 방향에서 바라본 티투스 개선문의 동쪽 정면",
+    "description": "Colosseo역에서 포로 로마노 방향 Via Sacra로 이동해 Arco di Tito 입구에서 QR을 제시해요. 사진은 개선문 외관으로, 검표 게이트 자체를 찍은 사진은 아니에요. 입구 표지와 직원 안내를 따라요.",
+    "map": "https://www.google.com/maps/search/?api=1&query=Ingresso+Foro+Romano+Arco+di+Tito+Roma",
+    "author": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_Forum_Arch_of_Titus_1.jpg"
+  },
+  {
+    "file": "palatine-stadium",
+    "filename": "Domus augustana - stadium.jpg",
+    "title": "팔라티노 언덕으로 올라가기",
+    "label": "Clivus Palatinus · Stadio Palatino",
+    "duration": "약 20~25분",
+    "alt": "팔라티노 황제 궁전의 길쭉한 경기장 유적",
+    "description": "티투스 개선문 가까이에서 Clivus Palatinus(언덕 오르는 길)와 Palatino 표지를 따라 궁전 유적 쪽으로 올라가요. 사진의 긴 경기장은 Domus Augustana의 일부예요. 시간이 부족하면 경기장까지 깊게 가지 말고 전망으로 이동해요.",
+    "author": "Cassius Ahenobarbus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Domus_augustana_-_stadium.jpg"
+  },
+  {
+    "file": "forum-palatine-view",
+    "filename": "Roman Forum from Palatine Hill 9-9-16.jpg",
+    "title": "언덕에서 포로 로마노 내려다보기",
+    "label": "포로 로마노 방향 전망",
+    "duration": "약 10분",
+    "alt": "팔라티노 언덕에서 내려다본 포로 로마노 전경과 오른쪽 콜로세움",
+    "description": "포로 로마노를 내려다보는 전망 지점에서 전체 구조를 확인해요. 사진의 왼쪽이 셉티미우스 세베루스 개선문 방향, 오른쪽이 콜로세움 방향이에요. Foro Romano 표지를 따라 내부 연결 통로로 내려가요.",
+    "author": "Chalaph",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_Forum_from_Palatine_Hill_9-9-16.jpg"
+  },
+  {
+    "file": "forum-arch",
+    "filename": "Forum Romanum through Arch of Septimius Severus Forum Romanum Rome.jpg",
+    "existing": true,
+    "title": "포로 로마노 중심 유적 관람 후 나오기",
+    "label": "Via Sacra · Arco di Settimio Severo",
+    "duration": "약 25~30분",
+    "alt": "셉티미우스 세베루스 개선문 너머로 보이는 포로 로마노 유적",
+    "description": "포로 로마노 내부에서 Via Sacra를 따라 신전·광장·셉티미우스 세베루스 개선문을 둘러봐요. 두 구역 관람을 마친 뒤에만 Uscita(출구) 표지를 따라 나와요. 점심을 먹을 몬티 쪽으로 가려면 Largo della Salara Vecchia 방향 출구가 열려 있는지 직원에게 확인해요.",
+    "author": "Jebulon",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_through_Arch_of_Septimius_Severus_Forum_Romanum_Rome.jpg"
+  }
+]

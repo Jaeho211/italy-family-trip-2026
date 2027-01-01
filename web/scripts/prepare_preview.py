@@ -93,6 +93,21 @@ PHOTOS = {
     "santa-maria-maggiore": "Santa Maria Maggiore Nave.jpg",
 }
 
+FORUM_GUIDE = json.loads((WEB / 'src/forum-guide.json').read_text(encoding='utf-8'))
+for entry in FORUM_GUIDE:
+    key = entry['file']
+    if not all(entry.get(k) for k in ('filename', 'alt', 'title', 'description', 'source', 'author', 'license', 'licenseUrl')):
+        raise ValueError(f'Incomplete Forum guide photo: {key}')
+    if not entry['source'].startswith('https://commons.wikimedia.org/wiki/File:'):
+        raise ValueError(f'Invalid Forum guide photo source: {key}')
+    if entry.get('existing'):
+        if PHOTOS.get(key) != entry['filename']:
+            raise ValueError(f'Existing Forum guide photo mismatch: {key}')
+    else:
+        if key in PHOTOS:
+            raise ValueError(f'Duplicate Forum guide photo key: {key}')
+        PHOTOS[key] = entry['filename']
+
 MEAL_PHOTO_REGISTRY = json.loads((WEB / 'src/meal-photos.json').read_text(encoding='utf-8'))
 for key, entry in MEAL_PHOTO_REGISTRY['photos'].items():
     if entry.get('existing'):

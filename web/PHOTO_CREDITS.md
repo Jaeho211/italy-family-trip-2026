@@ -144,3 +144,12 @@ CC BY 4.0 파일(`civita.jpg`, `gregorio.jpg`, `orvieto.jpg`, `galleria-umberto.
 | colosseum-cover.jpg | [Colosseum of Rome, Italy.jpg](https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome%2C_Italy.jpg) — Wilfredor | CC0 1.0 |
 
 Wikimedia Commons 원본 페이지에서 저작자와 라이선스를 확인했습니다. 기존 관광지 사진과 동일하게 축소·JPEG 재압축·화면 크롭을 적용하며, CC BY-SA 표시용 사본은 각각 원본과 같은 라이선스를 따릅니다. 같은 날 장소 상세 사진과 중복되지 않는 별도 원본을 사용합니다.
+
+## 1/2 포로 로마노·팔라티노 사진 동선 (2027-01-02)
+
+- titus-east.jpg — [Roman Forum Arch of Titus 1.jpg](https://commons.wikimedia.org/wiki/File:Roman_Forum_Arch_of_Titus_1.jpg) · Nicholas Hartmann · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 축소·재압축.
+- palatine-stadium.jpg — [Domus augustana - stadium.jpg](https://commons.wikimedia.org/wiki/File:Domus_augustana_-_stadium.jpg) · Cassius Ahenobarbus · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). 축소·재압축.
+- forum-palatine-view.jpg — [Roman Forum from Palatine Hill 9-9-16.jpg](https://commons.wikimedia.org/wiki/File:Roman_Forum_from_Palatine_Hill_9-9-16.jpg) · Chalaph · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 축소·재압축.
+- forum-arch.jpg — [Forum Romanum through Arch of Septimius Severus Forum Romanum Rome.jpg](https://commons.wikimedia.org/wiki/File:Forum_Romanum_through_Arch_of_Septimius_Severus_Forum_Romanum_Rome.jpg) · Jebulon · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). 축소·재압축.
+
+유적과 전망의 실제 사진이며 검표 게이트 또는 당일 개방 통로 자체를 찍은 사진이라고 표시하지 않습니다. CC BY-SA 사본은 원본과 같은 라이선스를 따릅니다.
