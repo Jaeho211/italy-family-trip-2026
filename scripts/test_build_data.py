@@ -50,7 +50,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn((250, 'bus'), [(s['place'], s['move']) for s in newyear['track']])
         for phrase in ('캄포 데 피오리', '산타 마리아 성당', 'Tonnarello', '파올라 분수', '산 판크라치오', '자니콜로 전망대', '캄피돌리오', '비토리아노', '포로 로마노', '트라야누스 시장', '포리 임페리알리', '콜로세움 외부', 'Pizza Forum'):
             self.assertIn(phrase, ' '.join(newyear['items']))
-        self.assertTrue(any('10:45~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
+        self.assertTrue(any('11:15~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
         self.assertFalse(any('DONTS' in step['text'] for step in newyear['steps']))
         self.assertEqual([n['url'] for step in newyear['steps'] for n in step.get('nav', [])], ['https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6'])
         concert = next(step for step in newyear['steps'] if 41 in step['places'])
@@ -66,7 +66,9 @@ class BuildDataTest(unittest.TestCase):
         self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
                             for step in departure['steps']))
         self.assertIn('운영·예약 및 비 예보', departure['details'])
-        self.assertIn('16:35', ' '.join(departure['items']))
+        self.assertTrue(any('KiPoint 짐보관 예약 완료' in status['text'] and status['kind'] == 'confirmed' for status in departure['statuses']))
+        for phrase in ('11:00 역 안 KiPoint', '저녁 식사', '18:30까지 짐 수령', '18:50 전후', '19:22 전후'):
+            self.assertIn(phrase, ' '.join(departure['items']))
         self.assertTrue({3, 4} <= set(departure['places']))
         self.assertTrue(any('Leonardo Express' in step['text'] and {3, 4} <= set(step['places'])
                             for step in departure['steps']))

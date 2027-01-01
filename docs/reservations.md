@@ -26,12 +26,13 @@
 
 - **12/30 치비타:** 마을 입장·관람 완료(사용자 확인). 입장권 구매 방식은 미확인입니다.
 
+- **1/2 짐보관:** 테르미니역 [KiPoint](https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/){ target="_blank" rel="noopener" } 온라인 예약 완료(2027-01-01 사용자 확인). 캐리어 3개, 11:00 맡김·18:30까지 수령 목표. 24번 승강장 근처 지상층 · 온라인 예약 우선 접수 · 확인 이메일과 여권 지참, 수령증 보관.
+
 ## 남은 예매 · 날짜순
 
 - **12/23 수 · 현장 구매:** FCO 도착 후 [Leonardo Express](https://www.trenitalia.com/en/services/connections-to-and-from-rome-fiumicino-airport.html){ target="_blank" rel="noopener" } 승차권을 구매합니다. 사전 예약 대상이 아니며 겨울 시간표(12/13~)상 공항발 막차는 23:23입니다(2026-12-15 확인).
 
-- **1/2 토 · 짐보관:** 테르미니역 [KiPoint](https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/){ target="_blank" rel="noopener" } 온라인 예약 전입니다(10:30 맡김, 16:15~16:30 수령). 1/2 영업시간은 예약 화면에서 확인합니다. 예비는 [Stow Your Bags](https://stowyourbags.com/en/shop/rome/luggage-storage-termini-train-station-rome){ target="_blank" rel="noopener" }입니다.
-- **1/2 토 · 공항 열차:** [Leonardo Express](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf){ target="_blank" rel="noopener" } Roma Termini 16:35 또는 16:50 출발. 승차권은 아직 구매 전이며 앱·자동발매기·매표소에서 삽니다(시간표 2026-12-31 확인).
+- **1/2 토 · 공항 열차:** [Leonardo Express](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf){ target="_blank" rel="noopener" } Roma Termini 18:50 전후 출발 목표(짐 수령 후 가능하면 더 이른 열차). 승차권은 아직 구매 전이며 앱·자동발매기·매표소에서 삽니다. 당일 시간표·운행 재확인.
 
 ## 예매 대상에서 제외
 
@@ -51,7 +52,7 @@
 
 ## 예매가 아닌 재확인
 
-- **1/2 팔라초 마시모:** 10:45~12:00 관람 계획. [운영·입장권 안내](https://museonazionaleromano.it/en/opening-hours-and-tickets/){ target="_blank" rel="noopener" }는 토요일 통상 개장으로 안내(12/31 확인); 구매·1/2 별도 휴관 여부는 미확인입니다.
+- **1/2 팔라초 마시모:** 11:15~12:00 관람 계획. [운영·입장권 안내](https://museonazionaleromano.it/en/opening-hours-and-tickets/){ target="_blank" rel="noopener" }는 토요일 통상 개장으로 안내(12/31 확인); 구매·1/2 별도 휴관 여부는 미확인입니다.
 
 - **12/25 렌터카:** Noleggiare 나폴리 중앙역점이 성탄절 08:00 개점을 확정했습니다(2026-12-13 지점 메일). 주차장은 새벽 01:00까지 운영하고 Key-box로 반납합니다(10/10 지점 회신). 조기 반납은 지점에 따로 묻지 않습니다(2026-12-13 사용자 결정).
 - **12/15 확인 완료:** 12/23 Leonardo Express 공항발 막차 23:23(겨울 시간표).

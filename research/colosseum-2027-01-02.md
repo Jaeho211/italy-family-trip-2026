@@ -145,3 +145,11 @@
 - **1/2 변경:** [팔라초 마시모 국립 로마 박물관](https://museonazionaleromano.it/en/palazzo-massimo/), Largo di Villa Peretti 2, 10:45~12:00 관람. [공식 운영·입장권](https://museonazionaleromano.it/en/opening-hours-and-tickets/)은 화~일 통상 09:00~19:00, 개별 시설 페이지는 09:30~19:00로 안내하나 10:45 방문에는 차이가 없다. 1/2 특별 휴관·구매 여부 미확인. [Turismo Roma](https://www.turismoroma.it/en/places/museo-nazionale-romano-palazzo-massimo-alle-terme)의 위치(41.901818, 12.498281) 기반 지도 핀. 테르미니역에서 도보 약 6분(출입구에 따라 변동). 비 예보를 감안한 실내 관광이며, 이미 12/24 산타 마리아 마조레·델리 안젤리를 방문했다.
 - 1/2 14:15 콜로세움과 16:35 또는 16:50 공항철도, 22:00 항공편은 그대로 유지. 점심 12:10~13:00.
 - **확인일:** 2026-12-31 · **재확인:** 각 방문일 오전.
+
+## 2027-01-01 · 귀국일 짐보관과 공항 열차 재확인
+
+- **공식 위치:** [RFI 테르미니역 수하물 안내](https://www.rfi.it/en/stations/station-page/roma-termini---information-totem/services/luggage.html): 지상층, Via Giolitti 쪽 24번 승강장 인근 렌터카 사무실 부근. 운영 07:00~21:00. [KiBag 테르미니점](https://www.kibag.it/en/deposito-bagagli-roma/deposito-bagagli-roma-termini/)도 같은 운영시간과 COIN 매장 뒤 통로·렌터카 사무실 맞은편 위치를 안내한다.
+- **공식 이용 방식:** [KiBag 홈페이지](https://www.kibag.it/)는 사전 예약 고객 우선 접수를 안내한다. [지원 FAQ](https://www.kibag.it/supporto/)에 따라 예약 확인 이메일(코드)과 신분증을 제시하고, [이용 약관](https://www.kibag.it/condizioni-di-utilizzo/)에 따른 수령증을 보관한다. 예약 우선이 실제 무대기를 보장하지는 않는다.
+- **이용 사례:** [2026년 10월 여행자 후기](https://note.com/nobi6/n/nbeaea3d2624a?hl=en)에서 현장 접수 대기와 여권 제시·수령증 지참을 보고했다. 개별 후기이며 실제 대기 시간은 당일 상황에 따라 달라진다.
+- **공식 교통 안내:** [Trenitalia Leonardo Express](https://www.trenitalia.com/en/connections/leonardo-express.html) 32분, 통상 15분 간격(일부 30분). 18:50 전후 출발은 실행 목표이며 특정 열차의 1/2 운행을 재확인해야 한다. 더 일찍 이용할 수 있으면 조기 이동 우선. 공항 [출발 안내](https://www.enac.gov.it/app/uploads/2026/05/ADR_REL_CartaServizi_FCO_2026_05_08.pdf)는 항공사·목적지마다 수속 조건이 다르므로 항공사 기준을 확인하도록 안내한다.
+- **확인일:** 2027-01-01 · **재확인:** 1/2 당일 보관소 접수·수령 대기, 공항행 열차 및 항공사 체크인 마감.

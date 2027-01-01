@@ -13,7 +13,7 @@
         ],
         "dates": [
           "12/23 도착",
-          "1/2 17:07~17:22 공항 열차로 도착 · 22:00 항공편"
+          "1/2 19:22 전후 공항 열차 도착 목표 · 22:00 항공편"
         ],
         "note": "도착 후 Leonardo Express로 테르미니역 이동 · 핀은 국제선 도착 구역 표시용 · 귀국일 테르미니역에서 Leonardo Express 이용",
         "googleQuery": "Fiumicino Airport Terminal 3 Arrivals",
@@ -42,9 +42,9 @@
           "12/24 나폴리행 열차 출발",
           "12/28 12:00 나폴리에서 도착",
           "12/30 렌터카 수령·19:10 전후 반납",
-          "1/2 짐보관 · 16:35~16:50 공항 열차 출발"
+          "1/2 KiPoint 짐보관 예약 완료 · 18:50 전후 공항 열차 출발 목표"
         ],
-        "note": "공항철도와 나폴리 왕복 고속열차를 타고 내리는 역 · 12/30 렌터카 수령·반납 · 1/2 짐보관 후 공항 열차 탑승",
+        "note": "공항철도와 나폴리 왕복 고속열차를 타고 내리는 역 · 12/30 렌터카 수령·반납 · 1/2 24번 승강장 근처 KiPoint에 짐 보관 후 공항 열차 탑승",
         "googleQuery": "Roma Termini railway station",
         "sort": 4
       },
@@ -1984,7 +1984,7 @@
           "rome"
         ],
         "dates": [
-          "1/2 10:45~12:00"
+          "1/2 11:15~12:00"
         ],
         "note": "귀국일 실내 관람 · Largo di Villa Peretti 2, 테르미니역 인근 · 토요일 통상 개장, 당일 운영 확인",
         "googleQuery": "Museo Nazionale Romano Palazzo Massimo alle Terme Roma",

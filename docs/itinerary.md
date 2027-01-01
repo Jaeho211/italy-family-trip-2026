@@ -198,21 +198,23 @@
 <div class="day-card" id="day-0102">
   <h3>1월 2일 토요일 · 팔라초 마시모·콜로세움과 귀국</h3>
   <p class="day-card__meta">11일차 · 기내</p>
-  <span class="status confirmed">14:15 예약 완료</span><span class="status recheck">비 예보 · 짐보관 예약 확인</span>
-  <p class="route">체크아웃 → Roma Termini 짐보관 → Palazzo Massimo → 점심 → Colosseum → Roma Termini 짐 수령 → Leonardo Express → FCO</p>
+  <span class="status confirmed">14:15 콜로세움 예약 완료</span><span class="status confirmed">KiPoint 짐보관 예약 완료</span><span class="status recheck">비 예보 · 공항 열차 확인</span>
+  <p class="route">체크아웃 → Roma Termini 짐보관 → Palazzo Massimo → 점심 → Colosseum → Roma Termini 저녁·짐 수령 → Leonardo Express → FCO</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
     <li>전날 밤 · 귀국 짐 정리, 콜로세움 통합권과 전원 여권 챙기기.</li>
-    <li>방문 전 · 테르미니역 KiPoint 짐보관(10:30~16:30) 온라인 예약과 1/2 영업시간 확인. 아침에 가족·짐을 실을 택시 준비.</li>
+    <li>방문 전 · KiPoint 예약 확인 메일을 오프라인 저장하고 여권·콜로세움 입장권·항공권을 별도 휴대. 가족·짐을 실을 택시 준비.</li>
     <li>오늘 · 전원 여권·콜로세움 입장권·항공권·우산 또는 우비를 챙기고 날씨와 교통을 재확인해요.</li>
   </ul>
   <ul>
-    <li data-place-ids="7,4">10:00 숙소 체크아웃 → 택시로 테르미니역 이동 → 10:30 역 안 KiPoint(Via Giolitti 34, 24번 승강장 근처)에 짐 맡기기 · 자리가 없으면 Stow Your Bags(Via Filippo Turati 52)</li>
-    <li data-place-ids="260">10:45~12:00 팔라초 마시모 국립 로마 박물관 · 고대 로마 조각·모자이크·프레스코 벽화, 실내 관람. 토요일 통상 개장(12/31 확인), 당일 운영·입장권 확인</li>
+    <li data-place-ids="7,4">10:00 숙소 체크아웃 → 택시로 테르미니역 이동 → 11:00 역 안 KiPoint(예약 완료)에 캐리어 3개 맡기기. 24번 승강장 근처 지상층, 렌터카 사무실 맞은편. 온라인 예약 우선 접수, 확인 메일과 여권 제시 후 수령증 보관. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Deposito+Bagagli+KiBag+Stazione+Roma+Termini+Kipoint" target="_blank" rel="noopener">KiPoint 위치</a></li>
+    <li data-place-ids="260">11:15~12:00 팔라초 마시모 국립 로마 박물관 · 고대 로마 조각·모자이크·프레스코 벽화, 실내 관람. 토요일 통상 개장(12/31 확인), 당일 운영·입장권 확인</li>
     <li data-place-ids="230,220" data-priority="optional">검토 중 · 금요일에 내부 입장하지 못한 팔라티노 언덕·포로 로마노를 박물관 대신 관람. 콜로세움과 같은 24h 통합권을 쓰며, 당일 개장 시간과 비를 확인한 뒤 정해요.</li>
     <li data-meal-id="0102-lunch">12:10~13:00 테르미니역에서 점심 → 13:15 지하철 B선 두 정거장 → 13:45까지 콜로세움 입구 도착</li>
     <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
-    <li data-place-ids="4">15:45 전후 지하철 B선으로 테르미니역 복귀 → 16:15 짐 수령</li>
-    <li data-place-ids="4,3"><strong>16:35 또는 16:50 Leonardo Express로 FCO 이동 → 17:07·17:22 도착</strong> · 23·24번 승강장, 약 32분, 15분 간격(겨울 시간표 12/31 확인)</li>
+    <li data-place-ids="4">15:45 전후 지하철 B선으로 테르미니역 복귀 · 역 주변에서 휴식</li>
+    <li>17:00~17:45 테르미니역 또는 가까운 식당에서 이른 저녁 식사 · 대기나 이동이 길어지면 포장 또는 공항에서 식사</li>
+    <li data-place-ids="4">18:00 전후 KiPoint로 이동해 수령증 제시 · <strong>18:30까지 짐 수령 목표</strong> (대기 가능성 고려)</li>
+    <li data-place-ids="4,3"><strong>18:50 전후 Leonardo Express로 FCO 이동 → 19:22 전후 도착 목표</strong> · 23·24번 승강장, 약 32분, 통상 15분 간격(1/1 공식 안내 확인 · 당일 열차 시각 및 운행 재확인). 짐을 먼저 찾으면 더 이른 열차 우선</li>
     <li data-priority="backup">열차 운행에 문제가 있으면 테르미니역에서 Roma Capitale 공식 택시로 FCO 직행 · 아우렐리아누스 성벽 내부 정액 €55(2026-12-30 확인), 4인과 짐 적재 가능 여부 확인</li>
     <li>22:00 로마 출발</li>
   </ul>
@@ -223,11 +225,11 @@
       <li>금요일에 포로·팔라티노 내부를 관람하지 못해, 토요일 오전 박물관 대신 유적을 볼지 검토 중입니다. 콜로세움과 공항 이동 우선.</li>
       <li>2026년 12월 4일 예약 확인: 2027년 1월 2일 14:15 가족 4인 발권 완료 · 어린이 무료표 포함, 전원 여권 지참.</li>
       <li>팔라초 마시모(Largo di Villa Peretti 2)는 토요일 통상 개장, 테르미니역 인근입니다. 1/2 별도 휴관 여부와 입장권은 방문 당일 확인(12/31 확인).</li>
-      <li>KiPoint는 매일 07:00~21:00로 안내되지만 1/2 영업은 공식 화면에서 확인하지 못했어요(검증 필요). 예비 보관함 Stow Your Bags는 연중무휴 07:00~23:00 안내.</li>
+      <li>KiPoint(1/1 온라인 예약 완료)는 공식 안내상 매일 07:00~21:00, 온라인 예약 우선 접수. 일반 줄 대신 직원에게 예약 확인을 요청하고, 수령증은 짐을 찾을 때까지 보관해요. 예약 고객도 대기할 수 있어요(1/1 확인).</li>
       <li>Leonardo Express는 어른 €14, 만 4~11세는 유료 어른 1명당 1명 무료, 4인권(Minigruppi) €40(12/31 확인). 지하철과 역에서는 소지품에 주의해요.</li>
       <li>공식 공항 정액은 중간 경유·정차 없는 직접 이동 기준.</li>
     </ul>
-    <p><a href="https://museonazionaleromano.it/en/opening-hours-and-tickets/" target="_blank" rel="noopener">팔라초 마시모 운영·입장권</a> · <a href="https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/" target="_blank" rel="noopener">KiPoint 짐보관</a> · <a href="https://stowyourbags.com/en/shop/rome/luggage-storage-termini-train-station-rome" target="_blank" rel="noopener">Stow Your Bags</a> · <a href="https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf" target="_blank" rel="noopener">Leonardo Express 시간표</a> · <a href="https://colosseo.it/en/opening-times-and-tickets/" target="_blank" rel="noopener">공식 운영·티켓 안내</a> · <a href="https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf" target="_blank" rel="noopener">공식 택시 요금표</a> · <a href="https://www.turismoroma.it/3bmeteo/?lang=it" target="_blank" rel="noopener">로마 날씨</a></p>
+    <p><a href="https://museonazionaleromano.it/en/opening-hours-and-tickets/" target="_blank" rel="noopener">팔라초 마시모 운영·입장권</a> · <a href="https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/" target="_blank" rel="noopener">KiPoint 짐보관</a> · <a href="https://www.rfi.it/en/stations/station-page/roma-termini---information-totem/services/luggage.html" target="_blank" rel="noopener">역내 보관소 위치 안내</a> · <a href="https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf" target="_blank" rel="noopener">Leonardo Express 시간표</a> · <a href="https://colosseo.it/en/opening-times-and-tickets/" target="_blank" rel="noopener">공식 운영·티켓 안내</a> · <a href="https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf" target="_blank" rel="noopener">공식 택시 요금표</a> · <a href="https://www.turismoroma.it/3bmeteo/?lang=it" target="_blank" rel="noopener">로마 날씨</a></p>
   </details>
 </div>
 
@@ -236,4 +238,4 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·볼세나·오르비에토 렌터카 일정을 다시 판단합니다.
-- 포로·팔라티노 내부를 1월 2일 오전 박물관 대신 볼지는 날씨와 개장 시간을 확인한 뒤 정합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 테르미니역에서 16:35~16:50 공항 열차를 타는 것을 우선합니다.
+- 포로·팔라티노 내부를 1월 2일 오전 박물관 대신 볼지는 날씨와 개장 시간을 확인한 뒤 정합니다. 귀국일 일정이 밀리면 저녁 식사와 관광을 단축하고, 18:30 이전 짐 수령과 18:50 전후 공항 열차(가능하면 더 일찍) 탑승을 우선합니다.

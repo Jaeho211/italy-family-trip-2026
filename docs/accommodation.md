@@ -39,7 +39,7 @@ Piazza dei Martiri·Via Chiaia·해안 산책로와 가까운 키아이아 숙�
 
 ## 로마 5박 · 12월 28일–1월 2일
 
-<span class="status confirmed">예약 완료</span><span class="status recheck">짐 보관 재확인</span>
+<span class="status confirmed">예약 완료</span><span class="status confirmed">귀국일 짐보관 예약 완료</span>
 
 **확정 숙소:** [iFlat Luxury Navona Apartment](https://www.airbnb.co.kr/rooms/1574501038020607251){ target="_blank" rel="noopener" }
 
@@ -57,7 +57,7 @@ Piazza dei Martiri·Via Chiaia·해안 산책로와 가까운 키아이아 숙�
 - 12월 29일 08:30 택시로 숙소를 나서 08:40쯤 Ottaviano역에 도착했습니다. 바티칸·쿠폴라 관람과 늦은 점심을 마치고 17:50쯤 숙소로 돌아왔습니다. 저녁에는 아내와 딸만 발레를 관람했습니다.
 - 12월 30일 07:50쯤 숙소를 나서 테르미니역에서 렌터카를 수령하고 치비타·볼세나·오르비에토를 다녀왔습니다. 저녁 식사 후 숙소 직전에 폼피(Pompi)에서 젤라또를 먹고 21:30쯤 숙소에 돌아왔습니다.
 - 12월 31일과 1월 1일은 나보나·판테온 권역을 도보 거점으로 사용합니다.
-- 1월 2일 10:00 이전 체크아웃 후 택시로 테르미니역에 가서 KiPoint에 짐을 맡기고 콜로세움을 관람합니다. 16:15 짐을 찾아 16:35~16:50 Leonardo Express로 FCO에 갑니다. 1/2 영업시간은 예약 화면에서 확인합니다.
+- 1월 2일 10:00 체크아웃 후 택시로 테르미니역에 가서 11:00 예약 완료된 KiPoint에 짐을 맡깁니다. 콜로세움 관람과 이른 저녁 식사 후 18:00 전후 보관소로 이동, 18:30까지 짐을 찾아 18:50 전후 Leonardo Express로 FCO에 갑니다(가능하면 앞선 열차 이용).
 
 ## 숙소 재확인 조건
 
@@ -66,7 +66,7 @@ Piazza dei Martiri·Via Chiaia·해안 산책로와 가까운 키아이아 숙�
 - [x] 세탁기·난방·Wi-Fi
 - [x] 3층·엘리베이터 없음 확인
 - [x] 13:00 이후 체크인 전 짐 맡기기·열쇠 수령 가능(2026-12-14 호스트 답변)
-- [ ] 1/2 테르미니역 짐보관(KiPoint) 예약
+- [x] 1/2 테르미니역 짐보관(KiPoint) 예약 완료
 - [ ] 실제 예약의 체크인·체크아웃과 취소 조건을 출발 전에 재확인
 
 !!! tip "비공개로 관리"
