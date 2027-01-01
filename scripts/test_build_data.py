@@ -65,6 +65,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn(210, departure['places'])
         self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
                             for step in departure['steps']))
+        self.assertIn('운영·예약 및 비 예보', departure['details'])
         self.assertIn('16:35', ' '.join(departure['items']))
         self.assertTrue({3, 4} <= set(departure['places']))
         self.assertTrue(any('Leonardo Express' in step['text'] and {3, 4} <= set(step['places'])
@@ -162,6 +163,7 @@ class BuildDataTest(unittest.TestCase):
         dates = {d['date'] for d in done}
         self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
         for day in done:
+            self.assertEqual(day['details'], '')  # No comparison with the previous plan.
             self.assertEqual([s['kind'] for s in day['statuses']], ['done'])
             self.assertEqual(day['reminders'], [])
             for step in day['steps']:
@@ -295,6 +297,8 @@ class BuildDataTest(unittest.TestCase):
         checklist = (ROOT / 'docs/checklist.md').read_text(encoding='utf-8')
         self.assertEqual(docs["checklist"]["html"].count("☐"), checklist.count('- [ ] '))
         self.assertNotIn("research", docs)
+        self.assertNotIn('계획과 달라진 점', docs["itinerary"]["html"])
+        self.assertNotIn('건너뛴 곳과 바뀐 점', docs["itinerary"]["html"])
         self.assertIn('href="#/docs/concert-0101"', docs["itinerary"]["html"])
         concert = docs["concert-0101"]["html"]
         for anchor in ('brahms', 'saint-saens', 'mozart', 'bach', 'conductor', 'ponchielli'):

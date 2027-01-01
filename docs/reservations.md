@@ -37,7 +37,7 @@
 
 - **1/1 Teatro Valle 《Dialoghi sinfonici》:** 예약 없이 입장하는 무료 공연 · 관람 완료(2027-01-01). [해설 한국어 번역](https://jaeho211.github.io/italy-family-trip-2026/#/docs/concert-0101)
 
-- **12/31 식사:** Molly’s Garden 브런치 및 Trentaquattro Roma · Navona 저녁 식사 완료. 점심은 생략했습니다.
+- **12/31 식사:** Molly’s Garden 브런치 및 Trentaquattro Roma · Navona 저녁 식사 완료.
 
 - **12/30 식사:** Il Pozzo dei Desideri 점심 및 가인(Gainn) 저녁 완료. 저녁은 19:40~20:30, 점심의 개별 시각은 미확인입니다.
 

@@ -10,7 +10,7 @@
 
 <p class="route">나폴리 → 포지타노 → 푸로레 협곡 → 아말피 → 소렌토 → 나폴리</p>
 
-라벨로는 건너뛰었습니다. 시각과 식당은 [이날 한 일](itinerary.md#day-1225)에 있습니다. 사전 조사는 [상세 조사와 출처](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/amalfi-christmas-2026-12-25.md){ target="_blank" rel="noopener" }에 남겨 둡니다.
+시각과 식당은 [이날 한 일](itinerary.md#day-1225)에 있습니다. 사전 조사는 [상세 조사와 출처](https://github.com/Jaeho211/italy-family-trip-2026/blob/main/research/amalfi-christmas-2026-12-25.md){ target="_blank" rel="noopener" }에 남겨 둡니다.
 
 ## 치비타 디 바뇨레조 + 볼세나 호수 + 오르비에토
 

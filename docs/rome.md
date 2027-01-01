@@ -30,7 +30,7 @@
 
 <span class="status done">다녀왔어요</span>
 
-Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산티 빈첸초 에 아나스타시오 성당(Santi Vincenzo e Anastasio a Trevi) 내부, 스페인 광장·계단과 트리니타 데이 몬티 성당(Trinità dei Monti) 내부를 둘러봤습니다. Legami 매장에서 쇼핑하고 보르게세 공원에서 자전거를 탔습니다. We Run Rome 마라톤 도로 통제로 자전거 반납이 늦어졌습니다. 리나센테 백화점에는 가지 않았고 점심은 먹지 않았습니다. 저녁은 Trentaquattro Roma · Navona에서 먹었습니다. 캄포 데 피오리, 트라스테베레, 자니콜로 언덕·파올라 분수는 방문하지 않아 1/1 오전으로 옮겼습니다. 자정에는 판테온에서 카운트다운을 보며 새해를 맞이했습니다. 그 밖의 개별 시각은 미확인입니다.
+Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산티 빈첸초 에 아나스타시오 성당(Santi Vincenzo e Anastasio a Trevi) 내부, 스페인 광장·계단과 트리니타 데이 몬티 성당(Trinità dei Monti) 내부를 둘러봤습니다. Legami 매장에서 쇼핑하고 보르게세 공원에서 자전거를 탔습니다. [We Run Rome 마라톤 도로 통제](https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/){ target="_blank" rel="noopener" }로 자전거 반납이 늦어졌습니다. 저녁은 Trentaquattro Roma · Navona에서 먹었습니다. 자정에는 판테온에서 카운트다운을 보며 새해를 맞이했습니다. 그 밖의 개별 시각은 미확인입니다.
 
 - [이날 한 일](itinerary.md#day-1231)
 
@@ -40,7 +40,7 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산�
 
 오전에는 캄포 데 피오리 광장과 트라스테베레 골목·산타 마리아 성당 내부를 관람하고, [Tonnarello](https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac){ target="_blank" rel="noopener" }에서 점심을 먹었습니다. 아쿠아 파올라 분수, 산 판크라치오 문, 자니콜로 전망대에 들른 뒤 걸어 내려와 62번 버스로 베네치아 광장에 이동했습니다. 오후에는 비토리아노 계단·카페, 캄피돌리오 광장, 포로 로마노 외부(산티 루카 에 마르티나 성당), 트라야누스 시장·밀리치에 탑 외부를 둘러보고 포리 임페리알리 거리를 걸어 콜로세움 외부를 관람했습니다.
 
-저녁은 콜로세움 근처 [Pizza Forum](https://maps.app.goo.gl/L8BnNxw846Kj8iJr6){ target="_blank" rel="noopener" }에서 먹었고, 19:00 Teatro Valle 음악회 《Dialoghi sinfonici》를 관람했습니다. 비토리아노 옥상 전망대, 팔라티노 언덕·포로 로마노 내부, 산 피에트로 인 빈콜리 성당은 생략했습니다. 음악회 외 개별 시각은 미확인입니다. [음악회 해설 한국어 번역](concert-0101.md) · [이날 기록](itinerary.md#day-0101)
+저녁은 콜로세움 근처 [Pizza Forum](https://maps.app.goo.gl/L8BnNxw846Kj8iJr6){ target="_blank" rel="noopener" }에서 먹었고, 19:00 [Teatro Valle 음악회 《Dialoghi sinfonici》](https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/){ target="_blank" rel="noopener" }를 관람했습니다. 음악회 외 개별 시각은 미확인입니다. [음악회 해설 한국어 번역](concert-0101.md) · [이날 기록](itinerary.md#day-0101)
 
 ## 1월 2일 · 팔라초 마시모·콜로세움과 귀국
 

@@ -154,7 +154,7 @@ def build_data(root):
         # Only recorded days get a route; it starts and ends at that night's lodging.
         track = build_track(key, step_moves, days[-1]['lodging'] if days else None,
                             lodging if card is not cards[-1] else None) if done else []
-        details = card.find('details')
+        details = [] if done else card.find('details')
         direct_notes = [c.text() for c in card.children if isinstance(c, Element) and c.tag == 'p' and not c.attrs.get('class')]
         days.append(dict(id=key, date=date, title=title, subtitle=subtitle, city=city, region=region, lodging=lodging,
                          done=done, track=track, meta=card.find('p', 'day-card__meta')[0].text(), places=selected, items=items, steps=steps, placePriorities=place_priorities,

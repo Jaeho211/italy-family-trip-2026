@@ -37,12 +37,6 @@
     <li data-place-ids="155">19:10~19:30 무니치피오 광장을 둘러봤어요</li>
     <li data-place-ids="6">19:40 숙소로 돌아와 주인아주머니가 주신 피자로 저녁을 먹었어요</li>
   </ul>
-  <details class="day-details">
-    <summary>건너뛴 곳과 바뀐 점</summary>
-    <ul>
-      <li>14:00 출발 예정이던 나폴리행 고속열차가 30분쯤 늦게 출발했어요</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1225" data-state="done">
@@ -62,14 +56,6 @@
     <li data-place-ids="92" data-move="92:car">18:00 전후 나폴리 중앙역에 돌아와 차를 반납했어요</li>
     <li data-place-ids="90,6" data-move="90:metro">19:20 지하철 2호선을 타고 19:40쯤 숙소로 돌아왔어요</li>
   </ul>
-  <details class="day-details">
-    <summary>건너뛴 곳과 바뀐 점</summary>
-    <ul>
-      <li>라벨로는 건너뛰었어요</li>
-      <li>계획에 없던 푸로레 협곡에 들렀어요</li>
-      <li>점심은 준비한 간편식 대신 아말피 Gran Caffè, 저녁은 숙소 대신 소렌토 Fauno Bar에서 먹었어요</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1226" data-state="done">
@@ -91,14 +77,6 @@
     <li data-place-ids="6">17:30 전후 숙소에서 쉬었어요</li>
     <li data-place-ids="147">18:50~19:40 Antica Osteria Da Tonino dal 1880에서 저녁을 먹었어요</li>
   </ul>
-  <details class="day-details">
-    <summary>건너뛴 곳과 바뀐 점</summary>
-    <ul>
-      <li>스파카나폴리 산책과 카스텔 델로보 노을 산책은 건너뛰었어요</li>
-      <li>빼기로 했던 산텔모 성에 다녀왔어요</li>
-      <li>저녁은 Don Vincè 대신 숙소 옆 Antica Osteria Da Tonino dal 1880에서 먹었어요</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1227" data-state="done">
@@ -116,14 +94,6 @@
     <li data-place-ids="6">17:10 숙소로 돌아와 쉬었어요</li>
     <li data-place-ids="149,6">19:30 전후 Pizza 3.0 Ciro Cascella에서 피자를 포장해 숙소에서 저녁을 먹었어요</li>
   </ul>
-  <details class="day-details">
-    <summary>계획과 달라진 점</summary>
-    <ul>
-      <li>폼페이에서 나폴리로 돌아오는 길이 길어져 점심이 예정했던 13:00보다 늦어졌어요</li>
-      <li>점심 뒤에는 산카를로 극장과 카스텔 델로보, NAPOLI 사인 등을 구경하며 사진을 찍었어요</li>
-      <li>저녁은 피자를 포장해 숙소에서 먹었어요</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1228" data-state="done">
@@ -136,21 +106,13 @@
     <li data-place-ids="90,92" data-move="92:metro">10:10~10:20 지하철 2호선(Linea 2)을 타고 Napoli Centrale에 도착했어요</li>
     <li data-place-ids="92,4" data-move="4:train">10:40~12:00 고속열차를 타고 로마 테르미니역에 도착했어요</li>
     <li data-place-ids="4,7" data-move="7:taxi">12:10~12:30 택시를 타고 로마 숙소로 이동했어요</li>
-    <li data-place-ids="7,28">12:30~14:50 숙소에 도착한 뒤 Tora Sushi Ristorante Giapponese e Cucina Asiatica에서 점심을 먹었어요</li>
+    <li data-place-ids="7,28">12:30~14:50 숙소에 도착한 뒤 Tora Sushi Ristorante Giapponese e Cucina Asiatica에서 점심을 먹었어요(개별 식사 시각은 미확인)</li>
     <li data-place-ids="29">14:50~15:30 산티냐치오 성당에서 천장화와 그림으로 표현한 돔을 구경했어요</li>
     <li data-place-ids="30">15:30~16:50 판테온에 도착해 입장 줄에서 기다린 뒤 내부를 관람했어요</li>
     <li>16:50~17:40 저녁 식당까지 걸어갔어요</li>
     <li data-place-ids="32">17:40~18:30 Il Corallo에서 저녁을 먹었어요</li>
     <li data-place-ids="7">18:40 숙소로 돌아왔어요</li>
   </ul>
-  <details class="day-details">
-    <summary>계획과 달라진 점</summary>
-    <ul>
-      <li>테르미니역에서 커피를 마시는 대신 바로 택시로 숙소에 갔어요</li>
-      <li>판테온을 보기 전에 산티냐치오 성당에 들렀어요</li>
-      <li>점심은 Tora Sushi, 저녁은 Il Corallo에서 먹었어요. 점심의 정확한 시각은 확인되지 않았어요</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1229" data-state="done">
@@ -161,20 +123,12 @@
   <ul>
     <li data-place-ids="7,13" data-move="13:taxi">08:30~08:40 택시로 Ottaviano역에 이동했어요</li>
     <li data-place-ids="13">09:00 바티칸 투어 가이드와 만났어요</li>
-    <li data-place-ids="10,20">09:10~16:20 바티칸 박물관과 시스티나 성당을 둘러보고 성베드로 대성당을 관람했어요. 쿠폴라 전망대에도 올라갔어요</li>
+    <li data-place-ids="10,20">09:10~16:20 바티칸 박물관과 시스티나 성당을 둘러보고 성베드로 대성당을 관람했어요. 쿠폴라 전망대에도 올라갔어요(개별 관람 시각은 미확인)</li>
     <li data-place-ids="21">16:20~17:20 Osteria Faruso에서 늦은 점심을 먹었어요</li>
     <li data-place-ids="24,7">17:20~17:50 산탄젤로성(성천사성) 옆을 지나 걸어서 숙소로 돌아왔어요</li>
     <li data-place-ids="25">20:00 엄마와 딸은 Teatro Costanzi에서 《백조의 호수》를 관람했어요</li>
     <li data-place-ids="7">20:00 전후 아빠와 아들은 숙소에서 쉬었어요</li>
   </ul>
-  <details class="day-details">
-    <summary>계획과 달라진 점</summary>
-    <ul>
-      <li>바티칸 관람에 오후까지 시간을 쓰고, 새로 예약한 쿠폴라에도 올라갔어요. 개별 관람 시각은 확인되지 않았어요</li>
-      <li>성천사성은 내부에 들어가지 않고 옆을 지나갔어요</li>
-      <li>늦은 점심을 먹고 17:50쯤 숙소로 돌아왔어요. 저녁은 엄마와 딸의 발레 관람, 아빠와 아들의 휴식으로 나누었어요</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1230" data-state="done">
@@ -198,15 +152,6 @@
     <li data-place-ids="33">19:40~20:30 한식당 가인(Gainn)에서 저녁을 먹었어요</li>
     <li data-place-ids="40,7" data-move="40:bus">20:30 이후 버스와 도보로 숙소 방향으로 이동했어요. 숙소에 들어가기 직전 폼피(Pompi)에서 젤라또를 먹고 21:30쯤 숙소에 도착했어요. 저녁에 나보나 광장도 다녀왔어요(광장·젤라또의 개별 시각은 미확인)</li>
   </ul>
-  <details class="day-details">
-    <summary>계획과 달라진 점</summary>
-    <ul>
-      <li>점심은 오르비에토가 아니라 치비타에서 먹었고 볼세나 호수에도 들렀어요.</li>
-      <li>원래 일정에서 뺐던 성 패트릭 우물도 내부까지 관람했어요.</li>
-      <li>점심·호수·두오모·우물의 개별 시각은 확인하지 못해 이동·관람 시간 구간으로 기록했어요.</li>
-      <li>로마행 렌터카 이동은 타임라인에서 버스로 분류됐지만 실제 주유·반납 기록에 맞춰 렌터카로 적었어요.</li>
-    </ul>
-  </details>
 </div>
 
 <div class="day-card" id="day-1231" data-state="done">
@@ -220,20 +165,11 @@
     <li data-place-ids="51">오전 산티 빈첸초 에 아나스타시오 성당(Santi Vincenzo e Anastasio a Trevi) 내부를 관람했어요.</li>
     <li data-place-ids="60">오전 스페인 광장과 계단을 둘러봤어요.</li>
     <li data-place-ids="61">스페인 계단 꼭대기의 트리니타 데이 몬티 성당(Trinità dei Monti) 내부를 관람했어요.</li>
-    <li>정오 무렵 Legami 매장에서 쇼핑했어요. 리나센테 백화점에는 가지 않았고 점심은 먹지 않았어요.</li>
+    <li>정오 무렵 Legami 매장에서 쇼핑했어요.</li>
     <li data-place-ids="65">오후 보르게세 공원에서 자전거를 탔어요. We Run Rome 마라톤 도로 통제로 자전거 반납이 늦어졌어요.</li>
     <li>저녁 Trentaquattro Roma · Navona(Via della Pace 26)에서 식사했어요. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Trentaquattro+Roma+Navona+Via+della+Pace+26" target="_blank" rel="noopener">저녁 식당</a></li>
     <li data-place-ids="30">00:00 판테온에서 카운트다운을 보며 2027년 새해를 맞이했어요.</li>
   </ul>
-  <details class="day-details">
-    <summary>계획과 달라진 점</summary>
-    <ul>
-      <li>캄포 데 피오리, 트라스테베레, 자니콜로 언덕·파올라 분수는 방문하지 않았어요. 1/1 오전 일정으로 옮겼어요.</li>
-      <li>새해맞이 장소는 계획했던 나보나 광장이 아니라 판테온이었어요.</li>
-      <li>자정 카운트다운 외 개별 방문 시각은 미확인이에요. 지도 선은 방문 장소를 이은 표시용 경로예요.</li>
-    </ul>
-    <p><a href="https://romamobilita.it/infomobilita/il-31-dicembre-torna-la-we-run-rome-chiusure-e-deviazioni/" target="_blank" rel="noopener">We Run Rome 통제</a></p>
-  </details>
 </div>
 
 <div class="day-card" id="day-0101" data-state="done">
@@ -257,16 +193,6 @@
     <li>저녁은 콜로세움 근처 Pizza Forum에서 먹었어요. <a class="step-nav" href="https://maps.app.goo.gl/L8BnNxw846Kj8iJr6" target="_blank" rel="noopener">저녁 식당 지도</a></li>
     <li data-place-ids="41">19:00 Teatro Valle에서 해설 음악회 《Dialoghi sinfonici》를 봤어요. 브람스, 생상스, 모차르트, 바흐, 폰키엘리의 곡을 이탈리아어 해설과 함께 들었고, 관객도 지휘에 맞춰 손뼉을 쳤어요. <a class="step-doc" href="concert-0101.md">음악회 해설 한국어로 읽기</a></li>
   </ul>
-  <details class="day-details">
-    <summary>계획과 달라진 점</summary>
-    <ul>
-      <li>DONTS Trastevere 대신 Tonnarello에서 점심을 먹고, 음악회 전 Pizza Forum에서 저녁을 먹었어요.</li>
-      <li>비토리아노 옥상 전망대, 팔라티노 언덕, 포로 로마노 내부, 산 피에트로 인 빈콜리 성당은 방문하지 않았어요.</li>
-      <li>팔라티노·포로 로마노 내부를 1/2 오전에 볼지는 검토 중이에요. 1/2 콜로세움 내부 입장 예약은 유지합니다.</li>
-      <li>음악회 외 개별 방문 및 식사 시각은 미확인입니다. 지도 선은 방문 장소를 이은 표시용 경로예요.</li>
-    </ul>
-    <p><a href="https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/" target="_blank" rel="noopener">Teatro Valle 공연 공식 안내</a></p>
-  </details>
 </div>
 
 <div class="day-card" id="day-0102">
@@ -310,5 +236,4 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·볼세나·오르비에토 렌터카 일정을 다시 판단합니다.
-- 12월 31일 자정은 판테온에서 카운트다운을 보며 맞이했습니다. 1월 1일 Teatro Valle 공연은 관람했고, 포로 로마노는 외부에서만 봤고 팔라티노에는 가지 않았습니다.
 - 포로·팔라티노 내부를 1월 2일 오전 박물관 대신 볼지는 날씨와 개장 시간을 확인한 뒤 정합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 테르미니역에서 16:35~16:50 공항 열차를 타는 것을 우선합니다.

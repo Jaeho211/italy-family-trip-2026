@@ -545,9 +545,8 @@ function DayView({ day, data, goDay }: {day: TripDay; data: TripData; goDay: (da
       <WalkCandidates day={day} data={data} />
       <Steps day={day} data={data} />
 
-      {day.details && <section className="day-reference">
-        {day.done ? <SectionHeading overline="CHANGES" title="계획과 달라진 점" />
-          : <SectionHeading overline="DETAILS" title="운영·교통 세부사항" help="운영시간과 교통편은 출발 전에 재확인하세요." />}
+      {!day.done && day.details && <section className="day-reference">
+        <SectionHeading overline="DETAILS" title="운영·교통 세부사항" help="운영시간과 교통편은 출발 전에 재확인하세요." />
         <div className="source-details" dangerouslySetInnerHTML={{__html:day.details}} />
       </section>}
 
