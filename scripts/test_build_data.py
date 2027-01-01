@@ -302,6 +302,9 @@ class BuildDataTest(unittest.TestCase):
             self.assertIn(f'href="#/docs/concert-0101/{anchor}"', concert)
         self.assertIn('href="#/docs/itinerary/day-0101"', concert)
         self.assertIn('AI로 번역', concert)
+        self.assertEqual(concert.count('class="listen-button"'), 5)
+        self.assertEqual(concert.count('href="https://www.youtube.com/watch?v='), 5)
+        self.assertEqual(concert.count('youtube.com'), concert.count('유튜브에서 듣기'))
         # Every public document must be reachable through the React hash route.
         app = (ROOT / 'web/src/App.tsx').read_text(encoding='utf-8')
         self.assertIn(r'/^#\/docs\/([a-z0-9-]+)(?:', app)

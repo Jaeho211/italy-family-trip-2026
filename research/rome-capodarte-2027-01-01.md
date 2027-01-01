@@ -59,3 +59,14 @@
 - 포로 로마노에서 보이는 산티 루카 에 마르티나 성당: [로마시 공식 관광 안내](https://www.turismoroma.it/it/node/795).
 
 좌표·장소 정보 확인일: 2027-01-01. 과거 방문 기록의 표시용이며 향후 실제 입구·길찾기는 재방문 시 공식 안내로 재확인한다.
+
+## 2027-01-01 · 해설 페이지 듣기 링크
+
+이날 공연 녹음이 아니라 같은 곡의 다른 연주다. 유튜브 oEmbed로 영상이 있는지와 제목·채널을 확인했다. 국가별 재생 제한은 확인하지 못했다.
+
+- 브람스 헝가리 무곡 5번: [Wiener Philharmoniker(Universal Music Group 제공)](https://www.youtube.com/watch?v=PyCHVikkt-E)
+- 생상스 「백조」: [Yo-Yo Ma·Kathryn Stott(Masterworks 제공)](https://www.youtube.com/watch?v=NegCKtoRfR8). 첼로와 피아노 편성.
+- 모차르트 K. 525 1악장: [Orpheus Chamber Orchestra(Universal Music Group 제공)](https://www.youtube.com/watch?v=oMC3iT9ONBA)
+- 바흐 BWV 1068 아리아: [Netherlands Bach Society 공식 채널](https://www.youtube.com/watch?v=tuB104s0Yas). 빌헬미 편곡이 아닌 라장조 원곡.
+- 폰키엘리 「시간의 춤」: [London Symphony Orchestra(Universal Music Group 제공)](https://www.youtube.com/watch?v=gA3eC35DTNs)
+- **확인일:** 2027-01-01 · **재확인:** 링크가 열리지 않을 때
