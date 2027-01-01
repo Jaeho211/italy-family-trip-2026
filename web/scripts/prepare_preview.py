@@ -105,6 +105,8 @@ for key, entry in MEAL_PHOTO_REGISTRY['photos'].items():
 
 FULL_WIDTH = 1600   # hero/feature photographs
 SMALL_BOX = 640     # thumbnails in step strips, map popups and the place list
+PHOTO_CACHE = ROOT / '.cache/travel-photos'
+PHOTO_CACHE_VERSION = 1  # Bump when changing photo encoding/processing semantics.
 
 USER_AGENT = "ItalyFamilyFieldNotes/0.2 (https://github.com/Jaeho211/italy-family-trip-2026)"
 
@@ -306,17 +308,87 @@ def normalize_photo(full: Path, small: Path):
             im.save(small, "JPEG", quality=76, optimize=True, progressive=True)
 
 
-def prepare_public_meal_photos(out: Path):
-    """Download only explicitly curated URLs; optional assets cannot block the trip site."""
+def photo_cache_file(cache: Path, kind: str, source: str, variant: str) -> Path:
+    """Key processed assets by source and processing version, never only display ID."""
+    fingerprint = json.dumps(
+        [PHOTO_CACHE_VERSION, kind, source, variant, FULL_WIDTH, SMALL_BOX],
+        ensure_ascii=False, separators=(',', ':'),
+    )
+    return cache / (hashlib.sha256(fingerprint.encode('utf-8')).hexdigest() + '.jpg')
+
+
+def valid_cached_jpeg(path: Path) -> bool:
+    """A missing or damaged cache entry must not silently reach production."""
+    try:
+        with Image.open(path) as image:
+            if image.format != 'JPEG' or min(image.size) <= 0:
+                return False
+            image.verify()
+        return True
+    except (OSError, ValueError, SyntaxError):
+        return False
+
+
+def prepare_required_photo(key: str, filename: str, out: Path, cache: Path) -> bool:
+    """Download only cache misses, keeping Wikimedia rate-limit behavior intact."""
+    full = photo_cache_file(cache, 'commons', filename, 'full')
+    small = photo_cache_file(cache, 'commons', filename, 'small')
+    cache.mkdir(parents=True, exist_ok=True)
+    (out / 'sm').mkdir(parents=True, exist_ok=True)
+    hit = valid_cached_jpeg(full)
+    if hit:
+        if not valid_cached_jpeg(small):
+            small.unlink(missing_ok=True)
+            normalize_photo(full, small)
+        print(f"{key}: cache hit", flush=True)
+    else:
+        full.unlink(missing_ok=True)
+        small.unlink(missing_ok=True)
+        error = None
+        for attempt in range(3):
+            try:
+                fetch_photo(key, filename, full)
+                error = None
+                break
+            except urllib.error.HTTPError as exc:
+                error = exc
+                if exc.code == 429:
+                    retry_after = exc.headers.get("Retry-After", "60")
+                    delay = int(retry_after) if retry_after.isdigit() else 60
+                    print(f"{key}: Wikimedia rate limit; retrying after {delay}s", flush=True)
+                    if attempt < 2:
+                        time.sleep(max(60, min(delay, 180)))
+                elif attempt < 2:
+                    time.sleep(attempt + 1)
+            except Exception as exc:
+                error = exc
+                if attempt < 2:
+                    time.sleep(attempt + 1)
+        if error is not None:
+            raise SystemExit(f"Photo preparation failed for {key}: {error}")
+        normalize_photo(full, small)
+        time.sleep(3)  # Only throttle actual network downloads.
+    if not valid_cached_jpeg(full) or not valid_cached_jpeg(small):
+        raise SystemExit(f"Invalid processed photo: {key}")
+    shutil.copy2(full, out / (key + ".jpg"))
+    shutil.copy2(small, out / "sm" / (key + ".jpg"))
+    return hit
+
+
+def prepare_public_meal_photos(out: Path, cache: Path):
+    """Reuse successful curated photos by URL; optional failures stay non-blocking."""
     sources = MEAL_PHOTO_REGISTRY.get('publicPhotos', {})
+    cache.mkdir(parents=True, exist_ok=True)
+    (out / 'sm').mkdir(parents=True, exist_ok=True)
     def prepare(item):
         rid, photo = item
         target = out / 'sm' / ('meal-public-' + rid + '.jpg')
+        cached = photo_cache_file(cache, 'public-meal', photo['imageUrl'], 'small')
         try:
-            if target.is_file() and target.stat().st_size > 1000:
-                with Image.open(target) as image:
-                    image.verify()
-                return rid, True
+            if valid_cached_jpeg(cached):
+                shutil.copy2(cached, target)
+                return rid, True, True
+            cached.unlink(missing_ok=True)
             request = urllib.request.Request(photo['imageUrl'], headers={'User-Agent': USER_AGENT, 'Accept': 'image/*'})
             with urllib.request.urlopen(request, timeout=15) as response:
                 if not response.geturl().startswith('https://'):
@@ -329,16 +401,20 @@ def prepare_public_meal_photos(out: Path):
                     raise ValueError('Photo too small')
                 image = image.convert('RGB')
                 image.thumbnail((SMALL_BOX, SMALL_BOX), Image.Resampling.LANCZOS)
-                temp = target.with_suffix('.tmp')
+                temp = cached.with_name(cached.stem + '-' + rid + '.tmp')
                 image.save(temp, 'JPEG', quality=82, optimize=True, progressive=True)
-                temp.replace(target)
-            return rid, True
+                temp.replace(cached)
+            shutil.copy2(cached, target)
+            return rid, True, False
         except Exception as exc:
+            # A local output from a previous URL must not be published as the new photo.
+            target.unlink(missing_ok=True)
             print(f'Optional restaurant photo unavailable: {rid}: {exc}', flush=True)
-            return rid, False
+            return rid, False, False
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(prepare, sources.items()))
-    print(f'Public restaurant photos available: {sum(ok for _, ok in results)}/{len(results)}')
+    print(f'Public restaurant photos available: {sum(ok for _, ok, _ in results)}/{len(results)} '
+          f'(cache hits: {sum(hit for _, _, hit in results)})')
 
 
 def main():
@@ -375,37 +451,10 @@ def main():
     if args.photos:
         out = WEB / "public/photos"
         (out / "sm").mkdir(parents=True, exist_ok=True)
-        for key, filename in PHOTOS.items():
-            dst = out / (key + ".jpg")
-            if dst.is_file() and dst.stat().st_size > 8000:
-                normalize_photo(dst, out / "sm" / (key + ".jpg"))
-                print(f"{key}: cached")
-                continue
-            error = None
-            for attempt in range(3):
-                try:
-                    fetch_photo(key, filename, dst)
-                    error = None
-                    break
-                except urllib.error.HTTPError as exc:
-                    error = exc
-                    if exc.code == 429:
-                        retry_after = exc.headers.get("Retry-After", "60")
-                        delay = int(retry_after) if retry_after.isdigit() else 60
-                        print(f"{key}: Wikimedia rate limit; retrying after {delay}s", flush=True)
-                        if attempt < 2:
-                            time.sleep(max(60, min(delay, 180)))
-                    elif attempt < 2:
-                        time.sleep(attempt + 1)
-                except Exception as exc:
-                    error = exc
-                    if attempt < 2:
-                        time.sleep(attempt + 1)
-            if error is not None:
-                raise SystemExit(f"Photo preparation failed for {key}: {error}")
-            normalize_photo(dst, out / "sm" / (key + ".jpg"))
-            time.sleep(3)  # Avoid rapid-fire independent download requests on fresh builds.
-        prepare_public_meal_photos(out)
+        hits = sum(prepare_required_photo(key, filename, out, PHOTO_CACHE)
+                   for key, filename in PHOTOS.items())
+        print(f"Required photos: {len(PHOTOS)} (cache hits: {hits}, downloads: {len(PHOTOS) - hits})")
+        prepare_public_meal_photos(out, PHOTO_CACHE)
 
 
 if __name__ == "__main__":

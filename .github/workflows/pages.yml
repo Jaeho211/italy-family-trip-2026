@@ -32,6 +32,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Restore processed photo cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/travel-photos
+          key: travel-photos-v1-${{ runner.os }}-${{ hashFiles('web/scripts/prepare_preview.py', 'web/src/meal-photos.json', 'requirements.txt') }}
+          restore-keys: |
+            travel-photos-v1-${{ runner.os }}-
       - name: Generate authoritative data and prepare licensed photos
         run: python web/scripts/prepare_preview.py --photos
       - name: Install React dependencies
