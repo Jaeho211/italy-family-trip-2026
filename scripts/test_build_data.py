@@ -50,18 +50,18 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn((250, 'bus'), [(s['place'], s['move']) for s in newyear['track']])
         for phrase in ('캄포 데 피오리', '산타 마리아 성당', 'Tonnarello', '파올라 분수', '산 판크라치오', '자니콜로 전망대', '캄피돌리오', '비토리아노', '포로 로마노', '트라야누스 시장', '포리 임페리알리', '콜로세움 외부', 'Pizza Forum'):
             self.assertIn(phrase, ' '.join(newyear['items']))
-        self.assertTrue(any('11:15~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
+        self.assertNotIn(260, departure['places'])
         self.assertFalse(any('DONTS' in step['text'] for step in newyear['steps']))
         self.assertEqual([n['url'] for step in newyear['steps'] for n in step.get('nav', [])], ['https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6'])
         concert = next(step for step in newyear['steps'] if 41 in step['places'])
         self.assertIn('19:00', concert['text'])
         self.assertNotIn('한국어로 읽기', concert['text'])  # Shown as a button instead.
         self.assertEqual(concert['doc'], {'label': '음악회 해설 한국어로 읽기', 'slug': 'concert-0101'})
-        # The missed ruins are only an undecided alternative to the museum.
+        # The ruins are now the planned morning visit, weather permitting.
         ruins = next(step for step in departure['steps'] if {220, 230} <= set(step['places']))
-        self.assertEqual(ruins['priority'], 'optional')
-        self.assertIn('검토 중', ruins['text'])
-        self.assertEqual({departure['placePriorities'][pid] for pid in ('220', '230')}, {'optional'})
+        self.assertEqual(ruins['priority'], 'main')
+        self.assertIn('11:40~13:00', ruins['text'])
+        self.assertEqual({departure['placePriorities'][pid] for pid in ('220', '230')}, {'main'})
         self.assertIn(210, departure['places'])
         self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
                             for step in departure['steps']))
@@ -104,7 +104,8 @@ class BuildDataTest(unittest.TestCase):
             self.assertTrue(2 <= len(meals[mid]['candidates']) <= 5)
         self.assertNotIn('1230-lunch', meals)
         self.assertFalse({'1231-lunch', '1231-dinner'} & set(meals))
-        self.assertEqual(meals['0102-lunch']['time'], '12:10~13:00')
+        self.assertEqual(meals['0102-lunch']['time'], '13:00~13:35')
+        self.assertEqual([r['id'] for r in meals['0102-lunch']['candidates']], ['fuorinorma', 'la-fraschetta-der-panino'])
         self.assertNotIn('0101-dinner', meals)
 
     def test_independent_restaurant_catalog(self):
@@ -124,7 +125,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('햄버거', by_id['donts-trastevere']['categories'])
         self.assertEqual(by_id['donts-trastevere']['checked'], '2026-12-31')
         active_ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
-        self.assertFalse(active_ids & set(source['additionalRestaurants']))
+        self.assertEqual(active_ids & set(source['additionalRestaurants']), {'fuorinorma', 'la-fraschetta-der-panino'})
         self.assertIn('sorbillo', ids - active_ids)  # Completed-day candidates stay independently searchable.
 
     def test_meal_photo_registry(self):

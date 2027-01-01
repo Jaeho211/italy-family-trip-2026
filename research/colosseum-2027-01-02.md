@@ -153,3 +153,12 @@
 - **이용 사례:** [2026년 10월 여행자 후기](https://note.com/nobi6/n/nbeaea3d2624a?hl=en)에서 현장 접수 대기와 여권 제시·수령증 지참을 보고했다. 개별 후기이며 실제 대기 시간은 당일 상황에 따라 달라진다.
 - **공식 교통 안내:** [Trenitalia Leonardo Express](https://www.trenitalia.com/en/connections/leonardo-express.html) 32분, 통상 15분 간격(일부 30분). 18:50 전후 출발은 실행 목표이며 특정 열차의 1/2 운행을 재확인해야 한다. 더 일찍 이용할 수 있으면 조기 이동 우선. 공항 [출발 안내](https://www.enac.gov.it/app/uploads/2026/05/ADR_REL_CartaServizi_FCO_2026_05_08.pdf)는 항공사·목적지마다 수속 조건이 다르므로 항공사 기준을 확인하도록 안내한다.
 - **확인일:** 2027-01-01 · **재확인:** 1/2 당일 보관소 접수·수령 대기, 공항행 열차 및 항공사 체크인 마감.
+
+## 2027-01-01 · 귀국일 유적 및 점심 결정
+
+- 사용자 결정: 오전 박물관을 생략하고 11:40~13:00 포로 로마노·팔라티노 관람, 13:00~13:35 몬티 파니니 점심, 14:15 콜로세움 예약 유지.
+- 공식: [통합권](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/)은 예약한 콜로세움 입장 전후 24시간 이내 포로·팔라티노 통합 구역 1회 입장을 허용. [운영시간](https://colosseo.it/en/opening-times-and-tickets/)은 포로·팔라티노 09:00 개장, 동절기 15:30 최종 입장 및 16:30 폐장. 특별 폐쇄 여부는 당일 확인.
+- 공식: [로마시 1/1 기상 경보](https://www.comune.roma.it/web/it/notizia/allerta-vento-arancione-sabato-2-gennaio-2027.page)는 1/2 새벽부터 18~24시간 강풍 주황색 경보, 오후부터 12~18시간 강수 가능성을 안내. 야외 노출 장소·녹지·가로수 주변 회피 권고. 비가 없더라도 당국 안내를 우선한다.
+- 식당 후기: [Fuorinorma](https://www.tripadvisor.com/Restaurant_Review-g187791-d12729060-Reviews-Fuorinorma-Rome_Lazio.html), Via dei Serpenti 178, 작은 파니니 가게, 주문이 빠르다는 후기와 좌석 제한 있음. [La Fraschetta Der Panino](https://www.tripadvisor.com/Restaurant_Review-g187791-d26691022-Reviews-La_Fraschetta_Der_Panino-Rome_Lazio.html), Via Cavour 284/286, 여러 메뉴와 좌석 이용 후기. 토요일 일반 영업시간은 업체 목록의 10:30~22:30 및 08:30~23:30이며 1/2 예외 영업 및 실내 좌석 미확인. 콜로세움 도보 약 5~8분은 대략적인 추정.
+- 저녁: [Mercato Centrale Roma](https://www.mercatocentrale.com/rome/artisans/) 역내 푸드홀을 우선 검토. 항공편에 지장 없도록 대기 시 포장 또는 공항 식사.
+- 확인일: 2027-01-01 · 재확인: 1/2 아침 기상·유적 운영, 점심 당일 영업 및 대기.

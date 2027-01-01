@@ -1802,9 +1802,9 @@
         ],
         "dates": [
           "1/1 외부 관람 완료",
-          "1/2 선택 · 박물관 대신 검토 중"
+          "1/2 11:40~13:00 내부 관람 계획"
         ],
-        "note": "1/1 외부에서 포로·산티 루카 에 마르티나 성당 관람 · 내부 미입장 · 1/2 통합권 관람 검토",
+        "note": "1/1 외부 관람 · 1/2 포로·팔라티노 통합권으로 내부 관람 · 당일 개장·안전 확인",
         "googleQuery": "Roman Forum Rome",
         "sort": 220
       },
@@ -1827,9 +1827,9 @@
           "rome"
         ],
         "dates": [
-          "1/2 선택 · 박물관 대신 검토 중"
+          "1/2 11:40~13:00 내부 관람 계획"
         ],
-        "note": "포로 로마노와 통합 구역 1회 입장, 당일 개장 시간 확인 필요",
+        "note": "포로 로마노와 통합 구역 1회 입장 · 당일 개장·안전 확인",
         "googleQuery": "Palatine Hill Rome",
         "sort": 230
       },
@@ -1964,31 +1964,6 @@
         "note": "자전거 체험 · 지도 핀은 공원 안 Viale Goethe의 표시용 위치이며 실제 대여소는 미확인",
         "googleQuery": "Villa Borghese Roma",
         "sort": 65
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.498281,
-          41.901818
-        ]
-      },
-      "properties": {
-        "name": "팔라초 마시모 국립 로마 박물관",
-        "description": "고대 로마의 조각과 모자이크, 프레스코 벽화를 전시하는 국립 로마 박물관의 한 전시관이에요.",
-        "group": "rome",
-        "region": "rome",
-        "groups": [
-          "rome"
-        ],
-        "dates": [
-          "1/2 11:15~12:00"
-        ],
-        "note": "귀국일 실내 관람 · Largo di Villa Peretti 2, 테르미니역 인근 · 토요일 통상 개장, 당일 운영 확인",
-        "googleQuery": "Museo Nazionale Romano Palazzo Massimo alle Terme Roma",
-        "sort": 260
       }
     },
     {

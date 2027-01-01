@@ -42,13 +42,13 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산�
 
 저녁은 콜로세움 근처 [Pizza Forum](https://maps.app.goo.gl/L8BnNxw846Kj8iJr6){ target="_blank" rel="noopener" }에서 먹었고, 19:00 [Teatro Valle 음악회 《Dialoghi sinfonici》](https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/){ target="_blank" rel="noopener" }를 관람했습니다. 음악회 외 개별 시각은 미확인입니다. [음악회 해설 한국어 번역](concert-0101.md) · [이날 기록](itinerary.md#day-0101)
 
-## 1월 2일 · 팔라초 마시모·콜로세움과 귀국
+## 1월 2일 · 포로 로마노·팔라티노·콜로세움과 귀국
 
-<span class="status confirmed">14:15 콜로세움 예약 완료</span><span class="status confirmed">KiPoint 짐보관 예약 완료</span><span class="status recheck">비 예보 · 공항 열차 확인</span>
+<span class="status confirmed">14:15 콜로세움 예약 완료</span><span class="status confirmed">KiPoint 짐보관 예약 완료</span><span class="status recheck">강풍 주황색 경보 · 개장·열차 확인</span>
 
-- 10:00 체크아웃 → 택시로 테르미니역 → 11:00 역 안 [KiPoint](https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/)에 캐리어 3개 보관(예약 완료, 지상층 24번 승강장 근처 · 예약 확인 메일·여권 지참 및 수령증 보관). 11:15~12:00 [팔라초 마시모 국립 로마 박물관](https://museonazionaleromano.it/en/palazzo-massimo){ target="_blank" rel="noopener" }에서 고대 로마 조각·모자이크·프레스코 관람(토요일 통상 개장, 12/31 확인 · 당일 운영·입장권 확인).
-- 12:10~13:00 테르미니역 점심, 13:15 지하철 B선, 13:45까지 콜로세움 입구 → **14:15~15:30 콜로세움**. 통합권과 전원 여권 지참.
-- 15:45 전후 지하철로 테르미니역 복귀, 17:00~17:45 이른 저녁 식사, 18:00 전후 KiPoint로 이동해 18:30까지 짐 수령 목표. **18:50 전후 [Leonardo Express](https://www.trenitalia.com/en/connections/leonardo-express.html)로 FCO 이동**(19:22 전후 도착 목표, 당일 열차 시각 확인), 22:00 출발. 가능하면 더 이른 열차 이용.
+- 10:00 체크아웃 → 택시로 테르미니역 → 11:00 역 안 [KiPoint](https://www.kibag.it/deposito-bagagli-roma/deposito-bagagli-roma-termini/)에 캐리어 3개 보관(예약 완료, 지상층 24번 승강장 근처 · 예약 확인 메일·여권 지참 및 수령증 보관). 11:15 지하철 B선 Colosseo역 이동 → 11:40~13:00 포로 로마노·팔라티노 언덕 내부 관람(통합권 1회 입장, 당일 개장·안전 상태 확인).
+- 13:00~13:35 몬티에서 파니니 점심(Fuorinorma 우선, La Fraschetta Der Panino 대안), 13:45까지 콜로세움 입구 → **14:15~15:30 콜로세움**. 통합권과 전원 여권 지참.
+- 15:45 전후 지하철로 테르미니역 복귀, 17:00~17:45 테르미니역 Mercato Centrale Roma 푸드홀에서 이른 저녁 식사, 18:00 전후 KiPoint로 이동해 18:30까지 짐 수령 목표. **18:50 전후 [Leonardo Express](https://www.trenitalia.com/en/connections/leonardo-express.html)로 FCO 이동**(19:22 전후 도착 목표, 당일 열차 시각 확인), 22:00 출발. 가능하면 더 이른 열차 이용.
 - 열차에 문제가 있을 때만 테르미니역에서 공식 택시 이용: 아우렐리아누스 성벽 내부↔FCO 직행 정액 €55(12/30 확인), 차량 적재 여부 확인.
-- 검토 중: 금요일에 포로·팔라티노 내부를 관람하지 못해, 콜로세움과 공항 이동에 지장이 없으면 토요일 오전 박물관 대신 유적 관람을 고려. 당일 개장 시간과 비 예보 확인 필요.
+- [로마시 강풍 주황색 경보](https://www.comune.roma.it/web/it/notizia/allerta-vento-arancione-sabato-2-gennaio-2027.page){ target="_blank" rel="noopener" }(1/1 발표): 오전부터 강풍, 오후부터 비 예보. 개방 확인 및 당국 안내를 우선하고 안전하지 않으면 역 실내 휴식·공항 조기 이동. [24h 통합권](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/){ target="_blank" rel="noopener" }으로 포로·팔라티노를 먼저 관람 가능(1/1 확인, 당일 재확인).
 - [공식 운영](https://colosseo.it/en/opening-times-and-tickets/) · [공식 택시 요금표](https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf) · [로마 날씨](https://www.turismoroma.it/3bmeteo/?lang=it).
