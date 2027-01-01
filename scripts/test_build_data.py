@@ -24,7 +24,7 @@ class BuildDataTest(unittest.TestCase):
         days = {d['date']: d for d in build_data(ROOT)['days']}
         eve, newyear, departure = [days[d] for d in ('2026-12-31', '2027-01-01', '2027-01-02')]
         self.assertIn('23:40', ' '.join(eve['items']))
-        self.assertEqual({40, 41, 42, 44, 46, 240, 250}, set(newyear['places']))
+        self.assertEqual({41, 42, 44, 46, 47, 48, 210, 220, 240, 250, 251, 252}, set(newyear['places']))
         self.assertFalse({42, 44, 46, 62, 64} & set(eve['places']))
         self.assertFalse({60, 62, 64} & set(newyear['places']))
         self.assertTrue({50, 51, 60, 61, 65} <= set(eve['places']))
@@ -40,12 +40,16 @@ class BuildDataTest(unittest.TestCase):
         for phrase in ("Molly's Garden", 'Legami', '보르게세 공원', '자전거 반납', 'Trentaquattro Roma', '예정'):
             self.assertIn(phrase, ' '.join(eve['items']))
         self.assertFalse(any('mealId' in step for step in eve['steps']))
-        self.assertFalse(newyear['done'])  # Dinner is still planned.
-        self.assertFalse({220, 230} & {pid for step in newyear['steps'] for pid in step['places']})
-        for phrase in ('캄포 데 피오리', '산타 마리아 성당', '파올라 분수', '캄피돌리오', '비토리아노 카페', '저녁 예정'):
+        self.assertTrue(newyear['done'])
+        self.assertNotIn(230, {pid for step in newyear['steps'] for pid in step['places']})
+        self.assertEqual(newyear['placePriorities']['220'], 'main')
+        self.assertFalse(any('mealId' in step for step in newyear['steps']))
+        self.assertIn((250, 'bus'), [(s['place'], s['move']) for s in newyear['track']])
+        for phrase in ('캄포 데 피오리', '산타 마리아 성당', 'Tonnarello', '파올라 분수', '산 판크라치오', '자니콜로 전망대', '캄피돌리오', '비토리아노', '포로 로마노', '트라야누스 시장', '포리 임페리알리', '콜로세움 외부', 'Pizza Forum'):
             self.assertIn(phrase, ' '.join(newyear['items']))
         self.assertTrue(any('10:45~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
         self.assertFalse(any('DONTS' in step['text'] for step in newyear['steps']))
+        self.assertEqual([n['url'] for step in newyear['steps'] for n in step.get('nav', [])], ['https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6'])
         concert = next(step for step in newyear['steps'] if 41 in step['places'])
         self.assertIn('19:00', concert['text'])
         self.assertNotIn('한국어로 읽기', concert['text'])  # Shown as a button instead.
@@ -85,7 +89,7 @@ class BuildDataTest(unittest.TestCase):
         data = build_data(ROOT)
         meals = {m['id']: m for m in data['meals']}
         refs = [(s['mealId'], d['date']) for d in data['days'] for s in d['steps'] if 'mealId' in s]
-        self.assertEqual(len(meals), 2)
+        self.assertEqual(len(meals), 1)
         self.assertEqual(len(refs), len(meals))
         self.assertEqual({mid for mid, _ in refs}, set(meals))
         for mid, date in refs:
@@ -95,11 +99,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertNotIn('1230-lunch', meals)
         self.assertFalse({'1231-lunch', '1231-dinner'} & set(meals))
         self.assertEqual(meals['0102-lunch']['time'], '12:10~13:00')
-        dinner = meals['0101-dinner']
-        self.assertEqual(dinner['checked'], '2026-12-31')
-        self.assertEqual([r['id'] for r in dinner['candidates']], ['virginiae', 'ginepro-trastevere'])
-        self.assertTrue(all('12/31 공식 확인' in r['hours'] for r in dinner['candidates']))
-        self.assertTrue(all(r['sourceType'] == 'official' for r in dinner['candidates']))
+        self.assertNotIn('0101-dinner', meals)
 
     def test_independent_restaurant_catalog(self):
         data = build_data(ROOT)
@@ -118,7 +118,7 @@ class BuildDataTest(unittest.TestCase):
         self.assertIn('햄버거', by_id['donts-trastevere']['categories'])
         self.assertEqual(by_id['donts-trastevere']['checked'], '2026-12-31')
         active_ids = {r['id'] for meal in data['meals'] for r in meal['candidates']}
-        self.assertEqual(active_ids & set(source['additionalRestaurants']), {'ginepro-trastevere'})
+        self.assertFalse(active_ids & set(source['additionalRestaurants']))
         self.assertIn('sorbillo', ids - active_ids)  # Completed-day candidates stay independently searchable.
 
     def test_meal_photo_registry(self):
@@ -151,11 +151,10 @@ class BuildDataTest(unittest.TestCase):
         self.assertEqual(photos[assignments['michele']]['kind'], 'restaurant')
 
     def test_visited_days(self):
-        """Visited days hold a record only: no reminders, suggestions or navigation."""
+        """Visited days hold a record only; incomplete days can remain unconfirmed."""
         data = build_data(ROOT)
         states = [d['done'] for d in data['days']]
-        self.assertEqual(states, sorted(states, reverse=True))  # Recorded in order, never ahead of the trip.
-        self.assertEqual(states, [True] * 8 + [False] * 3)
+        self.assertEqual(states, [True] * 8 + [False, True, False])  # 12/31 countdown is unconfirmed.
         done = [d for d in data['days'] if d['done']]
         dates = {d['date'] for d in done}
         self.assertFalse([w for w in data['walks'] if w['properties']['date'] in dates])
@@ -164,9 +163,14 @@ class BuildDataTest(unittest.TestCase):
             self.assertEqual(day['reminders'], [])
             for step in day['steps']:
                 self.assertEqual(step['priority'], 'main')
-                self.assertNotIn('nav', step)
                 self.assertNotIn('mealId', step)
-                self.assertRegex(step['text'], r'^\d{2}:\d0')  # Times are rounded to ten minutes.
+                if day['date'] == '2027-01-01':
+                    # Confirmed restaurant map links are part of the record, not navigation plans.
+                    for link in step.get('nav', []):
+                        self.assertIn(link['url'], ('https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac', 'https://maps.app.goo.gl/L8BnNxw846Kj8iJr6'))
+                else:
+                    self.assertNotIn('nav', step)
+                    self.assertRegex(step['text'], r'^\d{2}:\d0')  # Times are rounded to ten minutes.
             visited = {pid for step in day['steps'] for pid in step['places']}
             self.assertEqual(set(day['places']) - visited, set())
             self.assertNotIn('optional', day['placePriorities'].values())

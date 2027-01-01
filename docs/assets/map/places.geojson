@@ -521,8 +521,7 @@
         ],
         "dates": [
           "12/30 저녁 방문 완료",
-          "12/31 23:40 가족 새해맞이 예정",
-          "1/1 20:30 전후 저녁"
+          "12/31 23:40 가족 새해맞이 예정"
         ],
         "note": "12/30 저녁 방문 · 12/31 자정 새해맞이 예정(공식 카운트다운 미확인)",
         "googleQuery": "Piazza Navona Rome",
@@ -1776,9 +1775,10 @@
           "rome"
         ],
         "dates": [
+          "1/1 외부 관람 완료",
           "1/2 14:15 확정"
         ],
-        "note": "기본 24시간 통합권, 가족 4인 같은 시간대",
+        "note": "1/1 외관 관람 · 1/2 내부 입장 예약 유지, 기본 24시간 통합권",
         "googleQuery": "Colosseum Rome",
         "sort": 210
       },
@@ -1801,9 +1801,10 @@
           "rome"
         ],
         "dates": [
+          "1/1 외부 관람 완료",
           "1/2 선택 · 박물관 대신 검토 중"
         ],
-        "note": "1/1 미방문 · 콜로세움과 같은 24h 통합권, 당일 개장 시간 확인 필요",
+        "note": "1/1 외부에서 포로·산티 루카 에 마르티나 성당 관람 · 내부 미입장 · 1/2 통합권 관람 검토",
         "googleQuery": "Roman Forum Rome",
         "sort": 220
       },
@@ -1878,7 +1879,7 @@
         "dates": [
           "1/1 방문 완료"
         ],
-        "note": "언덕과 파올라 분수 방문 · 정확한 시각 미확인",
+        "note": "파올라 분수 방문 · 이어 산 판크라치오 문과 전망대 이동",
         "googleQuery": "Fontana dell'Acqua Paola Roma",
         "sort": 46
       },
@@ -1926,9 +1927,9 @@
           "rome"
         ],
         "dates": [
-          "1/1 오후 카페 방문 완료"
+          "1/1 오후 방문 완료"
         ],
-        "note": "카페 이용 · 옥상 전망대는 가지 않음 · 정확한 시각 미확인",
+        "note": "62번 버스로 베네치아 광장 이동 후 계단·카페 방문 · 옥상 전망대 미방문",
         "googleQuery": "Vittoriano Piazza Venezia Roma",
         "sort": 250
       },
@@ -1988,6 +1989,106 @@
         "note": "귀국일 실내 관람 · Largo di Villa Peretti 2, 테르미니역 인근 · 토요일 통상 개장, 당일 운영 확인",
         "googleQuery": "Museo Nazionale Romano Palazzo Massimo alle Terme Roma",
         "sort": 260
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.461389,
+          41.888333
+        ]
+      },
+      "properties": {
+        "name": "산 판크라치오 문",
+        "description": "자니콜로 언덕 남쪽의 역사적인 성문이에요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 방문 완료"
+        ],
+        "note": "성문 외관 관찰",
+        "googleQuery": "Porta San Pancrazio Roma",
+        "sort": 47
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4611642,
+          41.8915748
+        ]
+      },
+      "properties": {
+        "name": "자니콜로 전망대",
+        "description": "가리발디 광장 일대에서 로마의 지붕과 돔, 주요 기념물을 내려다볼 수 있어요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 방문 완료"
+        ],
+        "note": "시내 전경 감상 · 실제 촬영 위치가 아닌 전망대 표시용",
+        "googleQuery": "Terrazza del Gianicolo Roma",
+        "sort": 48
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4860984,
+          41.8962514
+        ]
+      },
+      "properties": {
+        "name": "트라야누스 시장",
+        "description": "고대 로마의 복합 건축 유적과 밀리치에 탑이 남아 있어요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 방문 완료"
+        ],
+        "note": "시장과 밀리치에 탑 외부 관찰 · 유적 위치 표시용",
+        "googleQuery": "Mercati di Traiano Roma",
+        "sort": 251
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.487,
+          41.893327
+        ]
+      },
+      "properties": {
+        "name": "포리 임페리알리 거리",
+        "description": "베네치아 광장과 콜로세움을 잇는 거리에서 고대 로마 유적을 볼 수 있어요.",
+        "group": "rome",
+        "region": "rome",
+        "groups": [
+          "rome"
+        ],
+        "dates": [
+          "1/1 방문 완료"
+        ],
+        "note": "콜로세움 방향 도보 이동 · 거리 표시용",
+        "googleQuery": "Via dei Fori Imperiali Roma",
+        "sort": 252
       }
     }
   ]

@@ -35,13 +35,13 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산�
 - **23:40 예정 · 나보나 광장으로 도보 이동 → 00:00 가족과 새해맞이 → 00:15 전후 숙소 복귀 예정.** 공식 카운트다운·전광판은 미확인. [나보나 축제](https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page){ target="_blank" rel="noopener" } · [폭죽 조례](https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page){ target="_blank" rel="noopener" } (12/30 확인).
 - [이날 일정](itinerary.md#day-1231)
 
-## 1월 1일 · 트라스테베레·캄피돌리오와 Teatro Valle 음악회
+## 1월 1일 · 트라스테베레·고대 로마와 Teatro Valle 음악회
 
-<span class="status done">낮 일정·음악회 기록 완료</span><span class="status tentative">저녁 식사 예정</span>
+<span class="status done">방문·식사·공연 완료</span>
 
-오전에 캄포 데 피오리 광장, 트라스테베레 골목과 산타 마리아 성당, 자니콜로 언덕·파올라 분수에 다녀왔습니다. 오후에는 캄피돌리오 언덕과 비토리아노 카페에 들렀고, 저녁에는 Teatro Valle에서 해설 음악회 《Dialoghi sinfonici》를 봤습니다. DONTS Trastevere 점심, 비토리아노 옥상 전망대, 팔라티노 언덕·포로 로마노는 가지 않았습니다. 개별 시각과 점심 장소는 미확인입니다. [음악회 해설 한국어 번역](concert-0101.md) · [이날 기록](itinerary.md#day-0101)
+오전에는 캄포 데 피오리 광장과 트라스테베레 골목·산타 마리아 성당 내부를 관람하고, [Tonnarello](https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac){ target="_blank" rel="noopener" }에서 점심을 먹었습니다. 아쿠아 파올라 분수, 산 판크라치오 문, 자니콜로 전망대에 들른 뒤 걸어 내려와 62번 버스로 베네치아 광장에 이동했습니다. 오후에는 비토리아노 계단·카페, 캄피돌리오 광장, 포로 로마노 외부(산티 루카 에 마르티나 성당), 트라야누스 시장·밀리치에 탑 외부를 둘러보고 포리 임페리알리 거리를 걸어 콜로세움 외부를 관람했습니다.
 
-- **20:30 전후 저녁 예정**: [Virginiae](https://ristorantevirginiae.it/primo-gennaio-roma-cosa-e-aperto/){ target="_blank" rel="noopener" } 18:30~22:00(평소 메뉴), 대안 [Ginepro Trastevere](https://gineprotrastevere.it/){ target="_blank" rel="noopener" } 10:00~02:00(공휴일 포함). 12/31 공식 확인, 당일 좌석·가격 확인 후 숙소에서 짐 정리.
+저녁은 콜로세움 근처 [Pizza Forum](https://maps.app.goo.gl/L8BnNxw846Kj8iJr6){ target="_blank" rel="noopener" }에서 먹었고, 19:00 Teatro Valle 음악회 《Dialoghi sinfonici》를 관람했습니다. 비토리아노 옥상 전망대, 팔라티노 언덕·포로 로마노 내부, 산 피에트로 인 빈콜리 성당은 생략했습니다. 음악회 외 개별 시각은 미확인입니다. [음악회 해설 한국어 번역](concert-0101.md) · [이날 기록](itinerary.md#day-0101)
 
 ## 1월 2일 · 팔라초 마시모·콜로세움과 귀국
 
@@ -51,5 +51,5 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산�
 - 12:10~13:00 테르미니역 점심, 13:15 지하철 B선, 13:45까지 콜로세움 입구 → **14:15~15:30 콜로세움**. 통합권과 전원 여권 지참.
 - 15:45 전후 지하철로 테르미니역 복귀, 16:15 짐 수령, **16:35 또는 16:50 [Leonardo Express](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf)로 FCO 이동**(17:07·17:22 도착, 12/31 확인), 22:00 출발.
 - 열차에 문제가 있을 때만 테르미니역에서 공식 택시 이용: 아우렐리아누스 성벽 내부↔FCO 직행 정액 €55(12/30 확인), 차량 적재 여부 확인.
-- 검토 중: 금요일에 포로·팔라티노를 관람하지 못해, 콜로세움과 공항 이동에 지장이 없으면 토요일 오전 박물관 대신 유적 관람을 고려. 당일 개장 시간과 비 예보 확인 필요.
+- 검토 중: 금요일에 포로·팔라티노 내부를 관람하지 못해, 콜로세움과 공항 이동에 지장이 없으면 토요일 오전 박물관 대신 유적 관람을 고려. 당일 개장 시간과 비 예보 확인 필요.
 - [공식 운영](https://colosseo.it/en/opening-times-and-tickets/) · [공식 택시 요금표](https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf) · [로마 날씨](https://www.turismoroma.it/3bmeteo/?lang=it).

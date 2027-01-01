@@ -455,7 +455,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
   return <section className="steps-section" aria-labelledby="steps-title">
     <div id="steps" className="anchor" />
     <SectionHeading titleId="steps-title" overline="TIMELINE" title={day.done ? '이날 한 일' : '이동·방문 순서'}
-      help={day.done ? '시각은 10분 단위로 적었습니다.' : '목표·잠정 시각은 현장 상황에 맞게 조정하세요.'} />
+      help={day.done ? '확인된 시각만 기록했습니다.' : '목표·잠정 시각은 현장 상황에 맞게 조정하세요.'} />
     <ol className="timeline">
       {day.steps.map((step, index) => {
         const placeId = step.places.length === 1 ? step.places[0] : null;

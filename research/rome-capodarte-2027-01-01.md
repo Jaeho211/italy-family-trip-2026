@@ -46,3 +46,16 @@
 - **번역 방법:** 이탈리아어 음성을 Scriptivox로 자동 받아쓰고 AI로 한국어로 옮겼다. 명백한 오인식은 문맥과 공식 곡목으로 고치고 `docs/concert-0101.md` 끝에 목록으로 남겼다. 사람이 원음과 대조한 검수는 하지 않았다. 진행자가 지휘자 Germano Neri인지는 녹음에서 이름으로 확인되지 않아 공식 출연진으로만 적는다.
 - **예정:** 20:30 전후 저녁. 실제 완료 여부 미확인.
 - **확인일:** 2027-01-01.
+
+## 2027-01-01 · 실제 방문 최종 정리 및 지도 근거
+
+사용자 방문 기록으로 점심 Tonnarello, 저녁 Pizza Forum, 산 판크라치오 문, 자니콜로 전망대, 62번 버스 이동, 캄피돌리오 광장, 포로 로마노 외부, 트라야누스 시장·밀리치에 탑 외부, 포리 임페리알리 거리, 콜로세움 외부, Teatro Valle 음악회를 확인했다. 시장과 성당은 외관 관찰이며 내부 입장은 확인하지 않았다. 개별 시각은 음악회 19:00 외 미확인이다.
+
+- 점심 [사용자 제공 지도](https://maps.app.goo.gl/m9jtpeidD7rxZk8v8?g_st=ac), 저녁 [사용자 제공 지도](https://maps.app.goo.gl/L8BnNxw846Kj8iJr6). 상호와 방문은 사용자 확인, 단축 링크 자체는 별도 검증하지 못했다.
+- 산 판크라치오 문: [Wikidata 공개 좌표](https://www.wikidata.org/wiki/Q2000448), 41°53′18″N 12°27′41″E.
+- 자니콜로 전망대: [로마시 산책로 안내](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF75587), [공개 전망대 위치](https://www.coordinatesmarker.com/coordinates/1231046-gianicolo), 41.8915748 N / 12.4611642 E. 지도는 장소 표시용이다.
+- 트라야누스 시장: [로마시 공식 관광 안내](https://turismoroma.it/it/luoghi/mercati-di-traiano-museo-dei-fori-imperiali), 41.8962514 N / 12.4860984 E. 유적의 표시용 위치이며 실제 관람한 길은 아니다.
+- 포리 임페리알리 거리: [로마시 공식 관광 안내](https://www.turismoroma.it/it/luoghi/dei-fori-imperiali), 41.893327 N / 12.487000 E.
+- 포로 로마노에서 보이는 산티 루카 에 마르티나 성당: [로마시 공식 관광 안내](https://www.turismoroma.it/it/node/795).
+
+좌표·장소 정보 확인일: 2027-01-01. 과거 방문 기록의 표시용이며 향후 실제 입구·길찾기는 재방문 시 공식 안내로 재확인한다.
