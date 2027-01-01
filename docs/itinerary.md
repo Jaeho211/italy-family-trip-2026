@@ -241,40 +241,31 @@
 </div>
 
 <div class="day-card" id="day-0101">
-  <h3>1월 1일 금요일 · 트라스테베레·고대 로마와 Teatro Valle</h3>
+  <h3>1월 1일 금요일 · 트라스테베레·캄피돌리오와 Teatro Valle 음악회</h3>
   <p class="day-card__meta">10일차 · 로마 5/5박</p>
-  <span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span><span class="status recheck">날씨·교통통제 확인</span>
-  <p class="route">숙소 → Campo de’ Fiori → Ponte Sisto → Trastevere → Fontana dell’Acqua Paola → DONTS Trastevere → Vittoriano → Palatine Hill → Roman Forum → Piazza del Campidoglio → Teatro Valle → 나보나 저녁 → 숙소</p>
+  <span class="status done">낮 일정·음악회 기록 완료</span><span class="status tentative">저녁 식사 예정</span>
+  <p class="route">숙소 → Campo de’ Fiori → Trastevere → Gianicolo·Fontana dell’Acqua Paola → Piazza del Campidoglio → Vittoriano 카페 → Teatro Valle → 나보나 저녁(예정) → 숙소</p>
   <ul class="day-reminders" aria-label="준비·확인할 것">
-    <li>방문 전 · 통합권과 전원 여권 지참, 저녁에 귀국 짐 정리.</li>
+    <li>오늘 밤 · 귀국 짐 정리, 내일 쓸 여권·콜로세움 통합권 챙기기.</li>
   </ul>
   <ul>
-    <li>10:00 숙소 출발</li>
-    <li data-place-ids="42">10:10 캄포 데 피오리 광장</li>
-    <li data-place-ids="44">10:35 시스토 다리 → 트라스테베레 골목과 산타 마리아 성당</li>
-    <li data-place-ids="46">11:15 자니콜로 언덕·파올라 분수에서 로마 시내 전망</li>
-    <li><strong>12:00 DONTS Trastevere 점심</strong> · 스매시버거(Via di San Cosimato 4). 자니콜로 전망대에서 내리막 도보 약 1.1km·13분. <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;origin=41.89146%2C12.46077&amp;destination=DONTS+Trastevere+Via+di+San+Cosimato+4+Roma&amp;travelmode=walking" target="_blank" rel="noopener">전망대→식당</a></li>
-    <li>12:35 식당 출발 · 가리발디 다리와 유대인 지구를 지나 비토리아노까지 도보 약 1.8km·22분. <a class="step-nav" href="https://www.google.com/maps/dir/?api=1&amp;origin=DONTS+Trastevere+Via+di+San+Cosimato+4+Roma&amp;destination=Vittoriano+Piazza+Venezia+Roma&amp;travelmode=walking" target="_blank" rel="noopener">식당→비토리아노</a></li>
-    <li data-place-ids="250"><strong>13:00 비토리아노 옥상 전망대</strong> · 조국의 제단 기념관과 로마 전경. 신정 09:30~17:30, 마지막 입장 16:45(12/31 확인)</li>
-    <li>13:40 팔라티노 입구(Via di San Gregorio 30)로 이동</li>
-    <li data-place-ids="230,220"><strong>14:15~16:15 팔라티노 언덕 → 포로 로마노</strong> · 다음 날 14:15 콜로세움 예약의 24h 통합권 사용. 14:15 전에 입장하지 않으며, 신정 16:30 폐장(마지막 입장 15:30)</li>
-    <li data-place-ids="240">16:20 캄피돌리오 언덕 · 미켈란젤로 광장과 포로 로마노 전망</li>
-    <li>17:00 카페·간식</li>
-    <li data-place-ids="41">17:35 Teatro Valle 앞에서 줄과 입장 방법 확인</li>
-    <li data-place-ids="41"><strong>18:15 Teatro Valle 도착 → 19:00~20:15 《Dialoghi sinfonici》</strong> · 오케스트라 연주와 지휘자의 해설, 관객 문답(이탈리아어). 무료 선착순</li>
-    <li data-meal-id="0101-dinner" data-place-ids="40,7">20:30 전후 저녁 · 신정 영업 확인: Virginiae 우선(18:30~22:00) / Ginepro 대안(10:00~02:00) → 숙소 복귀 및 귀국 짐 정리</li>
+    <li data-place-ids="42">오전 캄포 데 피오리 광장에 들렀어요.</li>
+    <li data-place-ids="44">트라스테베레 골목과 산타 마리아 성당(Santa Maria in Trastevere)에 다녀왔어요.</li>
+    <li data-place-ids="46">자니콜로 언덕에 올라 파올라 분수에 들렀어요.</li>
+    <li data-place-ids="240">오후 캄피돌리오 언덕에 다녀왔어요.</li>
+    <li data-place-ids="250">오후 비토리아노 카페에 들렀어요.</li>
+    <li data-place-ids="41">19:00 Teatro Valle에서 해설 음악회 《Dialoghi sinfonici》를 봤어요. 브람스, 생상스, 모차르트, 바흐, 폰키엘리의 곡을 이탈리아어 해설과 함께 들었고, 관객도 지휘에 맞춰 손뼉을 쳤어요. <a class="step-doc" href="concert-0101.md">음악회 해설 한국어로 읽기</a></li>
+    <li data-meal-id="0101-dinner" data-place-ids="40,7">20:30 전후 저녁 예정 · 신정 영업 확인: Virginiae 우선(18:30~22:00) / Ginepro 대안(10:00~02:00) → 숙소 복귀 및 귀국 짐 정리</li>
   </ul>
   <details class="day-details">
-    <summary>통합권·신정 운영 안내</summary>
+    <summary>계획과 달라진 점</summary>
     <ul>
-      <li>24h 기본 통합권은 콜로세움 예약 입장 전후 24시간 이내 포로 로마노·팔라티노 통합 구역 1회 입장이 가능합니다. 1/1 14:15부터 이용할 수 있어요.</li>
-      <li>1/1 특별 개장 08:30~16:30(마지막 입장 15:30). 일부 특별 관람 구역은 휴관합니다.</li>
-      <li>Rome Parade는 15:30~18:30 포폴로·스페인 광장·코르소 거리 등을 지나며 도로 통제가 있어요. 정오 스페인 광장 음악회와 퍼레이드는 관람하지 않아요.</li>
-      <li>Teatro Valle(Via del Teatro Valle 21) 공연은 약 75분이며 좌석이 찰 때까지 무료입장이에요(12/31 확인). 입장 시작 시각·별도 표 배부 여부는 현장에서 확인.</li>
-      <li>DONTS 공식 매장 안내: 연중무휴 12:00~다음 날 02:00(12/31 확인). 당일 영업·가격 재확인. <a href="https://dontsofficial.com/store" target="_blank" rel="noopener">매장 안내</a> · <a href="https://dontsofficial.com/menu" target="_blank" rel="noopener">메뉴</a></li>
-      <li>비토리아노 전망대는 유료이며 가족과 함께 옥상까지 올라가요. 신정 특별 개장 09:30~17:30, 마지막 입장 16:45(12/31 확인).</li>
+      <li>DONTS Trastevere 점심, 비토리아노 옥상 전망대, 팔라티노 언덕·포로 로마노는 가지 않았어요.</li>
+      <li>팔라티노·포로 로마노를 1/2 오전에 볼지는 검토 중이에요.</li>
+      <li>점심 장소와 개별 방문 시각, 캄피돌리오와 비토리아노 카페의 순서는 확인하지 못했어요.</li>
+      <li>저녁 식사는 아직 예정이에요.</li>
     </ul>
-    <p><a href="https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/" target="_blank" rel="noopener">24h 통합권 규정</a> · <a href="https://colosseo.it/en/event/special-opening-on-january-1-2027/" target="_blank" rel="noopener">1/1 특별 개장</a> · <a href="https://colosseo.it/come-arrivare/" target="_blank" rel="noopener">팔라티노 입구</a> · <a href="https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/" target="_blank" rel="noopener">퍼레이드·교통통제</a> · <a href="https://vive.cultura.gov.it/en/info-and-timetables-1" target="_blank" rel="noopener">비토리아노 전망대</a> · <a href="https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/" target="_blank" rel="noopener">Teatro Valle 공연</a></p>
+    <p><a href="https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/" target="_blank" rel="noopener">Teatro Valle 공연 공식 안내</a></p>
   </details>
 </div>
 
@@ -290,6 +281,7 @@
   <ul>
     <li data-place-ids="7,4">10:00 숙소 체크아웃 → 택시로 테르미니역 이동 → 10:30 역 안 KiPoint(Via Giolitti 34, 24번 승강장 근처)에 짐 맡기기 · 자리가 없으면 Stow Your Bags(Via Filippo Turati 52)</li>
     <li data-place-ids="260">10:45~12:00 팔라초 마시모 국립 로마 박물관 · 고대 로마 조각·모자이크·프레스코 벽화, 실내 관람. 토요일 통상 개장(12/31 확인), 당일 운영·입장권 확인</li>
+    <li data-place-ids="230,220" data-priority="optional">검토 중 · 금요일에 가지 못한 팔라티노 언덕·포로 로마노를 박물관 대신 관람. 콜로세움과 같은 24h 통합권을 쓰며, 당일 개장 시간과 비를 확인한 뒤 정해요.</li>
     <li data-meal-id="0102-lunch">12:10~13:00 테르미니역에서 점심 → 13:15 지하철 B선 두 정거장 → 13:45까지 콜로세움 입구 도착</li>
     <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
     <li data-place-ids="4">15:45 전후 지하철 B선으로 테르미니역 복귀 → 16:15 짐 수령</li>
@@ -300,8 +292,8 @@
   <details class="day-details">
     <summary>운영·예약 및 비 예보</summary>
     <ul>
-      <li>12/30 확인 예보에서 1/2에 비, 특히 오후 강수 가능성이 있어 야외 유적을 금요일로 앞당겼습니다. 예보는 변동될 수 있어요.</li>
-      <li>금요일 포로·팔라티노를 관람하지 못한 경우에만 토요일 오전 박물관 대신 유적 관람을 검토합니다. 콜로세움과 공항 이동 우선.</li>
+      <li>12/30 확인 예보에서 1/2에 비, 특히 오후 강수 가능성이 있어 야외 유적을 금요일로 앞당겼지만 관람하지 못했습니다. 예보는 변동될 수 있어요.</li>
+      <li>금요일에 포로·팔라티노를 관람하지 못해, 토요일 오전 박물관 대신 유적을 볼지 검토 중입니다. 콜로세움과 공항 이동 우선.</li>
       <li>2026년 12월 4일 예약 확인: 2027년 1월 2일 14:15 가족 4인 발권 완료 · 어린이 무료표 포함, 전원 여권 지참.</li>
       <li>팔라초 마시모(Largo di Villa Peretti 2)는 토요일 통상 개장, 테르미니역 인근입니다. 1/2 별도 휴관 여부와 입장권은 방문 당일 확인(12/31 확인).</li>
       <li>KiPoint는 매일 07:00~21:00로 안내되지만 1/2 영업은 공식 화면에서 확인하지 못했어요(검증 필요). 예비 보관함 Stow Your Bags는 연중무휴 07:00~23:00 안내.</li>
@@ -317,5 +309,5 @@
 - 12월 25일 아말피는 날씨 조건부입니다. 취소 시 나폴리 실내·식사 중심 회복일로 전환합니다.
 - 12월 24일 MANN 도착이 늦어지면 관람을 무리하게 압축하지 않고, 27일 오후 나폴리 도보 구간과 교환합니다.
 - 12월 30일 비·안개·결빙 우려가 크면 치비타·볼세나·오르비에토 렌터카 일정을 다시 판단합니다.
-- 12월 31일 23:40 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일은 비토리아노를 포로·팔라티노 전에 방문하며, 통합권 입장 시각인 14:15와 폐장 16:30을 지킵니다. Teatro Valle 공연에 자리가 없으면 나보나 저녁을 앞당깁니다.
-- 1월 2일 비가 예상되어 포로·팔라티노를 1/1로 이동합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 테르미니역에서 16:35~16:50 공항 열차를 타는 것을 우선합니다.
+- 12월 31일 23:40 나보나 광장 새해맞이 계획은 확정하되 혼잡·폭죽 등 안전 상황에 따라 숙소로 전환합니다. 1월 1일 Teatro Valle 공연은 관람했고, 포로·팔라티노는 가지 않았습니다.
+- 포로·팔라티노를 1월 2일 오전 박물관 대신 볼지는 날씨와 개장 시간을 확인한 뒤 정합니다. 귀국일 일정이 밀리면 나머지 관광을 생략하고 테르미니역에서 16:35~16:50 공항 열차를 타는 것을 우선합니다.

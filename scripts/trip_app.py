@@ -5,6 +5,8 @@ from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 
+from render_documents import DOCUMENTS
+
 
 class Element:
     def __init__(self, tag='', attrs=()):
@@ -62,7 +64,7 @@ CONTEXT = {
     '1229': ('rome', 7, '로마', '바티칸과 쿠폴라를 둘러보고, 저녁에는 발레와 휴식으로 각자의 시간을 보냈어요.'),
     '1230': ('civita', 7, '치비타 · 볼세나 · 오르비에토', '치비타의 절벽 마을, 볼세나 호수와 오르비에토 두오모·성 패트릭 우물을 둘러봤어요.'),
     '1231': ('rome', 7, '로마', '브런치, 트레비 분수와 인근 산티 빈첸초 에 아나스타시오 성당, 스페인 광장과 트리니타 데이 몬티 성당, Legami 쇼핑과 보르게세 공원 자전거를 즐겼어요. 밤에는 나보나 광장에서 새해를 맞이할 예정이에요.'),
-    '0101': ('rome', 7, '로마', '트라스테베레·자니콜로 언덕과 고대 로마 유적을 둘러본 뒤, 저녁에는 Teatro Valle에서 공연을 봐요.'),
+    '0101': ('rome', 7, '로마', '캄포 데 피오리와 트라스테베레, 자니콜로 언덕, 캄피돌리오를 둘러보고, 저녁에는 Teatro Valle에서 해설 음악회를 봤어요.'),
     '0102': ('rome', 7, '로마 · 귀국', '팔라초 마시모 박물관과 콜로세움을 관람하고, 테르미니역에서 짐을 찾아 공항으로 이동해요.'),
 }
 
@@ -70,7 +72,7 @@ CONTEXT = {
 def step_text(li):
     """Step wording without its navigation links, which the UI shows as buttons."""
     return ''.join(c.text() if isinstance(c, Element) else c for c in li.children
-                   if not (isinstance(c, Element) and 'step-nav' in c.attrs.get('class', '').split())).strip()
+                   if not (isinstance(c, Element) and {'step-nav', 'step-doc'} & set(c.attrs.get('class', '').split()))).strip()
 
 
 # How the family reached a stop. Unstated short hops stay 'walk' (shown as 도보·근처 이동).
@@ -130,6 +132,11 @@ def build_data(root):
                         raise ValueError(f'Invalid navigation link in {key}: {nav}')
                     if nav:
                         step['nav'] = nav
+                    for a in c.find('a', 'step-doc'):  # One of this site's own public documents.
+                        slug = a.attrs.get('href', '').removesuffix('.md')
+                        if slug not in DOCUMENTS or not a.text():
+                            raise ValueError(f'Invalid document link in {key}: {slug}')
+                        step['doc'] = dict(label=a.text(), slug=slug)
                     if c.attrs.get('data-meal-id'):
                         step['mealId'] = c.attrs['data-meal-id']
                     steps.append(step)

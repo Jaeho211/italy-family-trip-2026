@@ -35,15 +35,13 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산�
 - **23:40 예정 · 나보나 광장으로 도보 이동 → 00:00 가족과 새해맞이 → 00:15 전후 숙소 복귀 예정.** 공식 카운트다운·전광판은 미확인. [나보나 축제](https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page){ target="_blank" rel="noopener" } · [폭죽 조례](https://www.comune.roma.it/web/it/notizia/capodanno-2027-botti-vietati-ordinanza.page){ target="_blank" rel="noopener" } (12/30 확인).
 - [이날 일정](itinerary.md#day-1231)
 
-## 1월 1일 · 트라스테베레·고대 로마와 Teatro Valle
+## 1월 1일 · 트라스테베레·캄피돌리오와 Teatro Valle 음악회
 
-<span class="status confirmed">포로·팔라티노 관람일 변경</span><span class="status verified">신정 특별 개장 확인</span>
+<span class="status done">낮 일정·음악회 기록 완료</span><span class="status tentative">저녁 식사 예정</span>
 
-- 10:00 출발 → 10:10 캄포 데 피오리 → 10:35 시스토 다리·트라스테베레 → 11:15 자니콜로 언덕·파올라 분수 → **12:00 [DONTS Trastevere](https://dontsofficial.com/store){ target="_blank" rel="noopener" } 점심**(Via di San Cosimato 4, 연중무휴 12:00~02:00 공식 안내, 12/31 확인·당일 재확인). 전망대에서 도보 약 13분. 12:35 식당 출발, 가리발디 다리를 건너 비토리아노까지 도보 약 22분. 핀초·포폴로 광장과 정오 스페인 광장 음악회는 생략.
-- **13:00 [비토리아노 옥상 전망대](https://vive.cultura.gov.it/en/info-and-timetables-1){ target="_blank" rel="noopener" }**: 신정 09:30~17:30, 마지막 입장 16:45(12/31 확인). 13:40 팔라티노 입구로 이동.
-- **14:15~16:15 팔라티노 → 포로 로마노**: 1/2 14:15 콜로세움 예약 전 24시간 이내 통합 구역 1회 입장 가능. 1/1 14:15 이후 입장해야 하며 마지막 입장 15:30, 폐장 16:30. 일부 특별 구역 휴관.
-- 16:20 캄피돌리오 언덕 → 17:00 카페·간식 → 17:35 Teatro Valle 줄 확인, 18:15 도착 → **19:00~20:15 [《Dialoghi sinfonici》](https://culture.roma.it/evento-capodarte/dialoghi-sinfonici-il-suono-dei-gesti/){ target="_blank" rel="noopener" }**(무료 선착순, 12/31 확인). 20:30 전후 신정 영업 확인 식당에서 저녁: [Virginiae](https://ristorantevirginiae.it/primo-gennaio-roma-cosa-e-aperto/){ target="_blank" rel="noopener" } 18:30~22:00(평소 메뉴), 대안 [Ginepro Trastevere](https://gineprotrastevere.it/){ target="_blank" rel="noopener" } 10:00~02:00(공휴일 포함). 12/31 공식 확인, 당일 좌석·가격 확인 후 숙소에서 짐 정리.
-- [통합권 규정](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/){ target="_blank" rel="noopener" } · [특별 개장](https://colosseo.it/en/event/special-opening-on-january-1-2027/){ target="_blank" rel="noopener" } · [퍼레이드 교통 안내](https://romamobilita.it/infomobilita/venerdi-1-gennaio-parata-in-centro/){ target="_blank" rel="noopener" } (12/30 확인).
+오전에 캄포 데 피오리 광장, 트라스테베레 골목과 산타 마리아 성당, 자니콜로 언덕·파올라 분수에 다녀왔습니다. 오후에는 캄피돌리오 언덕과 비토리아노 카페에 들렀고, 저녁에는 Teatro Valle에서 해설 음악회 《Dialoghi sinfonici》를 봤습니다. DONTS Trastevere 점심, 비토리아노 옥상 전망대, 팔라티노 언덕·포로 로마노는 가지 않았습니다. 개별 시각과 점심 장소는 미확인입니다. [음악회 해설 한국어 번역](concert-0101.md) · [이날 기록](itinerary.md#day-0101)
+
+- **20:30 전후 저녁 예정**: [Virginiae](https://ristorantevirginiae.it/primo-gennaio-roma-cosa-e-aperto/){ target="_blank" rel="noopener" } 18:30~22:00(평소 메뉴), 대안 [Ginepro Trastevere](https://gineprotrastevere.it/){ target="_blank" rel="noopener" } 10:00~02:00(공휴일 포함). 12/31 공식 확인, 당일 좌석·가격 확인 후 숙소에서 짐 정리.
 
 ## 1월 2일 · 팔라초 마시모·콜로세움과 귀국
 
@@ -53,5 +51,5 @@ Molly's Garden에서 브런치를 먹고 트레비 분수, 바로 맞은편 산�
 - 12:10~13:00 테르미니역 점심, 13:15 지하철 B선, 13:45까지 콜로세움 입구 → **14:15~15:30 콜로세움**. 통합권과 전원 여권 지참.
 - 15:45 전후 지하철로 테르미니역 복귀, 16:15 짐 수령, **16:35 또는 16:50 [Leonardo Express](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/collegamenti/orari-leonardo-express.pdf)로 FCO 이동**(17:07·17:22 도착, 12/31 확인), 22:00 출발.
 - 열차에 문제가 있을 때만 테르미니역에서 공식 택시 이용: 아우렐리아누스 성벽 내부↔FCO 직행 정액 €55(12/30 확인), 차량 적재 여부 확인.
-- 12/30 기준 토요일 비 예보로 포로·팔라티노는 금요일에 관람. 금요일 미관람 시에는 콜로세움과 공항 이동에 지장 없는 경우에만 토요일 오전 박물관 대신 유적 관람을 고려.
+- 검토 중: 금요일에 포로·팔라티노를 관람하지 못해, 콜로세움과 공항 이동에 지장이 없으면 토요일 오전 박물관 대신 유적 관람을 고려. 당일 개장 시간과 비 예보 확인 필요.
 - [공식 운영](https://colosseo.it/en/opening-times-and-tickets/) · [공식 택시 요금표](https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf) · [로마 날씨](https://www.turismoroma.it/3bmeteo/?lang=it).

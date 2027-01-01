@@ -24,7 +24,7 @@ class BuildDataTest(unittest.TestCase):
         days = {d['date']: d for d in build_data(ROOT)['days']}
         eve, newyear, departure = [days[d] for d in ('2026-12-31', '2027-01-01', '2027-01-02')]
         self.assertIn('23:40', ' '.join(eve['items']))
-        self.assertTrue({42, 44, 46, 220, 230, 240, 250} <= set(newyear['places']))
+        self.assertEqual({40, 41, 42, 44, 46, 240, 250}, set(newyear['places']))
         self.assertFalse({42, 44, 46, 62, 64} & set(eve['places']))
         self.assertFalse({60, 62, 64} & set(newyear['places']))
         self.assertTrue({50, 51, 60, 61, 65} <= set(eve['places']))
@@ -40,23 +40,22 @@ class BuildDataTest(unittest.TestCase):
         for phrase in ("Molly's Garden", 'Legami', '보르게세 공원', '자전거 반납', 'Trentaquattro Roma', '예정'):
             self.assertIn(phrase, ' '.join(eve['items']))
         self.assertFalse(any('mealId' in step for step in eve['steps']))
-        self.assertTrue(any('14:15' in step['text'] and {220,230} <= set(step['places']) for step in newyear['steps']))
-        terrace = next(i for i, step in enumerate(newyear['steps']) if 250 in step['places'])
-        forum = next(i for i, step in enumerate(newyear['steps']) if 220 in step['places'])
-        self.assertLess(terrace, forum)
+        self.assertFalse(newyear['done'])  # Dinner is still planned.
+        self.assertFalse({220, 230} & {pid for step in newyear['steps'] for pid in step['places']})
+        for phrase in ('캄포 데 피오리', '산타 마리아 성당', '파올라 분수', '캄피돌리오', '비토리아노 카페', '저녁 예정'):
+            self.assertIn(phrase, ' '.join(newyear['items']))
         self.assertTrue(any('10:45~12:00' in step['text'] and 260 in step['places'] for step in departure['steps']))
-        lunch = next(step for step in newyear['steps'] if 'DONTS Trastevere' in step['text'])
-        self.assertIn('12:00', lunch['text'])
-        self.assertIn('13분', lunch['text'])
-        self.assertEqual(lunch['nav'][0]['label'], '전망대→식당')
-        transfer = next(step for step in newyear['steps'] if '12:35' in step['text'])
-        self.assertIn('22분', transfer['text'])
-        self.assertEqual(transfer['nav'][0]['label'], '식당→비토리아노')
-        self.assertTrue(any('19:00' in step['text'] and 41 in step['places'] for step in newyear['steps']))
-        self.assertFalse({220, 230} & set(departure['places']))
+        self.assertFalse(any('DONTS' in step['text'] for step in newyear['steps']))
+        concert = next(step for step in newyear['steps'] if 41 in step['places'])
+        self.assertIn('19:00', concert['text'])
+        self.assertNotIn('한국어로 읽기', concert['text'])  # Shown as a button instead.
+        self.assertEqual(concert['doc'], {'label': '음악회 해설 한국어로 읽기', 'slug': 'concert-0101'})
+        # The missed ruins are only an undecided alternative to the museum.
+        ruins = next(step for step in departure['steps'] if {220, 230} <= set(step['places']))
+        self.assertEqual(ruins['priority'], 'optional')
+        self.assertIn('검토 중', ruins['text'])
+        self.assertEqual({departure['placePriorities'][pid] for pid in ('220', '230')}, {'optional'})
         self.assertIn(210, departure['places'])
-        self.assertTrue(any('14:15' in step['text'] and {220, 230} <= set(step['places'])
-                            for step in newyear['steps']))
         self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
                             for step in departure['steps']))
         self.assertIn('16:35', ' '.join(departure['items']))
@@ -288,6 +287,13 @@ class BuildDataTest(unittest.TestCase):
         checklist = (ROOT / 'docs/checklist.md').read_text(encoding='utf-8')
         self.assertEqual(docs["checklist"]["html"].count("☐"), checklist.count('- [ ] '))
         self.assertNotIn("research", docs)
+        self.assertIn('href="#/docs/concert-0101"', docs["itinerary"]["html"])
+        concert = docs["concert-0101"]["html"]
+        for anchor in ('brahms', 'saint-saens', 'mozart', 'bach', 'conductor', 'ponchielli'):
+            self.assertIn(f'id="{anchor}"', concert)
+            self.assertIn(f'href="#/docs/concert-0101/{anchor}"', concert)
+        self.assertIn('href="#/docs/itinerary/day-0101"', concert)
+        self.assertIn('AI로 번역', concert)
         self.assertTrue(all(d["html"] for d in docs.values()))
 
     def test_generated_data(self):

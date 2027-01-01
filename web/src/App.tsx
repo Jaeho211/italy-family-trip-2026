@@ -15,7 +15,7 @@ import type { Walk } from './MapPage';
 import type { TrackStop } from './track';
 import './styles.css';
 
-type TripStep = { text: string; places: number[]; priority: string; mealId?: string; nav?: { label: string; url: string }[] };
+type TripStep = { text: string; places: number[]; priority: string; mealId?: string; nav?: { label: string; url: string }[]; doc?: { label: string; slug: string } };
 type TripDay = {
   id: string; date: string; title: string; subtitle: string; city: string;
   region: string; meta: string; route: string; steps: TripStep[];
@@ -391,6 +391,10 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
       <Icon name="car" size={18} />{link.label}</a>)}
   </div> : null;
 
+  const docLink = (step: TripStep) => step.doc ? <div className="step-nav-links">
+    <a href={'#/docs/' + step.doc.slug}><Icon name="doc" size={18} />{step.doc.label}</a>
+  </div> : null;
+
   // Feature photography belongs to the actual sightseeing stop, not a preceding
   // transfer. Only verified, single-place steps receive a photograph.
   const lastPhotoStep = new Map<number, number>();
@@ -473,6 +477,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
                 {placeId !== null && introIds(step.places, index).includes(placeId) && <p className="feature-place-intro">{place?.description}</p>}
                 <p>{rest}</p>
                 {navLinks(step)}
+                {docLink(step)}
                 {placeLinks(step.places)}
                 {mealLink(step)}
               </div>
@@ -488,6 +493,7 @@ function Steps({ day, data }: {day: TripDay; data: TripData}) {
             {stripPhotos.has(index) && photoStrip(stripPhotos.get(index)!)}
             {placeIntros(introIds(step.places, index))}
             {navLinks(step)}
+            {docLink(step)}
             {placeLinks(step.places.filter(id => !stripPhotos.get(index)?.includes(id)))}
             {mealLink(step)}
           </div>

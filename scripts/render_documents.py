@@ -8,7 +8,8 @@ import markdown
 DOCUMENTS = {
     "itinerary": "전체 상세 일정", "checklist": "출발 전 체크리스트",
     "accommodation": "숙소 안내", "rome": "로마", "naples": "나폴리·폼페이",
-    "day-trips": "근교 여행", "decisions": "결정 기록", "reservations": "예약 현황",
+    "day-trips": "근교 여행", "concert-0101": "1/1 음악회 해설",
+    "decisions": "결정 기록", "reservations": "예약 현황",
 }
 BASE = "/italy-family-trip-2026/"
 
