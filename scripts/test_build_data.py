@@ -294,6 +294,11 @@ class BuildDataTest(unittest.TestCase):
             self.assertIn(f'href="#/docs/concert-0101/{anchor}"', concert)
         self.assertIn('href="#/docs/itinerary/day-0101"', concert)
         self.assertIn('AI로 번역', concert)
+        # Every public document must be reachable through the React hash route.
+        app = (ROOT / 'web/src/App.tsx').read_text(encoding='utf-8')
+        self.assertIn(r'/^#\/docs\/([a-z0-9-]+)(?:', app)
+        for slug in docs:
+            self.assertRegex(slug, r'^[a-z0-9-]+$')
         self.assertTrue(all(d["html"] for d in docs.values()))
 
     def test_generated_data(self):

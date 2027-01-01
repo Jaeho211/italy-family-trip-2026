@@ -584,7 +584,7 @@ export default function App() {
   const reservationsView = hash === '#/reservations';
   const mealRoute = hash.match(/^#\/meal\/([0-9]{4}-(?:lunch|dinner))$/);
   const meal = data?.meals?.find(item => item.id === mealRoute?.[1]);
-  const documentRoute = hash.match(/^#\/docs\/([a-z-]+)(?:\/([^/]+))?$/);
+  const documentRoute = hash.match(/^#\/docs\/([a-z0-9-]+)(?:\/([^/]+))?$/);
   const foodView = hash === '#/food';
   const restaurantView = hash === '#/restaurants' || hash.startsWith('#/restaurants?');
 
