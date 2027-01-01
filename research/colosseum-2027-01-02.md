@@ -168,3 +168,10 @@
 - 사용자 결정: 콜로세움 관람 후 역으로 돌아와 16:00~17:00 장난감·문구 쇼핑, 카페 휴식.
 - 역 상업시설의 공식 안내: [FAO Schwarz](https://www.gsretail.it/en/store/fao-schwarz-roma-termini)는 승강장 층 상가 08:00~21:00, [Borri Books](https://www.gsretail.it/en/store/borri-books-roma-termini)는 승강장 층 Piazza dei Cinquecento 중앙 홀 10:00~22:00, [역 상점 목록](https://www.gsretail.it/en/shops/roma-termini)은 지하 상가 등도 안내한다. Terrazza Termini는 지상 1층 식음료 공간.
 - 확인일: 2027-01-01 · 재확인: 1/2 당일 매장 영업·카페 좌석 및 열차 운행. 쇼핑은 시간 여유에 따라 단축.
+
+## 2027-01-02 · 포로·팔라티노 및 콜로세움 입구
+
+- [공식 통합권 안내](https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/) 및 [오시는 길](https://colosseo.it/en/how-to-get-here/): 포로 로마노 입장 지점에 Via Sacra / Arco di Tito 포함, 콜로세움 일반 입구는 콘스탄티누스 개선문 근처 Sperone Valadier. 구역별 입장 1회.
+- [ATAC 노선도](https://www.atac.roma.it/docs/default-source/mappe-tpl/mappa-metropolitana-linea-b-b1.pdf): Termini → Cavour → Colosseo, Laurentina 방향.
+- 지도 번호는 사용자가 참고한 사진 기준이며 다른 공식 지도 판본에서는 번호가 다를 수 있어 입구 이름을 우선 확인한다. Colosseo역에서 티투스 개선문 방향까지 도보 약 5분은 추정. [포로 로마노 입구](https://www.google.com/maps/search/?api=1&query=Ingresso+Foro+Romano+Arco+di+Tito+Roma), [콜로세움 일반 입구](https://www.google.com/maps/search/?api=1&query=Ingresso+Colosseo+Sperone+Valadier+Roma).
+- 확인일: 2027-01-02 · 재확인: 당일 개방·별도 통제, 강풍 경보, 교통. 1/2 임시 폐쇄 여부는 공식 검색에서 확인되지 않았으므로 실제 운영은 현장에서 재확인한다.

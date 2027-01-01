@@ -207,10 +207,10 @@
   </ul>
   <ul>
     <li data-place-ids="7,4">10:00 숙소 체크아웃 → 택시로 테르미니역 이동 → 11:00 역 안 KiPoint(예약 완료)에 캐리어 3개 맡기기. 24번 승강장 근처 지상층, 렌터카 사무실 맞은편. 온라인 예약 우선 접수, 확인 메일과 여권 제시 후 수령증 보관. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Deposito+Bagagli+KiBag+Stazione+Roma+Termini+Kipoint" target="_blank" rel="noopener">KiPoint 위치</a></li>
-    <li>11:15 테르미니역에서 지하철 B선 두 정거장 → Colosseo역</li>
-    <li data-place-ids="220,230">11:40~13:00 포로 로마노·팔라티노 언덕 내부 관람 · 같은 24h 통합권으로 통합 구역 1회 입장. 개장·현장 안전 확인 후 핵심 유적 중심으로 둘러봐요.</li>
-    <li data-meal-id="0102-lunch">13:00~13:35 몬티에서 간단한 점심 · 파니니 Fuorinorma 우선, 앉을 자리가 없으면 La Fraschetta Der Panino 검토. 대기 길면 포장 또는 관람 뒤 식사 · 13:45까지 콜로세움 입구 도착</li>
-    <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 24h 기본 통합권 · 15:30 관람 종료 목표</li>
+    <li>11:15 테르미니역에서 지하철 B선 Laurentina 방향 → Cavour → Colosseo역 하차(두 정거장)</li>
+    <li data-place-ids="220,230">11:40~13:00 포로 로마노·팔라티노 언덕 내부 관람 · Colosseo역에서 도보 약 5분 → <strong>2번 입구(사진 기준), Via Sacra / Arco di Tito(티투스 개선문 쪽)</strong>. 같은 24h 통합권 QR로 통합 구역 1회 입장. 개장·현장 안전 확인 후 핵심 유적 중심으로 둘러봐요. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Ingresso+Foro+Romano+Arco+di+Tito+Roma" target="_blank" rel="noopener">포로 로마노 2번 입구 길찾기</a></li>
+    <li data-meal-id="0102-lunch">13:00~13:35 몬티에서 간단한 점심 · 파니니 Fuorinorma 우선, 앉을 자리가 없으면 La Fraschetta Der Panino 검토. 대기 길면 포장 또는 관람 뒤 식사 · 13:45까지 콜로세움 일반 입장권 입구(Sperone Valadier) 도착</li>
+    <li data-place-ids="210"><strong>14:15 콜로세움 입장 확정</strong> · 1번 입구(사진 기준), 콘스탄티누스 개선문 근처 Sperone Valadier 일반 입장권 입구. 24h 기본 통합권 · 15:30 관람 종료 목표. <a class="step-nav" href="https://www.google.com/maps/search/?api=1&amp;query=Ingresso+Colosseo+Sperone+Valadier+Roma" target="_blank" rel="noopener">콜로세움 일반 입구 길찾기</a></li>
     <li data-place-ids="4">15:45 전후 지하철 B선으로 테르미니역 복귀 · 16:00~17:00 역 안 쇼핑과 휴식: 지상층 상가 <a href="https://www.gsretail.it/en/store/fao-schwarz-roma-termini" target="_blank" rel="noopener">FAO Schwarz 장난감</a> → 중앙 홀 <a href="https://www.gsretail.it/en/store/borri-books-roma-termini" target="_blank" rel="noopener">Borri Books 서점</a> → 지상 1층(한국식 2층) Terrazza Termini 카페. 시간·체력에 따라 자유롭게 선택</li>
     <li>17:00~17:45 테르미니역에서 이른 저녁 식사 · Mercato Centrale Roma 푸드홀 우선 · 대기나 이동이 길어지면 포장 또는 공항에서 식사</li>
     <li data-place-ids="4">18:00 전후 KiPoint로 이동해 수령증 제시 · <strong>18:30까지 짐 수령 목표</strong> (대기 가능성 고려)</li>

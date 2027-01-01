@@ -64,6 +64,12 @@ class BuildDataTest(unittest.TestCase):
         ruins = next(step for step in departure['steps'] if {220, 230} <= set(step['places']))
         self.assertEqual(ruins['priority'], 'main')
         self.assertIn('11:40~13:00', ruins['text'])
+        self.assertIn('Arco di Tito', ruins['text'])
+        self.assertEqual(ruins['nav'][0]['url'], 'https://www.google.com/maps/search/?api=1&query=Ingresso+Foro+Romano+Arco+di+Tito+Roma')
+        self.assertTrue(any('Laurentina' in step['text'] for step in departure['steps']))
+        colosseum = next(step for step in departure['steps'] if 210 in step['places'])
+        self.assertIn('Sperone Valadier', colosseum['text'])
+        self.assertEqual(colosseum['nav'][0]['url'], 'https://www.google.com/maps/search/?api=1&query=Ingresso+Colosseo+Sperone+Valadier+Roma')
         self.assertEqual({departure['placePriorities'][pid] for pid in ('220', '230')}, {'main'})
         self.assertIn(210, departure['places'])
         self.assertTrue(any('14:15' in step['text'] and 210 in step['places']
